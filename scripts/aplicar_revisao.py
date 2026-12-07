@@ -32,6 +32,11 @@ def main():
     with open(DADOS / "revisao" / "decisoes.csv", encoding="utf-8", newline="") as f:
         decisoes = {d["id"]: d for d in csv.DictReader(f)}
 
+    anterior = {}
+    if (DADOS / "glossario.csv").exists():
+        with open(DADOS / "glossario.csv", encoding="utf-8", newline="") as f:
+            anterior = {l["id"]: l for l in csv.DictReader(f)}
+
     faltam = [l["id"] for l in linhas if l["id"] not in decisoes]
     sobram = sorted(set(decisoes) - {l["id"] for l in linhas})
     if faltam or sobram:
@@ -56,7 +61,10 @@ def main():
         else:
             print(f"{l['id']}: decisão inválida {d['decisao']!r}")
             return 1
-        l["versao"] = versao
+        # versao: a última versão que mudou a linha. linha igual à da tabela atual mantém a versão.
+        antes = anterior.get(l["id"])
+        mesma = antes and all(antes.get(c) == l.get(c) for c in campos if c != "versao")
+        l["versao"] = antes["versao"] if mesma and antes.get("versao") else versao
 
     with open(DADOS / "glossario.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos)

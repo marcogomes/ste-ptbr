@@ -30,7 +30,7 @@ SITE = RAIZ / "site" / "public"
 URL_SITE = "https://marcogomes.com"
 COLUNAS = ["id", "termo_en_ste", "classe", "significado_pt", "termo_pt", "nao_usar_pt",
            "exemplo_pt", "fonte_pt", "status", "versao"]
-DATA_VERSAO = {"1.0.0": "2026-12-07"}
+DATA_VERSAO = {"1.0.0": "2026-12-07", "1.0.1": "2026-12-07"}
 ZIP_DATA = (2026, 12, 7, 0, 0, 0)
 ARQUIVOS_LINTER = [
     "linter/README.md", "linter/ste_lint.py", "linter/.vale.ini", "linter/dicionario-ste-ptbr.md",
@@ -139,6 +139,12 @@ texto é conferida por um linter, fora do modelo.</p>
 
 
 def pagina_raiz(versao):
+    def chave(v):
+        return tuple(int(x) for x in v.split("."))
+    itens = "\n".join(
+        f'<li><a href="v{v}/">v{v}</a> ({d}){": versão atual" if v == versao else ""}</li>'
+        for v, d in sorted(DATA_VERSAO.items(), key=lambda x: chave(x[0]), reverse=True)
+        if chave(v) <= chave(versao))
     return f"""<!doctype html>
 <html lang="pt-br">
 <head>
@@ -156,7 +162,7 @@ def pagina_raiz(versao):
 controlados escritos por pessoas e por agentes de ia.</p>
 <h2>versões</h2>
 <ul>
-<li><a href="v{versao}/">v{versao}</a> ({DATA_VERSAO.get(versao, "")}): versão atual</li>
+{itens}
 </ul>
 <p><code>/ste-ptbr/latest/</code> leva à versão atual. agentes usam sempre a url com a versão.</p>
 <p>{html.escape(CREDITOS)}</p>
