@@ -445,19 +445,19 @@ ste-0443,corresponding,adj,,nao_aprovada,,RELATED (adj),THE RELATED CAUTION LIGH
 ste-0444,corrode,v,,nao_aprovada,,CORROSION (TN),THIS MATERIAL CAUSES CORROSION OF SURFACES WITH NO PROTECTION.,This material corrodes unprotected surfaces.,,,204
 ste-0445,corrosive,adj,,nao_aprovada,,CORROSION (TN),HYDRAULIC FLUID CAN CAUSE CORROSION.,Hydraulic fluid is corrosive.,,,204
 ste-0446,COUNT,v,"COUNTS,COUNTED,COUNTED",aprovada,To add the number of objects or occurrences to get a total,,COUNT THE NUMBER OF TREADS ON THE TIRE.,,,,205
-ste-0447,COUNTERCLOCK- WISE,adv,,aprovada,In the opposite direction to clockwise,,MAKE SURE THAT YOU TURN THE CONTROL KNOB COUNTERCLOCKWISE.,,,,205
+ste-0447,COUNTERCLOCKWISE,adv,,aprovada,In the opposite direction to clockwise,,MAKE SURE THAT YOU TURN THE CONTROL KNOB COUNTERCLOCKWISE.,,,,205
 ste-0448,couple,v,,nao_aprovada,,CONNECT (v) ; ATTACH (v),CONNECT THE FUELING NOZZLE TO THE AIRCRAFT. | ATTACH THE FUELING NOZZLE TO THE AIRCRAFT.,Couple the fueling nozzle to the aircraft. | Couple the fueling nozzle to the aircraft.,,,205
-ste-0449,cover,v,,nao_aprovada,,INCLUDE (v) ; HAVE (v) ; COVER (TN),THIS PROCEDURE This INCLUDES THE removal INSTRUCTIONS TO Speed REMOVE THE CONSTANT SPEED DRIVE (CSD). | THE BOTTOM EDGE The OF THE PANEL HAS panel CARPET ON IT. carpet. | PUT THE COVER ON Cover THE CONTAINER.,procedure covers the of the Constant Drive (CSD). | bottom edge of the is covered with | the container.,,,205
-ste-0450,crack,v,,nao_aprovada,,OPEN (v) ; CRACK (TN),"WHEN THE RELIEF When VALVE OPENS, THE cracks PRESSURE decreases. DECREASES. | IF THERE ARE If CRACKS IN THE replace CENTER PLY, panel. REPLACE THE WINDSHIELD PANEL.","the relief valve open, the pressure | a center ply is cracked, the windshield",,,205
-ste-0451,create,v,,nao_aprovada,,MAKE (v) ; CAUSE (v),CUT THE BRACKET Cut TO MAKE A clearance. CLEARANCE. | VIBRATION CAN Vibration CAUSE CRACKS.,the bracket to create a | can create cracks.,,,205
-ste-0452,critical,adj,,nao_aprovada,,VERY IMPORTANT THE THE IMPORTANT PERFORMANCE. ; CAREFUL (adj) MAKE ESTIMATE DAMAGED,CONDITION OF The UNIT IS VERY is FOR ITS performance. | A CAREFUL Make OF THE of AREA.,condition of the unit critical to its | a critical estimate the damaged area.,,,206
-ste-0453,cross,v,,nao_aprovada,,ACROSS (adv) DO THE ; CORRECTLY (adv) CONNECT CORRECTLY.,NOT GO ACROSS Do SAFETY LINE. line. | THE WIRES Do,not cross the safety | not cross the wires.,,,206
-ste-0454,curvature,n,,nao_aprovada,,BEND (n) THE PIPE 30 ; CURVE (n) THE CURVE MINIMUM ; RADIUS (TN) BEND THE RADIUS.,BEND IN THE The MUST HAVE A must mm RADIUS. radius. | RADIUS OF THE The MUST BE A curvature OF 8 mm. minimum | THE PIPE TO Bend CORRECT correct,curvature of the pipe have a 30 mm | radius of the must be a of 8 mm. | the pipe to the curvature.,,,206
-ste-0455,CURVE,n,,aprovada,The shape of THE something which is CURVE bent but which has no MINIMUM angles,,RADIUS OF THE MUST BE A OF 8 mm.,,,,206
-ste-0456,curve,v,,nao_aprovada,,MAKE A CURVE BEND METAL CURVE.,THE STRIP OF Curve TO MAKE A,the strip of metal.,,,206
-ste-0457,CUT,v,"CUTS,CUT,CUT",aprovada,1. To divide into CUT parts THREE LENGTHS. 2. To remove with a CUT sharp tool THE,,THE CABLE INTO EQUAL | AND DISCARD LOCKWIRE.,,,,206
-ste-0458,CYCLE,n,,aprovada,One complete SET sequence of operation THREE MINUTE.,,THE SWITCH TO CYCLES A,,,,206
-ste-0459,cycle,v,,nao_aprovada,,CYCLE (n) OPERATE ACTUATOR THREE,THE Cycle THROUGH times. CYCLES.,the actuator three,,,206
+ste-0449,cover,v,,nao_aprovada,,INCLUDE (v) ; HAVE (v) ; COVER (TN),THIS PROCEDURE INCLUDES THE INSTRUCTIONS TO REMOVE THE CONSTANT SPEED DRIVE (CSD). | THE BOTTOM EDGE OF THE PANEL HAS CARPET ON IT. | PUT THE COVER ON THE CONTAINER.,This procedure covers the removal of the Constant Speed Drive (CSD). | The bottom edge of the panel is covered with carpet. | Cover the container.,,,205
+ste-0450,crack,v,,nao_aprovada,,OPEN (v) ; CRACK (TN),"WHEN THE RELIEF VALVE OPENS, THE PRESSURE DECREASES. | IF THERE ARE CRACKS IN THE CENTER PLY, REPLACE THE WINDSHIELD PANEL.","When the relief valve cracks open, the pressure decreases. | If a center ply is cracked, replace the windshield panel.",,,205
+ste-0451,create,v,,nao_aprovada,,MAKE (v) ; CAUSE (v),CUT THE BRACKET TO MAKE A CLEARANCE. | VIBRATION CAN CAUSE CRACKS.,Cut the bracket to create a clearance. | Vibration can create cracks.,,,205
+ste-0452,critical,adj,,nao_aprovada,,VERY IMPORTANT ; CAREFUL (adj),THE CONDITION OF THE UNIT IS VERY IMPORTANT FOR ITS PERFORMANCE. | MAKE A CAREFUL ESTIMATE OF THE DAMAGED AREA.,The condition of the unit is critical to its performance. | Make a critical estimate of the damaged area.,,,206
+ste-0453,cross,v,,nao_aprovada,,ACROSS (adv) ; CORRECTLY (adv),DO NOT GO ACROSS THE SAFETY LINE. | CONNECT THE WIRES CORRECTLY.,Do not cross the safety line. | Do not cross the wires.,,,206
+ste-0454,curvature,n,,nao_aprovada,,BEND (n) ; CURVE (n) ; RADIUS (TN),THE BEND IN THE PIPE MUST HAVE A 30 mm RADIUS. | THE RADIUS OF THE CURVE MUST BE A MINIMUM OF 8 mm. | BEND THE PIPE TO THE CORRECT RADIUS.,The curvature of the pipe must have a 30 mm radius. | The radius of the curvature must be a minimum of 8 mm. | Bend the pipe to the correct curvature.,,,206
+ste-0455,CURVE,n,,aprovada,The shape of something which is bent but which has no angles,,THE RADIUS OF THE CURVE MUST BE A MINIMUM OF 8 mm.,,,,206
+ste-0456,curve,v,,nao_aprovada,,MAKE A CURVE,BEND THE STRIP OF METAL TO MAKE A CURVE.,Curve the strip of metal.,,,206
+ste-0457,CUT,v,"CUTS,CUT,CUT",aprovada,1. To divide into parts 2. To remove with a sharp tool,,CUT THE CABLE INTO THREE EQUAL LENGTHS. | CUT AND DISCARD THE LOCKWIRE.,,,,206
+ste-0458,CYCLE,n,,aprovada,One complete sequence of operation,,SET THE SWITCH TO THREE CYCLES A MINUTE.,,,,206
+ste-0459,cycle,v,,nao_aprovada,,CYCLE (n),OPERATE THE ACTUATOR THROUGH THREE CYCLES.,Cycle the actuator three times.,,,206
 ste-0460,DAMAGE,n,,aprovada,The result of an occurrence that causes deterioration of the condition of something,,EXAMINE THE SURFACE FOR DAMAGE.,,,,207
 ste-0461,damage,v,,nao_aprovada,,DAMAGE (n),DISCONNECT THE SPRING TO PREVENT DAMAGE TO THE ROD.,Disconnect the spring so as not to damage the rod.,,,207
 ste-0462,DAMAGED,adj,,aprovada,That has or can be affected by damage,,REPLACE THE DAMAGED PARTS.,,,,207
@@ -632,8 +632,8 @@ ste-0630,elapse,v,,nao_aprovada,,TIME (n) ; AFTER (prep) ; INTERVAL (n),"MAKE SU
 ste-0631,ELECTRIC,adj,,aprovada,Operated by electricity,,"IF THE HYDRAULIC PUMP DOES NOT SUPPLY A PRESSURE OF 3000 psi, USE THE ELECTRIC PUMP.",,,,230
 ste-0632,ELECTRICAL,adj,,aprovada,Related to electricity,,SUPPLY ELECTRICAL POWER TO THE SYSTEM.,,,,230
 ste-0633,ELECTRICALLY,adv,,aprovada,Related to or operated by electricity,,THE SYSTEM IS HYDRAULICALLY OPERATED AND ELECTRICALLY CONTROLLED.,,,,230
-ste-0634,ELECTROMAG- NETIC,adj,,aprovada,Related to electromagnetism,,THE ELECTROMAGNETIC TEST PROCEDURE USES ELECTROMAGNETIC FORCE.,,,,230
-ste-0635,ELECTROMAG- NETICALLY,adv,,aprovada,Related to electromagnetism,,THE SYSTEM OPERATES ELECTROMAG- NETICALLY.,,,,230
+ste-0634,ELECTROMAGNETIC,adj,,aprovada,Related to electromagnetism,,THE ELECTROMAGNETIC TEST PROCEDURE USES ELECTROMAGNETIC FORCE.,,,,230
+ste-0635,ELECTROMAGNETICALLY,adv,,aprovada,Related to electromagnetism,,THE SYSTEM OPERATES ELECTROMAG- NETICALLY.,,,,230
 ste-0636,ELECTRONIC,adj,,aprovada,Related to or operated by electronics,,THIS BAY CONTAINS SOME OF THE ELECTRONIC EQUIPMENT.,,,,230
 ste-0637,ELECTRONICALLY,adv,,aprovada,Related to or operated by electronics,,THIS UNIT IS ELECTRONICALLY CONTROLLED.,,,,230
 ste-0638,eliminate,v,,nao_aprovada,,REMOVE (v) ; STOP (v) ; PREVENT (v),REMOVE ALL SHARP EDGES. | PUT A BAG OF DESICCANT IN THE PACKAGE TO STOP CONDENSATION. | PUT A BAG OF DESICCANT IN THE PACKAGE TO PREVENT CONDENSATION.,Eliminate all sharp edges. | Put a bag of desiccant in the package to eliminate condensation. | Put a bag of desiccant in the package to eliminate condensation.,,,231
@@ -1052,7 +1052,7 @@ ste-1050,intact,adj,,nao_aprovada,,NOT DAMAGED,MAKE SURE THAT THE WINDSCREEN IS 
 ste-1051,integral,adj,,nao_aprovada,,PART (n),THE PIN IS A PART OF THE PUMP.,The pin is integral with the pump.,,,286
 ste-1052,INTENSITY,n,,aprovada,"The quantity of strength, force, or energy",,OPERATE THE DIMMER SWITCH AND MAKE SURE THAT THE INTENSITY OF THE LIGHT CHANGES.,,,,286
 ste-1053,INTERCHANGE,v,"INTERCHANGES,INTERCHANGED,INTERCHANGED",aprovada,To put or use each of two things in the place of the other without change,,INTERCHANGE THE No. 1 AND No. 2 COMPUTERS. THEN DO THE TEST AGAIN.,,,,286
-ste-1054,INTERCHANGE- ABLE,adj,,aprovada,That you can interchange,,RELAYS 2YG AND 8YG ARE FULLY INTERCHANGEABLE ITEMS.,,,,287
+ste-1054,INTERCHANGEABLE,adj,,aprovada,That you can interchange,,RELAYS 2YG AND 8YG ARE FULLY INTERCHANGEABLE ITEMS.,,,,287
 ste-1055,interconnect,v,,nao_aprovada,,CONNECT (v),THE PIPES CONNECT SYSTEM A TO SYSTEM B.,The pipes interconnect system A and system B.,,,287
 ste-1056,INTERFACE,n,,aprovada,The connection between two systems or components,,CLEAN THE INTERFACE BETWEEN THE COMPUTER AND THE SENSOR.,,,,287
 ste-1057,interfere,v,,nao_aprovada,,HIT (v) ; CATCH (v) ; TOUCH (v) ; INTERFERENCE (TN),"IF YOU INSTALL THE UPPER DRAG STRUT WITH THE HEAD DOWN, IT WILL HIT THE LOWER DRAG STRUT DURING RETRACTION. | MAKE SURE THAT THE RODS CANNOT CATCH ON THE FLAPS. | IF THE BRACKET TOUCHES THE PLATE, REMOVE THE UNWANTED MATERIAL WITH A FILE. | MAKE SURE THAT THERE IS NO INTERFERENCE BETWEEN THE RADAR AND THE TACTICAL AIR NAVIGATION SYSTEM (TACAN).","Placing the upper drag strut upside down makes it interfere with the lower drag strut. | Make sure the rods cannot interfere with the flaps. | Should the bracket interfere with the plate, remove surplus material with a file. | Ensure that the radar does not interfere with the Tactical Air Navigation System (TACAN).",,,287
@@ -2076,8 +2076,8 @@ ste-2074,unprotected,adj,,nao_aprovada,,PROTECTION (n),"WHEN YOU REMOVE THE COVE
 ste-2075,unreel,v,,nao_aprovada,,UNWIND (v),UNWIND THE HOSE.,Unreel the hose.,,,417
 ste-2076,unrestricted,adj,,nao_aprovada,,FREE (adj),THE BALL BEARING MUST BE FREE TO TURN.,Ball bearing rotation must be unrestricted.,,,417
 ste-2077,unsafe,adj,,nao_aprovada,,DANGEROUS (adj),"IN THESE CONDITIONS, IT IS DANGEROUS TO REMOVE THE CARTRIDGES FROM THE FIRE EXTINGUISHER BOTTLE.","In these conditions, it is unsafe to remove the cartridges from the fire extinguisher bottle.",,,417
-ste-2078,UNSATISFAC- TORILY,adv,,aprovada,In an unsatisfactory manner,,"IF THE ELEVATORS OPERATE UNSATISFACTORILY, MOVE THE CONTROL COLUMN.",,,,417
-ste-2079,UNSATISFAC- TORY,adj,,aprovada,Not satisfactory,,"IF THE CONDITION OF THE FILTERS IS UNSATISFACTORY, REPLACE THEM.",,,,417
+ste-2078,UNSATISFACTORILY,adv,,aprovada,In an unsatisfactory manner,,"IF THE ELEVATORS OPERATE UNSATISFACTORILY, MOVE THE CONTROL COLUMN.",,,,417
+ste-2079,UNSATISFACTORY,adj,,aprovada,Not satisfactory,,"IF THE CONDITION OF THE FILTERS IS UNSATISFACTORY, REPLACE THEM.",,,,417
 ste-2080,unscrew,v,,nao_aprovada,,LOOSEN (v) ; TURN (v) ; REMOVE (v),LOOSEN THE CAPTIVE BOLTS. | TURN THE END FITTING TO ALIGN THE RIGGING HOLES. | REMOVE THE NUTS.,Unscrew the captive bolts. | Unscrew the end fitting to align the rigging holes. | Unscrew the nuts.,,,417
 ste-2081,UNSERVICEABLE,adj,,aprovada,Not fit for its purpose,,REPLACE THE UNSERVICEABLE BUSHINGS.,,,,417
 ste-2082,unstable,adj,,nao_aprovada,,NOT STABLE,"IF THE SURFACE IS NOT STABLE, AN ACCIDENT CAN OCCUR.","If the surface is unstable, an accident can occur.",,,417

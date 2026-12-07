@@ -47,4 +47,6 @@ o script lê as páginas 149 a 434 (2-1-A1 a 2-1-Y2). detalhes de método no in�
 
 - glifos `(cid:N)` da fonte arial subconjunto viram `chr(N + 29)` (`[`, `]`, `%`); `(cid:151)` vira `µ`
 - caracteres da fonte symbol na área privada (U+F0B0 etc.) viram `°`, `±`, `×`, `≥`, `≤`, `÷`
+- em algumas páginas o texto das colunas começa até 9 pt antes do título da coluna (ex.: página 206); os limites das colunas usam 12 pt de folga
+- hifenização de quebra de linha na palavra (`COUNTERCLOCK- WISE`) é desfeita; hífens reais (`DE-ENERGIZE`) ficam
 - entradas com parênteses duplos, como `case (in case of) (conj)`, ficam com `termo_en = "case (in case of)"` e `classe = conj`

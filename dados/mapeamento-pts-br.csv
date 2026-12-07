@@ -1,0 +1,1086 @@
+pts_status,pts_n,palavra_pt,classe_pt,significado_ou_alternativa_pt,ste_id,termo_en_ste,classe_ste,tipo,via
+aprovada,1,A,art,Artigo definido feminino. Indica um item conhecido ou que o texto já indicou.,ste-1958,THE,art,E,
+aprovada,2,A,prep,Indica o destino ou o objeto indireto de um verbo.,ste-1995,TO,prep,E,
+aprovada,3,A PARTIR DE,prep,Indica o ponto de início no tempo ou em uma sequência de versões.,ste-0835,FROM,prep,P,
+nao_aprovada,,a fim de,loc,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+nao_aprovada,,a fim de que,loc,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+nao_aprovada,,a gente,pron,— escreva o sujeito real,,,,sem_correspondencia,
+nao_aprovada,,a menos que,loc,SE (conj) — com NÃO,ste-0966,IF,conj,via_alternativa,SE (conj)
+nao_aprovada,,a nível de,loc,EM (prep) — ou remova a locução,ste-0988,IN,prep,via_alternativa,EM (prep)
+nao_aprovada,,a respeito de,loc,SOBRE (prep),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+nao_aprovada,,a saber,loc,— use dois-pontos e uma lista,,,,sem_correspondencia,
+aprovada,4,ABAIXO,adv,"Imediatamente depois do texto atual, na mesma página ou na mesma tela. Para um conteúdo em outro lugar do documento, escreva o número da seção, da tabela ou do passo.",,,,sem_correspondencia,
+aprovada,5,ABERTO,adj,"Que permite acesso, conexão ou alteração.",ste-1316,OPEN,adj,E,
+nao_aprovada,,abortar,v,CANCELAR (v); PARAR (v),ste-0279,CANCEL,v,via_alternativa,CANCELAR (v)
+aprovada,6,ABRIR,v,"Fazer um arquivo, uma janela ou uma conexão ficar disponível para uso.",ste-1317,OPEN,v,P,
+nao_aprovada,,acarretar,v,CAUSAR (v),ste-0295,CAUSE,v,via_alternativa,CAUSAR (v)
+aprovada,7,ACEITAR,v,Receber algo como válido ou permitido.,ste-0021,ACCEPT,v,E,
+nao_aprovada,,acerca de,prep,SOBRE (prep),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+aprovada,8,ACESSAR,v,"Entrar em um sistema, em um recurso ou em um conjunto de dados com permissão.",,,,sem_correspondencia,
+aprovada,9,ACESSO,s,Possibilidade de entrar em um sistema ou de usar um recurso.,ste-0024,ACCESS,n,E,
+aprovada,10,ACIMA,adv,"Imediatamente antes do texto atual, na mesma página ou na mesma tela. Para um conteúdo em outro lugar do documento, escreva o número da seção, da tabela ou do passo.",,,,sem_correspondencia,
+nao_aprovada,,acionar,v,"ATIVAR (v); PRESSIONAR (v); ENVIAR (v) — para chamar uma pessoa, envie um alerta",ste-0044,ACTIVATE,v,via_alternativa,ATIVAR (v)
+nao_aprovada,,acompanhar,v,MONITORAR (v),ste-1243,MONITOR,v,via_alternativa,MONITORAR (v)
+aprovada,11,ACONTECER,v,Começar a existir como evento em um momento.,ste-1296,OCCUR,v,E,
+nao_aprovada,,acrescentar,v,ADICIONAR (v),ste-0050,ADD,v,via_alternativa,ADICIONAR (v)
+nao_aprovada,,achar,v,ENCONTRAR (v),ste-0775,FIND,v,via_alternativa,ENCONTRAR (v)
+aprovada,12,AÇÃO,s,Algo que uma pessoa ou um sistema faz.,,,,sem_correspondencia,
+nao_aprovada,,adaptar,v,ALTERAR (v),ste-0308,CHANGE,v,via_alternativa,ALTERAR (v)
+nao_aprovada,,adequadamente,adv,CORRETAMENTE (adv),ste-0440,CORRECTLY,adv,via_alternativa,CORRETAMENTE (adv)
+nao_aprovada,,adequar,v,ALTERAR (v),ste-0308,CHANGE,v,via_alternativa,ALTERAR (v)
+nao_aprovada,,ademais,adv,TAMBÉM (adv),ste-0099,ALSO,adv,via_alternativa,TAMBÉM (adv)
+nao_aprovada,,adicionalmente,adv,TAMBÉM (adv),ste-0099,ALSO,adv,via_alternativa,TAMBÉM (adv)
+aprovada,13,ADICIONAR,v,"Colocar um item a mais em um conjunto, em uma lista ou em um sistema.",ste-0050,ADD,v,E,
+nao_aprovada,,adquirir,v,OBTER (v),ste-0866,GET,v,via_alternativa,OBTER (v)
+aprovada,14,AFETAR,v,"Causar um efeito em um item, em um sistema ou em uma pessoa.",,,,sem_correspondencia,
+aprovada,15,AGENDAR,v,Definir a data e a hora em que uma tarefa vai acontecer.,ste-1687,SCHEDULE,v,E,
+aprovada,16,AGORA,adv,"No momento em que o leitor faz o passo ou vê a interface. Não use para uma alteração de uma versão (02-regras.md, R9.4).",,,,sem_correspondencia,
+aprovada,17,AGRUPAR,v,Colocar itens em grupos de acordo com uma característica comum.,,,,sem_correspondencia,
+aprovada,18,AGUARDAR,v,Não fazer uma ação até um evento acontecer ou até o fim de um tempo definido.,ste-2138,WAIT,v,E,
+aprovada,19,AINDA,adv,Até este momento.,,,,sem_correspondencia,
+nao_aprovada,,ainda que,loc,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+aprovada,20,AJUDA,s,Informação ou suporte para fazer uma tarefa.,ste-0083,AID,n,E,
+aprovada,21,AJUSTAR,v,Alterar um valor um pouco para obter o resultado correto.,ste-0059,ADJUST,v,E,
+nao_aprovada,,alavancar,v,USAR (v),ste-2105,USE,v,via_alternativa,USAR (v)
+nao_aprovada,,alcançar,v,CHEGAR (v),,,,sem_correspondencia,
+nao_aprovada,,além de,loc,E (conj); TAMBÉM (adv),ste-0119,AND,conj,via_alternativa,E (conj)
+nao_aprovada,,além disso,loc,TAMBÉM (adv),ste-0099,ALSO,adv,via_alternativa,TAMBÉM (adv)
+aprovada,22,ALERTA,s,Mensagem automática que informa uma condição fora do normal.,,,,sem_correspondencia,
+nao_aprovada,,alertar,v,INFORMAR (v),ste-1947,TELL,v,via_alternativa,INFORMAR (v)
+aprovada,23,ALGUM,pron,"Um ou mais itens, sem indicar qual.",ste-1805,SOME,pron,E,
+nao_aprovada,,alinhar,v,INFORMAR (v); DECIDIR (v),ste-1947,TELL,v,via_alternativa,INFORMAR (v)
+aprovada,24,ALTERAÇÃO,s,Resultado da ação de alterar um item.,ste-0307,CHANGE,n,E,
+aprovada,25,ALTERAR,v,"Dar outro conteúdo, outra estrutura ou outro valor a algo.",ste-0308,CHANGE,v,E,
+aprovada,26,ALTERNAR,v,Ir de um estado para outro estado e depois voltar ao primeiro estado.,,,,sem_correspondencia,
+aprovada,27,ALTERNATIVA,s,Outra opção que você pode usar no lugar da primeira opção.,ste-0106,ALTERNATIVE,n,E,
+aprovada,28,ALTO,adj,"Com valor maior que o normal ou que o limite. Escreva o valor (02-regras.md, R6.4).",ste-0937,HIGH,adj,E,
+aprovada,29,AMARELO,adj,"Da cor amarela. Em painéis, indica um estado de aviso.",,,,sem_correspondencia,
+aprovada,30,AMBOS,pron,Os 2 itens.,,,,sem_correspondencia,
+aprovada,31,ANALISAR,v,Ver ou ler em detalhe para entender o conteúdo ou a causa de algo.,,,,sem_correspondencia,
+aprovada,32,ANÁLISE,s,Ação de ler e avaliar um item para entender o conteúdo ou a causa de algo.,,,,sem_correspondencia,
+nao_aprovada,,análogo,adj,SEMELHANTE (adj),,,,sem_correspondencia,
+aprovada,33,ANEXAR,v,"Juntar um arquivo a uma mensagem, a um chamado ou a um documento.",ste-0171,ATTACH,v,P,
+aprovada,34,ANEXO,s,"Arquivo que está junto a uma mensagem, a um chamado ou a um documento.",,,,sem_correspondencia,
+aprovada,35,ANO,s,Período de 12 meses.,,,,sem_correspondencia,
+aprovada,36,ANTERIOR,adj,Que está antes na ordem ou no tempo.,ste-1453,PREVIOUS,adj,E,
+nao_aprovada,,anteriormente,adv,ANTES (adv),ste-1454,PREVIOUSLY,adv,via_alternativa,ANTES (adv)
+aprovada,37,ANTES,adv,Em um momento anterior.,ste-1454,PREVIOUSLY,adv,E,
+aprovada,38,ANTES DE,prep,Em um momento anterior a outro momento ou a outro evento.,ste-0214,BEFORE,prep,E,
+nao_aprovada,,antes que,loc,ANTES DE (prep),ste-0214,BEFORE,prep,via_alternativa,ANTES DE (prep)
+aprovada,39,ANTIGO,adj,Que um item mais novo substituiu ou que existe antes dos outros itens.,,,,sem_correspondencia,
+nao_aprovada,,aonde,adv,ONDE (adv),ste-2160,WHERE,conj,via_alternativa,ONDE (adv)
+aprovada,40,APARECER,v,Ficar visível na tela ou em um resultado.,ste-1749,SHOW,v,P,
+aprovada,41,APENAS,adv,Não mais que o item ou a quantidade que a frase indica.,ste-1313,ONLY,adv,E,
+nao_aprovada,,apagar,v,EXCLUIR (v); LIMPAR (v),ste-0671,ERASE,v,via_alternativa,EXCLUIR (v)
+aprovada,42,APLICAR,v,"Fazer uma configuração, uma alteração ou uma regra começar a ter efeito.",ste-0134,APPLY,v,E,
+nao_aprovada,,após,prep,DEPOIS DE (prep),ste-0073,AFTER,prep,via_alternativa,DEPOIS DE (prep)
+nao_aprovada,,apresentar,v,MOSTRAR (v),ste-1749,SHOW,v,via_alternativa,MOSTRAR (v)
+aprovada,43,APROVAÇÃO,s,Permissão formal para uma tarefa continuar.,ste-0138,APPROVAL,n,E,
+aprovada,44,APROVAR,v,Dar permissão formal para algo continuar.,,,,sem_correspondencia,
+aprovada,45,APROXIMADAMENTE,adv,"Com um valor perto de um número, mas não exato.",ste-0142,APPROXIMATELY,adv,E,
+nao_aprovada,,aquele,pron,ESTE (pron) — ou repita o substantivo,ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+nao_aprovada,,aqui,adv,ESTE (pron); PASSO (s),ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+nao_aprovada,,aquilo,pron,ESTE (pron) — com o substantivo,ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+aprovada,46,ÁREA,s,"Parte definida de uma tela, de um sistema ou de uma organização.",ste-0143,AREA,n,E,
+aprovada,47,ARMAZENAR,v,Manter dados em um lugar para usar depois.,,,,sem_correspondencia,
+aprovada,48,ARQUIVAR,v,Mover itens que não estão em uso para um lugar de armazenamento de longo prazo.,,,,sem_correspondencia,
+aprovada,49,ASSIM,adv,Da forma que o texto mostra.,,,,sem_correspondencia,
+nao_aprovada,,assim que,loc,QUANDO (conj); DEPOIS DE (prep),ste-2158,WHEN,conj,via_alternativa,QUANDO (conj)
+nao_aprovada,,assim sendo,loc,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+nao_aprovada,,assegurar,v,VERIFICAR (v),ste-1184,MAKE SURE,v,via_alternativa,VERIFICAR (v)
+aprovada,50,ASSOCIAR,v,Criar uma relação entre 2 itens.,,,,sem_correspondencia,
+aprovada,51,ASSUNTO,s,"O que um texto, uma mensagem ou uma reunião descreve.",,,,sem_correspondencia,
+aprovada,52,ATÉ,prep,"Indica o limite de tempo, de espaço ou de quantidade.",ste-2084,UNTIL,prep,E,
+aprovada,53,ATENÇÃO,s,"Palavra de sinalização de aviso. Use apenas da forma que 02-regras.md, seção 7, define.",,,,sem_correspondencia,
+nao_aprovada,,atender,v,SEGUIR (v); RESPONDER (v),ste-1289,OBEY,v,via_alternativa,SEGUIR (v)
+nao_aprovada,,atentar,v,LER (v); VERIFICAR (v),ste-1526,READ,v,via_alternativa,LER (v)
+nao_aprovada,,atingir,v,CHEGAR (v),,,,sem_correspondencia,
+aprovada,54,ATIVAR,v,Fazer uma funcionalidade ou uma opção começar a funcionar e continuar neste estado.,ste-0044,ACTIVATE,v,E,
+aprovada,55,ATIVIDADE,s,Trabalho ou ação que acontece durante um período.,,,,sem_correspondencia,
+aprovada,56,ATIVO,adj,Que está em funcionamento ou em uso.,ste-0045,ACTIVE,adj,E,
+aprovada,57,ATRASO,s,Tempo a mais que o tempo planejado.,,,,sem_correspondencia,
+nao_aprovada,,através de,loc,COM (prep); POR (prep),ste-2180,WITH,prep,via_alternativa,COM (prep)
+aprovada,58,ATRIBUIR,v,"Fazer uma tarefa, um chamado ou um papel de acesso ser de uma pessoa, de uma equipe ou de uma conta.",,,,sem_correspondencia,
+aprovada,59,ATUAL,adj,"Que existe ou que é válido no momento em que o leitor faz o procedimento ou vê a interface. Não use para a data de publicação do texto (02-regras.md, R9.4).",,,,sem_correspondencia,
+nao_aprovada,,atualmente,adv,"— escreva a versão ou a data (02-regras.md, R9.4)",,,,sem_correspondencia,
+aprovada,60,ATUALIZAÇÃO,s,Ação de substituir um item por uma versão mais nova ou por dados mais novos.,,,,sem_correspondencia,
+aprovada,61,ATUALIZAR,v,Substituir por uma versão mais nova ou por dados mais novos.,,,,sem_correspondencia,
+aprovada,62,AUMENTAR,v,"Fazer ficar maior em quantidade, em tamanho ou em valor.",ste-1008,INCREASE,v,E,
+aprovada,63,AUTOMÁTICO,adj,Que funciona sem a ação de uma pessoa.,ste-0183,AUTOMATIC,adj,E,
+aprovada,64,AUTOMATICAMENTE,adv,Sem a ação de uma pessoa.,ste-0184,AUTOMATICALLY,adv,E,
+aprovada,65,AVALIAR,v,"Decidir o valor, a qualidade ou o efeito de algo com critérios definidos.",,,,sem_correspondencia,
+nao_aprovada,,averiguar,v,VERIFICAR (v),ste-1184,MAKE SURE,v,via_alternativa,VERIFICAR (v)
+nao_aprovada,,avisar,v,INFORMAR (v),ste-1947,TELL,v,via_alternativa,INFORMAR (v)
+aprovada,66,AVISO,s,Texto que informa um risco ou uma condição importante.,,,,sem_correspondencia,
+aprovada,67,BAIXO,adj,"Com valor menor que o normal ou que o limite. Escreva o valor (02-regras.md, R6.4).",ste-1171,LOW,adj,E,
+nao_aprovada,,basicamente,adv,— remova a palavra,,,,sem_correspondencia,
+nao_aprovada,,bem,adv,CORRETAMENTE (adv),ste-0440,CORRECTLY,adv,via_alternativa,CORRETAMENTE (adv)
+nao_aprovada,,bem como,loc,E (conj),ste-0119,AND,conj,via_alternativa,E (conj)
+aprovada,68,BLOQUEAR,v,Impedir o acesso a algo ou o uso de algo.,,,,sem_correspondencia,
+nao_aprovada,,botar,v,COLOCAR (v),ste-1502,PUT,v,via_alternativa,COLOCAR (v)
+nao_aprovada,,buscar,v,PROCURAR (v); OBTER (v),ste-1163,LOOK,v,via_alternativa,PROCURAR (v)
+aprovada,69,CADA,pron,"Todos os itens de um grupo, um por um.",ste-0606,EACH,pron,E,
+nao_aprovada,,cair,v,PARAR (v); INDISPONÍVEL (adj),ste-1868,STOP,v,via_alternativa,PARAR (v)
+aprovada,70,CALCULAR,v,"Obter um valor com uma operação de números, por exemplo uma soma.",ste-0273,CALCULATE,v,E,
+aprovada,71,CANCELAR,v,"Parar uma operação antes do fim, sem aplicar o resultado.",ste-0279,CANCEL,v,E,
+aprovada,72,CANTO,s,"Parte de uma tela, de uma janela ou de uma página entre 2 lados, por exemplo o canto superior direito.",ste-0436,CORNER,n,E,
+aprovada,73,CAPACIDADE,s,Quantidade máxima que um sistema ou um componente aceita.,ste-0284,CAPACITY,n,E,
+aprovada,74,CARACTERE,s,"Uma letra, um número, um sinal de pontuação ou um símbolo.",,,,sem_correspondencia,
+aprovada,75,CARREGAR,v,Colocar dados ou código na memória para uso.,,,,sem_correspondencia,
+nao_aprovada,,caso,conj,SE (conj),ste-0966,IF,conj,via_alternativa,SE (conj)
+aprovada,76,CAUSA,s,Fato ou condição que faz um evento acontecer.,ste-0294,CAUSE,n,E,
+aprovada,77,CAUSAR,v,Fazer um evento ou uma condição acontecer.,ste-0295,CAUSE,v,E,
+aprovada,78,CENÁRIO,s,Conjunto de condições para um teste ou para uma situação de operação.,,,,sem_correspondencia,
+aprovada,79,CENTRO,s,Ponto ou área no meio de algo.,ste-1221,MIDDLE,n,P,
+nao_aprovada,,cerca de,loc,APROXIMADAMENTE (adv),ste-0142,APPROXIMATELY,adv,via_alternativa,APROXIMADAMENTE (adv)
+nao_aprovada,,certificar-se,v,VERIFICAR (v),ste-1184,MAKE SURE,v,via_alternativa,VERIFICAR (v)
+nao_aprovada,,certo,adj,CORRETO (adj),ste-0437,CORRECT,adj,via_alternativa,CORRETO (adj)
+nao_aprovada,,cessar,v,PARAR (v),ste-1868,STOP,v,via_alternativa,PARAR (v)
+nao_aprovada,,checar,v,VERIFICAR (v),ste-1184,MAKE SURE,v,via_alternativa,VERIFICAR (v)
+aprovada,80,CHEGAR,v,"Começar a estar em um lugar, em um valor ou em um momento.",,,,sem_correspondencia,
+aprovada,81,CHEIO,adj,Sem espaço livre.,ste-0840,FULL,adj,E,
+aprovada,82,CLASSIFICAR,v,Colocar um item em um grupo de acordo com um critério.,,,,sem_correspondencia,
+aprovada,83,COLETAR,v,Obter dados de uma ou mais fontes e juntar os dados em um lugar.,ste-0355,COLLECT,v,E,
+aprovada,84,COLOCAR,v,Fazer um item estar em um lugar.,ste-1502,PUT,v,E,
+aprovada,85,COLUNA,s,Série vertical de itens em uma tabela.,,,,sem_correspondencia,
+aprovada,86,COM,prep,Indica o que está junto ou o que uma pessoa ou um sistema usa em uma ação.,ste-2180,WITH,prep,E,
+nao_aprovada,,com isso,loc,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+nao_aprovada,,com o intuito de,loc,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+nao_aprovada,,com o objetivo de,loc,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+nao_aprovada,,com relação a,loc,SOBRE (prep),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+aprovada,87,COMEÇAR,v,Ter início em um momento.,ste-1853,START,v,E,
+aprovada,88,COMENTÁRIO,s,"Texto que uma pessoa adiciona a um documento, a um chamado ou a uma revisão.",,,,sem_correspondencia,
+aprovada,89,COMO,prep,Com a identidade ou com o formato de.,ste-0153,AS,prep,E,
+aprovada,90,COMPARAR,v,Ver 2 ou mais itens em detalhe para encontrar as diferenças.,ste-0368,COMPARE,v,E,
+aprovada,91,COMPARTILHAR,v,Dar acesso a um item para outras pessoas.,,,,sem_correspondencia,
+aprovada,92,COMPATÍVEL,adj,Que funciona corretamente com outro item.,ste-0370,COMPATIBLE,adj,E,
+nao_aprovada,,completar,v,TERMINAR (v),ste-0373,COMPLETE,v,via_alternativa,TERMINAR (v)
+aprovada,93,COMPLETO,adj,Que tem todas as partes.,,,,sem_correspondencia,
+aprovada,94,COMPONENTE,s,Parte de um sistema com um objetivo próprio.,ste-0379,COMPONENT,n,E,
+aprovada,95,COMUM,adj,Que acontece com frequência ou que vários itens têm.,ste-2106,USUAL,adj,P,
+nao_aprovada,,comunicar,v,INFORMAR (v),ste-1947,TELL,v,via_alternativa,INFORMAR (v)
+nao_aprovada,,conceder,v,DAR (v),ste-0873,GIVE,v,via_alternativa,DAR (v)
+nao_aprovada,,concluir,v,TERMINAR (v),ste-0373,COMPLETE,v,via_alternativa,TERMINAR (v)
+aprovada,96,CONDIÇÃO,s,Estado que precisa existir para algo acontecer.,ste-0392,CONDITION,n,E,
+aprovada,97,CONECTAR,v,"Criar um caminho entre 2 itens para enviar e receber dados ou energia. Também é verbo pronominal, com ""se"" antes do verbo (02-regras.md, R3.7): ""o serviço se conecta ao banco"".",ste-0400,CONNECT,v,E,
+aprovada,98,CONEXÃO,s,Caminho que permite enviar e receber dados entre 2 itens.,ste-0401,CONNECTION,n,E,
+nao_aprovada,,conferir,v,VERIFICAR (v); COMPARAR (v),ste-1184,MAKE SURE,v,via_alternativa,VERIFICAR (v)
+aprovada,99,CONFIGURAÇÃO,s,Conjunto de opções que definem como um sistema funciona.,,,,sem_correspondencia,
+aprovada,100,CONFIGURAR,v,Definir as opções de um sistema para um uso específico.,ste-1728,SET,v,P,
+aprovada,101,CONFIRMAR,v,"Informar ou mostrar que algo está correto, ou aprovar que uma ação continue.",,,,sem_correspondencia,
+nao_aprovada,,conforme,conj,DE ACORDO COM (prep); QUANDO (conj),ste-2158,WHEN,conj,via_alternativa,DE ACORDO COM (prep)
+aprovada,102,CONJUNTO,s,Grupo de itens que você usa ou analisa como uma unidade.,ste-1727,SET,n,E,
+aprovada,103,CONSEQUÊNCIA,s,Resultado de uma ação ou de um evento.,ste-1626,RESULT,n,P,
+nao_aprovada,,consequentemente,adv,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+nao_aprovada,,conseguir,v,PODER (v); OBTER (v),ste-0278,CAN,v,via_alternativa,PODER (v)
+nao_aprovada,,consertar,v,CORRIGIR (v); REPARAR (v),ste-0438,CORRECT,v,via_alternativa,CORRIGIR (v)
+nao_aprovada,,constar,v,ESTAR (v),ste-0209,BE,v,via_alternativa,ESTAR (v)
+nao_aprovada,,constatar,v,ENCONTRAR (v); VERIFICAR (v),ste-0775,FIND,v,via_alternativa,ENCONTRAR (v)
+aprovada,104,CONSUMIR,v,"Usar um recurso, que fica menos disponível para outros usos.",,,,sem_correspondencia,
+aprovada,105,CONTAR,v,Obter o número de itens.,ste-0446,COUNT,v,E,
+aprovada,106,CONTER,v,Ter um item como parte do conteúdo.,ste-0414,CONTAIN,v,E,
+aprovada,107,CONTEÚDO,s,O que está dentro de algo.,ste-0419,CONTENTS,n,E,
+aprovada,108,CONTINUAR,v,Fazer algo sem parar ou depois de uma pausa.,ste-0421,CONTINUE,v,E,
+aprovada,109,CONTRA,prep,"Indica o item de que uma ação protege, ou o item que uma ação tenta impedir.",ste-0076,AGAINST,prep,P,
+aprovada,110,CONTROLAR,v,Fazer algo funcionar da forma que você define.,ste-0426,CONTROL,v,E,
+nao_aprovada,,contudo,conj,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+aprovada,111,CONVERTER,v,Alterar dados de um formato para outro formato.,,,,sem_correspondencia,
+aprovada,112,CÓPIA,s,Item igual a outro item.,ste-0434,COPY,n,E,
+aprovada,113,COPIAR,v,"Fazer um item igual a outro item, sem remover o original.",,,,sem_correspondencia,
+nao_aprovada,,corrente,adj,ATUAL (adj),,,,sem_correspondencia,
+aprovada,114,CORRETAMENTE,adv,Sem erro.,ste-0440,CORRECTLY,adv,E,
+aprovada,115,CORRETO,adj,Sem erro e de acordo com o requisito.,ste-0437,CORRECT,adj,E,
+aprovada,116,CORRIGIR,v,Fazer um defeito ou um dado incorreto ficar correto.,ste-0438,CORRECT,v,E,
+aprovada,117,CRIAR,v,Fazer existir um item novo.,ste-1182,MAKE,v,P,
+aprovada,118,CRITÉRIO,s,Regra que você usa para decidir ou para avaliar algo.,,,,sem_correspondencia,
+aprovada,119,CRÍTICO,adj,"Que, quando falha, faz um serviço parar ou causa uma perda de dados.",,,,sem_correspondencia,
+nao_aprovada,,crucial,adj,IMPORTANTE (adj); NECESSÁRIO (adj),ste-0979,IMPORTANT,adj,via_alternativa,IMPORTANTE (adj)
+nao_aprovada,,cujo,pron,COM (prep) — ou reescreva a frase,ste-2180,WITH,prep,via_alternativa,COM (prep)
+aprovada,120,CURTO,adj,Com tamanho ou duração menor que o normal.,ste-1746,SHORT,adj,E,
+aprovada,121,CUIDADO,s,"Palavra de sinalização de aviso. Use apenas da forma que 02-regras.md, seção 7, define.",,,,sem_correspondencia,
+aprovada,122,CUSTO,s,Valor em dinheiro ou em recursos que algo usa.,,,,sem_correspondencia,
+nao_aprovada,,customizar,v,PERSONALIZAR (v),,,,sem_correspondencia,
+nao_aprovada,,a seguir,loc,ABAIXO (adv),,,,sem_correspondencia,
+aprovada,123,CARGO,s,Posição de uma pessoa na estrutura de uma empresa.,,,,sem_correspondencia,
+aprovada,124,BLOQUEIO,s,Estado de um item bloqueado.,,,,sem_correspondencia,
+aprovada,125,CONHECER,v,Ter informação sobre um item ou ter usado um item antes.,ste-1093,KNOW,v,P,
+nao_aprovada,,cadastrar,v,REGISTRAR (v); ADICIONAR (v),ste-1552,RECORD,v,via_alternativa,REGISTRAR (v)
+aprovada,126,CONFLITO,s,"Condição em que 2 regras, 2 alterações ou 2 valores não podem ser verdadeiros ao mesmo tempo.",,,,sem_correspondencia,
+aprovada,127,CUMPRIR,v,"Fazer o que uma regra, um prazo ou um requisito define.",ste-1289,OBEY,v,P,
+aprovada,128,CAMINHO,s,"Sequência de pontos, de pastas ou de passos de um início até um fim.",,,,sem_correspondencia,
+aprovada,129,COMPORTAMENTO,s,Forma em que um sistema responde a uma ação ou a uma condição.,,,,sem_correspondencia,
+aprovada,130,CENTRAL,adj,Que controla as outras partes de um sistema.,,,,sem_correspondencia,
+nao_aprovada,,confidencial,adj,SECRETO (adj),,,,sem_correspondencia,
+aprovada,131,COMPRA,s,Ação de obter um produto pelo pagamento de um valor.,,,,sem_correspondencia,
+aprovada,132,BRASILEIRO,adj,Do Brasil.,,,,sem_correspondencia,
+aprovada,133,CALENDÁRIO,s,Lista dos dias de um período com os eventos e os dias de trabalho.,,,,sem_correspondencia,
+aprovada,134,ALGO,pron,"Um item, uma ação ou um evento que a frase não define.",ste-1806,SOMETHING,pron,E,
+aprovada,135,DADO,s,Informação que um sistema armazena ou processa. Use em geral no plural.,ste-0468,DATA,n,E,
+nao_aprovada,,dado que,loc,PORQUE (conj),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+aprovada,136,DANIFICADO,adj,Que tem um dano e não funciona corretamente.,ste-0462,DAMAGED,adj,E,
+aprovada,137,DANO,s,Alteração no hardware ou nos dados que faz um item não funcionar corretamente.,ste-0460,DAMAGE,n,E,
+aprovada,138,DAR,v,"Fazer uma pessoa ou um item receber algo. Para uma tarefa, um chamado ou um papel de acesso, use ATRIBUIR. Para um nome, use NOMEAR.",ste-0873,GIVE,v,E,
+nao_aprovada,,dar continuidade,loc,CONTINUAR (v),ste-0421,CONTINUE,v,via_alternativa,CONTINUAR (v)
+nao_aprovada,,dar início a,loc,INICIAR (v); COMEÇAR (v),ste-1853,START,v,via_alternativa,INICIAR (v)
+aprovada,139,DATA,s,"Dia, mês e ano.",ste-0469,DATE,n,E,
+aprovada,140,DE,prep,"Indica a origem, o dono, o conteúdo ou a parte.",ste-1297,OF,prep,E,
+aprovada,141,DE ACORDO COM,prep,"Da forma que uma regra, um documento ou um valor define.",,,,sem_correspondencia,
+nao_aprovada,,de forma a,loc,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+nao_aprovada,,de modo que,loc,PARA (prep); PORTANTO (conj),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+aprovada,142,DE NOVO,adv,Mais uma vez.,ste-0075,AGAIN,adv,E,
+aprovada,143,DECIDIR,v,Escolher o que fazer depois de uma análise.,,,,sem_correspondencia,
+aprovada,144,DECISÃO,s,Escolha que uma pessoa ou uma equipe faz depois de uma análise.,ste-0477,DECISION,n,E,
+aprovada,145,DEFEITO,s,Erro no código ou no projeto que causa um funcionamento incorreto.,,,,sem_correspondencia,
+aprovada,146,DEFINIR,v,Dar um valor ou um significado específico a algo.,,,,sem_correspondencia,
+nao_aprovada,,deixar,v,PERMITIR (v); MANTER (v),ste-1123,LET,v,via_alternativa,PERMITIR (v)
+nao_aprovada,,deletar,v,EXCLUIR (v),ste-0671,ERASE,v,via_alternativa,EXCLUIR (v)
+nao_aprovada,,demandar,v,PRECISAR (v),,,,sem_correspondencia,
+nao_aprovada,,demonstrar,v,MOSTRAR (v),ste-1749,SHOW,v,via_alternativa,MOSTRAR (v)
+aprovada,147,DEMORAR,v,Precisar de um tempo para terminar.,,,,sem_correspondencia,
+aprovada,148,DENTRO DE,prep,Na parte interna de.,ste-0988,IN,prep,P,
+nao_aprovada,,dentre,prep,ENTRE (prep),ste-0224,BETWEEN,prep,via_alternativa,ENTRE (prep)
+aprovada,149,DEPENDER,v,Precisar de outro item para funcionar ou para acontecer.,,,,sem_correspondencia,
+aprovada,150,DEPOIS,adv,Em um momento que começa no fim de outra ação ou de outro evento.,ste-1961,THEN,adv,P,
+aprovada,151,DEPOIS DE,prep,Em um momento que começa no fim do momento ou do evento indicado.,ste-0073,AFTER,prep,E,
+nao_aprovada,,derrubar,v,PARAR (v),ste-1868,STOP,v,via_alternativa,PARAR (v)
+aprovada,152,DESATIVAR,v,Fazer uma funcionalidade ou uma opção parar de funcionar e continuar neste estado.,ste-0470,DEACTIVATE,v,E,
+nao_aprovada,,desabilitar,v,DESATIVAR (v),ste-0470,DEACTIVATE,v,via_alternativa,DESATIVAR (v)
+aprovada,153,DESBLOQUEAR,v,Permitir de novo o acesso a algo ou o uso de algo.,ste-2068,UNLOCK,v,P,
+aprovada,154,DESCARTAR,v,Não aplicar alterações e voltar à última versão que você salvou.,ste-0553,DISCARD,v,P,
+nao_aprovada,,descobrir,v,ENCONTRAR (v); SABER (v),ste-0775,FIND,v,via_alternativa,ENCONTRAR (v)
+aprovada,155,DESCONECTAR,v,Separar 2 itens conectados.,ste-0555,DISCONNECT,v,E,
+aprovada,156,DESCREVER,v,Informar como algo é ou como algo funciona.,,,,sem_correspondencia,
+aprovada,157,DESCRIÇÃO,s,Texto que informa como algo é ou como algo funciona.,,,,sem_correspondencia,
+aprovada,158,DESDE,prep,Do ponto de início no passado até agora.,,,,sem_correspondencia,
+nao_aprovada,,desde que,loc,SE (conj),ste-0966,IF,conj,via_alternativa,SE (conj)
+aprovada,159,DESEMPENHO,s,Velocidade e consumo de recursos de um sistema quando o sistema faz uma tarefa.,ste-1386,PERFORMANCE,n,E,
+nao_aprovada,,desempenhar,v,FAZER (v) — ou verbo específico,ste-0578,DO,v,via_alternativa,FAZER (v)
+aprovada,160,DESFAZER,v,Cancelar o efeito de uma ação anterior.,,,,sem_correspondencia,
+aprovada,161,DESLIGAR,v,Fazer a energia parar de chegar a um equipamento.,ste-0483,DE-ENERGIZE,v,E,
+nao_aprovada,,dessa forma,loc,ASSIM (adv); PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,ASSIM (adv)
+nao_aprovada,,destarte,adv,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+aprovada,162,DESTINO,s,Lugar ou sistema para onde algo vai.,,,,sem_correspondencia,
+aprovada,163,DETALHE,s,Uma pequena parte de uma informação.,,,,sem_correspondencia,
+aprovada,164,DETECTAR,v,"Encontrar um item ou uma condição, em geral de forma automática.",ste-1711,SENSE,v,P,
+aprovada,165,DEVER,v,"Precisar fazer algo por causa de uma regra ou de um requisito. Use para requisitos, não para passos de procedimento.",ste-1258,MUST,v,E,
+nao_aprovada,,devidamente,adv,CORRETAMENTE (adv),ste-0440,CORRECTLY,adv,via_alternativa,CORRETAMENTE (adv)
+nao_aprovada,,devido a,loc,POR CAUSA DE (prep),ste-0211,BECAUSE OF,prep,via_alternativa,POR CAUSA DE (prep)
+aprovada,166,DIA,s,Período de 24 h.,,,,sem_correspondencia,
+aprovada,167,DIFERENÇA,s,O que faz 2 itens não serem iguais.,ste-0531,DIFFERENCE,n,E,
+aprovada,168,DIFERENTE,adj,Que não é igual.,ste-0532,DIFFERENT,adj,E,
+aprovada,169,DIMINUIR,v,"Fazer ficar menor em quantidade, em tamanho ou em valor.",ste-0480,DECREASE,v,E,
+aprovada,170,DIREITO,adj,Do lado direito.,ste-1646,RIGHT,adj,E,
+nao_aprovada,,disparar,v,INICIAR (v); ENVIAR (v),ste-1853,START,v,via_alternativa,INICIAR (v)
+aprovada,171,DISPONÍVEL,adj,Que é possível usar ou obter no momento em que o leitor precisa do item.,ste-0186,AVAILABLE,adj,E,
+nao_aprovada,,disponibilizar,v,PUBLICAR (v); DAR (v),ste-0873,GIVE,v,via_alternativa,PUBLICAR (v)
+nao_aprovada,,dispor de,loc,TER (v),ste-0919,HAVE,v,via_alternativa,TER (v)
+nao_aprovada,,distinto,adj,DIFERENTE (adj),ste-0532,DIFFERENT,adj,via_alternativa,DIFERENTE (adj)
+nao_aprovada,,diversos,pron,VÁRIOS (pron),,,,sem_correspondencia,
+aprovada,172,DIVIDIR,v,Separar em 2 ou mais partes.,ste-0577,DIVIDE,v,E,
+aprovada,173,DOCUMENTAR,v,Registrar informações em um texto.,ste-1552,RECORD,v,P,
+aprovada,174,DOCUMENTO,s,Texto ou arquivo com informações registradas.,,,,sem_correspondencia,
+aprovada,175,DURAÇÃO,s,Tempo entre o início e o fim de algo.,ste-1387,PERIOD,n,P,
+aprovada,176,DURANTE,prep,No período de.,ste-0603,DURING,prep,E,
+aprovada,177,E,conj,Liga palavras ou frases do mesmo tipo.,ste-0119,AND,conj,E,
+nao_aprovada,,e/ou,conj,OU (conj); E (conj) — escolha um,ste-1328,OR,conj,via_alternativa,OU (conj)
+nao_aprovada,,efetivamente,adv,— remova a palavra,,,,sem_correspondencia,
+nao_aprovada,,efetivar,v,APLICAR (v),ste-0134,APPLY,v,via_alternativa,APLICAR (v)
+nao_aprovada,,efetuar,v,FAZER (v) — ou verbo específico,ste-0578,DO,v,via_alternativa,FAZER (v)
+aprovada,178,EFEITO,s,Resultado de uma ação ou de uma alteração.,ste-0617,EFFECT,n,E,
+nao_aprovada,,ele,pron,ESTE (pron) — ou repita o substantivo,ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+nao_aprovada,,dele,pron,— repita o substantivo,,,,sem_correspondencia,
+nao_aprovada,,elaborar,v,CRIAR (v); ESCREVER (v),ste-1182,MAKE,v,via_alternativa,CRIAR (v)
+nao_aprovada,,eliminar,v,EXCLUIR (v); REMOVER (v),ste-0671,ERASE,v,via_alternativa,EXCLUIR (v)
+aprovada,179,EM,prep,"Indica lugar, tempo ou estado.",ste-0988,IN,prep,E,
+nao_aprovada,,em nível de,loc,EM (prep) — ou remova a locução,ste-0988,IN,prep,via_alternativa,EM (prep)
+nao_aprovada,,em razão de,loc,POR CAUSA DE (prep),ste-0211,BECAUSE OF,prep,via_alternativa,POR CAUSA DE (prep)
+nao_aprovada,,em relação a,loc,SOBRE (prep); COMPARAR (v),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+nao_aprovada,,em virtude de,loc,POR CAUSA DE (prep),ste-0211,BECAUSE OF,prep,via_alternativa,POR CAUSA DE (prep)
+aprovada,180,EM VEZ DE,prep,No lugar de.,,,,sem_correspondencia,
+nao_aprovada,,embora,conj,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+nao_aprovada,,empregar,v,USAR (v),ste-2105,USE,v,via_alternativa,USAR (v)
+aprovada,181,ENCAMINHAR,v,"Enviar algo que você recebeu para outra pessoa, outra equipe ou outro sistema.",ste-1710,SEND,v,P,
+nao_aprovada,,encerrar,v,TERMINAR (v); PARAR (v); FECHAR (v),ste-0373,COMPLETE,v,via_alternativa,TERMINAR (v)
+aprovada,182,ENCONTRAR,v,"Saber onde algo está ou qual é a causa de algo, depois de procurar.",ste-0775,FIND,v,E,
+nao_aprovada,,endereçar,v,RESOLVER (v),,,,sem_correspondencia,
+aprovada,183,ENQUANTO,conj,Durante o tempo em que.,ste-2165,WHILE,conj,E,
+aprovada,184,ENTENDER,v,Saber o significado ou a causa de algo.,,,,sem_correspondencia,
+nao_aprovada,,então,adv,PORTANTO (conj); DEPOIS (adv),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+aprovada,185,ENTRADA,s,"Dados, um documento ou um item que um sistema ou uma etapa de um processo recebe para processar. Para a entrada do dicionário, use o nome técnico (04-termos-tecnicos.md, NT-25).",ste-1034,INPUT,n,E,
+aprovada,186,ENTRAR,v,Começar uma sessão em um sistema com as suas credenciais.,,,,sem_correspondencia,
+aprovada,187,ENTRE,prep,No espaço ou no intervalo que separa 2 itens.,ste-0224,BETWEEN,prep,E,
+nao_aprovada,,entretanto,conj,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+aprovada,188,ENVIAR,v,"Fazer dados, uma mensagem ou um arquivo ir para um destino.",ste-1710,SEND,v,E,
+aprovada,189,EQUIPAMENTO,s,"Item físico de hardware, por exemplo um servidor, um switch ou um disco.",ste-0667,EQUIPMENT,n,E,
+aprovada,190,EQUIPE,s,Grupo de pessoas que fazem as mesmas tarefas ou que têm o mesmo objetivo.,ste-1398,PERSONNEL,n,P,
+aprovada,191,ERRO,s,Ação ou resultado incorreto.,ste-0674,ERROR,n,E,
+nao_aprovada,,errado,adj,INCORRETO (adj),ste-1005,INCORRECT,adj,via_alternativa,INCORRETO (adj)
+aprovada,192,ESCOLHER,v,Decidir qual item usar entre 2 ou mais opções.,ste-1707,SELECT,v,E,
+nao_aprovada,,esconder,v,OCULTAR (v),,,,sem_correspondencia,
+aprovada,193,ESCREVER,v,Colocar palavras ou caracteres em um texto ou em um arquivo.,ste-2189,WRITE,v,E,
+aprovada,194,ESCRITA,s,"Ação de escrever um texto. Para dados, use GRAVAÇÃO (s) ou os nomes técnicos ""operação de escrita"" e ""permissão de escrita"" (04-termos-tecnicos.md).",,,,sem_correspondencia,
+aprovada,195,ESPAÇO,s,Quantidade de memória ou de disco livre para uso.,ste-1811,SPACE,n,E,
+aprovada,196,ESPECÍFICO,adj,Que é apenas para um item ou para uma condição.,ste-0482,DEDICATED,adj,P,
+aprovada,197,ESPERADO,adj,"Que é o resultado correto de uma ação, de acordo com o procedimento ou o requisito. Adjetivo com entrada própria (regra D3).",,,,sem_correspondencia,
+nao_aprovada,,esperar,v,AGUARDAR (v); ACEITAR (v); PRECISAR (v),ste-2138,WAIT,v,via_alternativa,AGUARDAR (v)
+aprovada,198,ESQUERDO,adj,Do lado esquerdo.,ste-1117,LEFT,adj,E,
+nao_aprovada,,essencial,adj,NECESSÁRIO (adj),ste-1263,NECESSARY,adj,via_alternativa,NECESSÁRIO (adj)
+nao_aprovada,,esse,pron,ESTE (pron),ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+aprovada,199,ESTADO,s,"Condição de um sistema ou de um componente em um momento. Em prosa, use ESTADO, não ""status"".",ste-0392,CONDITION,n,P,
+aprovada,200,ESTAR,v,Ter um estado ou uma posição em um momento.,ste-0209,BE,v,E,
+aprovada,201,ESTE,pron,Indica o item de que o texto fala agora.,ste-1974,THIS,pron,E,
+aprovada,202,ESTIMAR,v,Calcular um valor antes de saber o valor real.,,,,sem_correspondencia,
+nao_aprovada,,estipular,v,DEFINIR (v),,,,sem_correspondencia,
+aprovada,203,ESTRUTURA,s,Organização das partes de um item.,ste-1886,STRUCTURE,n,E,
+aprovada,204,ETAPA,s,"Parte de um processo, com início e fim definidos.",ste-1861,STEP,n,P,
+nao_aprovada,,etc.,abrev,POR EXEMPLO (adv) — ou escreva a lista completa,ste-0812,FOR EXAMPLE,,via_alternativa,POR EXEMPLO (adv)
+aprovada,205,EVENTO,s,Algo que acontece em um momento e que um sistema pode registrar.,,,,sem_correspondencia,
+nao_aprovada,,eventualmente,adv,"— escreva a condição e o efeito (02-regras.md, R3.8)",,,,sem_correspondencia,
+nao_aprovada,,evidenciar,v,MOSTRAR (v),ste-1749,SHOW,v,via_alternativa,MOSTRAR (v)
+aprovada,206,EVITAR,v,Fazer uma ação para que um evento não aconteça.,ste-1450,PREVENT,v,P,
+aprovada,207,EXATO,adj,Sem diferença do valor correto.,ste-0036,ACCURATE,adj,E,
+nao_aprovada,,examinar,v,ANALISAR (v); VERIFICAR (v),ste-1184,MAKE SURE,v,via_alternativa,ANALISAR (v)
+aprovada,208,EXCETO,prep,Sem contar o item que a frase indica.,,,,sem_correspondencia,
+aprovada,209,EXCLUIR,v,Fazer um item não existir mais. O item não volta a existir sem um backup.,ste-0671,ERASE,v,P,
+aprovada,210,EXCLUSÃO,s,Ação de excluir um item.,,,,sem_correspondencia,
+nao_aprovada,,exclusivamente,adv,APENAS (adv),ste-1313,ONLY,adv,via_alternativa,APENAS (adv)
+aprovada,211,EXECUÇÃO,s,Período em que um computador processa um programa ou um comando.,ste-1321,OPERATION,n,P,
+aprovada,212,EXECUTAR,v,"Fazer um computador processar um comando, um script, um programa ou um deploy.",ste-1320,OPERATE,v,P,
+aprovada,213,EXEMPLO,s,Item que mostra como algo é ou como algo funciona.,ste-0694,EXAMPLE,n,E,
+nao_aprovada,,exibir,v,MOSTRAR (v),ste-1749,SHOW,v,via_alternativa,MOSTRAR (v)
+nao_aprovada,,exigir,v,PRECISAR (v); DEVER (v),ste-1258,MUST,v,via_alternativa,PRECISAR (v)
+aprovada,214,EXISTIR,v,Estar em um lugar ou em um sistema.,,,,sem_correspondencia,
+nao_aprovada,,experimentar,v,TESTAR (v),,,,sem_correspondencia,
+aprovada,215,EXPLICAR,v,Informar a causa ou o funcionamento de algo para uma pessoa entender.,,,,sem_correspondencia,
+aprovada,216,EXTERNO,adj,Que está fora de um sistema ou de uma organização.,ste-0729,EXTERNAL,adj,E,
+nao_aprovada,,facilmente,adv,— remova a palavra,,,,sem_correspondencia,
+aprovada,217,FALHA,s,Condição em que um sistema ou um componente não funciona corretamente.,ste-1186,MALFUNCTION,n,P,
+aprovada,218,FALHAR,v,"Não ter sucesso em uma ação, em uma operação ou em um teste.",,,,sem_correspondencia,
+aprovada,219,FALSO,adj,Que não é verdadeiro.,,,,sem_correspondencia,
+nao_aprovada,,favor,s,— use o imperativo,,,,sem_correspondencia,
+aprovada,220,FAZER,v,Criar um resultado com uma ação. Use apenas quando não existe um verbo mais específico.,ste-0578,DO,v,E,
+nao_aprovada,,fazer com que,loc,CAUSAR (v) — ou verbo específico,ste-0295,CAUSE,v,via_alternativa,CAUSAR (v)
+nao_aprovada,,fazer uso de,loc,USAR (v),ste-2105,USE,v,via_alternativa,USAR (v)
+aprovada,221,FECHADO,adj,"Que não permite acesso, conexão ou alteração.",,,,sem_correspondencia,
+aprovada,222,FECHAR,v,"Fazer um arquivo, uma janela ou uma conexão parar de estar disponível.",ste-0340,CLOSE,v,P,
+aprovada,223,FERRAMENTA,s,Programa ou objeto que você usa para fazer uma tarefa.,ste-1999,TOOL,n,E,
+aprovada,224,FICAR,v,"Começar a estar em um estado novo. Use como verbo de ligação apenas para um estado novo, depois de um evento.",ste-0212,BECOME,v,E,
+aprovada,225,FILTRAR,v,Mostrar ou manter apenas os itens que estão de acordo com uma condição.,,,,sem_correspondencia,
+aprovada,226,FIM,s,Último ponto de algo.,ste-0648,END,n,E,
+aprovada,227,FINAL,adj,Que é o último de uma sequência.,ste-1100,LAST,adj,P,
+nao_aprovada,,finalidade,s,OBJETIVO (s),,,,sem_correspondencia,
+nao_aprovada,,finalizar,v,TERMINAR (v); PARAR (v),ste-0373,COMPLETE,v,via_alternativa,TERMINAR (v)
+nao_aprovada,,finalmente,adv,DEPOIS (adv) — ou remova,ste-1961,THEN,adv,via_alternativa,DEPOIS (adv)
+aprovada,228,FIXO,adj,Que tem sempre o mesmo valor ou a mesma posição.,ste-0409,CONSTANT,adj,P,
+aprovada,229,FLUXO,s,"Sequência de passos ou de dados, do início ao fim.",ste-0800,FLOW,n,P,
+aprovada,230,FORA DE,prep,"Na parte externa de um lugar, de um grupo ou de um sistema.",ste-1340,OUT OF,prep,E,
+aprovada,231,FORMA,s,"Modo como uma ação acontece ou como um item funciona. Para a forma escrita de uma palavra, ver a regra D7.",,,,sem_correspondencia,
+aprovada,232,FORMATO,s,Estrutura e regras de organização de dados.,,,,sem_correspondencia,
+aprovada,233,FORNECER,v,Dar algo que outra pessoa ou outro sistema precisa.,ste-1910,SUPPLY,v,E,
+aprovada,234,FREQUÊNCIA,s,Número de vezes que um evento acontece em um período.,ste-1522,RATE,n,P,
+nao_aprovada,,frequentemente,adv,— dê a frequência exata,,,,sem_correspondencia,
+aprovada,235,FUNCIONALIDADE,s,Uma capacidade que um software dá ao usuário.,ste-0842,FUNCTION,n,P,
+aprovada,236,FUNCIONAR,v,Fazer o trabalho esperado.,ste-1320,OPERATE,v,E,
+nao_aprovada,,fundamental,adj,NECESSÁRIO (adj); IMPORTANTE (adj),ste-1263,NECESSARY,adj,via_alternativa,NECESSÁRIO (adj)
+nao_aprovada,,garantir,v,VERIFICAR (v),ste-1184,MAKE SURE,v,via_alternativa,VERIFICAR (v)
+nao_aprovada,,geralmente,adv,APROXIMADAMENTE (adv) — ou dê a frequência,ste-0142,APPROXIMATELY,adv,via_alternativa,APROXIMADAMENTE (adv)
+aprovada,237,GERAR,v,Fazer existir algo como resultado de um processo.,,,,sem_correspondencia,
+aprovada,238,GERENCIAR,v,"Controlar a criação, a alteração e a exclusão de itens.",,,,sem_correspondencia,
+aprovada,239,GRÁFICO,s,"Imagem que mostra dados com linhas, barras ou áreas.",,,,sem_correspondencia,
+aprovada,240,GRANDE,adj,"Com tamanho ou quantidade maior que o normal. Escreva o valor (02-regras.md, R6.4).",ste-1099,LARGE,adj,E,
+aprovada,241,GRAVAR,v,"Colocar dados em um disco, em um arquivo ou em um banco de dados, para usar os dados depois.",ste-2189,WRITE,v,P,
+aprovada,242,GRAVE,adj,"Que faz um serviço parar, que causa uma perda de dados ou que causa um dano a pessoas.",,,,sem_correspondencia,
+aprovada,243,GRUPO,s,Conjunto de itens ou de pessoas com uma característica comum.,ste-0900,GROUP,n,E,
+nao_aprovada,,guardar,v,ARMAZENAR (v); MANTER (v),ste-1087,KEEP,v,via_alternativa,ARMAZENAR (v)
+nao_aprovada,,habilitar,v,ATIVAR (v),ste-0044,ACTIVATE,v,via_alternativa,ATIVAR (v)
+nao_aprovada,,haja vista,loc,PORQUE (conj),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+nao_aprovada,,haver,v,EXISTIR (v); TER (v),ste-0919,HAVE,v,via_alternativa,EXISTIR (v)
+aprovada,244,HISTÓRICO,s,Lista de eventos ou de alterações em ordem de tempo.,,,,sem_correspondencia,
+aprovada,245,HORA,s,"Momento do dia, no formato `HH:MM` e com o fuso horário (02-regras.md, R8.5). Para uma duração, escreva o número e o símbolo h (R8.4).",ste-1991,TIME,n,P,
+aprovada,246,IDENTIFICAR,v,Saber ou mostrar qual é um item.,ste-0964,IDENTIFY,v,E,
+nao_aprovada,,idêntico,adj,IGUAL (adj),ste-0663,EQUAL,adj,via_alternativa,IGUAL (adj)
+aprovada,247,IGUAL,adj,Com o mesmo valor ou o mesmo conteúdo.,ste-0663,EQUAL,adj,E,
+aprovada,248,IMEDIATAMENTE,adv,Sem aguardar.,ste-0971,IMMEDIATELY,adv,E,
+aprovada,249,IMPACTO,s,Efeito de uma alteração ou de uma falha em um sistema ou nas pessoas.,,,,sem_correspondencia,
+nao_aprovada,,impactar,v,AFETAR (v),,,,sem_correspondencia,
+aprovada,250,IMPEDIR,v,Não permitir que algo aconteça.,ste-1450,PREVENT,v,E,
+aprovada,251,IMPORTANTE,adj,Que tem um efeito grande no resultado.,ste-0979,IMPORTANT,adj,E,
+nao_aprovada,,imprescindível,adj,NECESSÁRIO (adj),ste-1263,NECESSARY,adj,via_alternativa,NECESSÁRIO (adj)
+aprovada,252,IMPRIMIR,v,Gerar uma cópia em papel.,,,,sem_correspondencia,
+aprovada,253,INATIVO,adj,Que não está em funcionamento ou em uso.,,,,sem_correspondencia,
+nao_aprovada,,incluir,v,ADICIONAR (v); CONTER (v),ste-0050,ADD,v,via_alternativa,ADICIONAR (v)
+aprovada,254,INCOMPATÍVEL,adj,Que não funciona corretamente com outro item.,,,,sem_correspondencia,
+aprovada,255,INCORRETO,adj,Que não está correto.,ste-1005,INCORRECT,adj,E,
+aprovada,256,INDICAR,v,Mostrar um valor ou uma condição.,ste-1749,SHOW,v,P,
+aprovada,257,INDISPONÍVEL,adj,Que não é possível usar ou obter agora.,,,,sem_correspondencia,
+aprovada,258,INFERIOR,adj,Que está na parte de baixo.,ste-0243,BOTTOM,adj,E,
+aprovada,259,INFORMAÇÃO,s,Conteúdo que uma pessoa ou um sistema dá a outra pessoa ou a outro sistema.,ste-1020,INFORMATION,n,E,
+aprovada,260,INFORMAR,v,Dar uma informação a uma pessoa ou a um sistema.,ste-1947,TELL,v,E,
+aprovada,261,INICIAL,adj,Que existe ou que acontece no início.,ste-1025,INITIAL,adj,E,
+nao_aprovada,,inicialmente,adv,PRIMEIRO (num),ste-0784,FIRST,adv,via_alternativa,PRIMEIRO (num)
+aprovada,262,INICIAR,v,"Fazer um processo, um serviço ou um programa começar a funcionar.",ste-1853,START,v,P,
+aprovada,263,INÍCIO,s,Primeiro ponto de algo.,ste-1852,START,n,E,
+nao_aprovada,,inserir,v,"COLOCAR (v); ADICIONAR (v) — para texto, use o verbo técnico digitar",ste-1502,PUT,v,via_alternativa,COLOCAR (v)
+nao_aprovada,,inspecionar,v,ANALISAR (v); VERIFICAR (v),ste-1184,MAKE SURE,v,via_alternativa,ANALISAR (v)
+aprovada,264,INSTALAÇÃO,s,Ação de instalar ou o resultado desta ação.,ste-1042,INSTALLATION,n,E,
+aprovada,265,INSTALAR,v,Colocar um programa ou um equipamento em um sistema e preparar o item para uso.,ste-1041,INSTALL,v,E,
+aprovada,266,INSTRUÇÃO,s,"Frase no imperativo que informa uma ação ao leitor. Para o texto que o leitor digita no terminal, use o nome técnico ""comando"" (04-termos-tecnicos.md).",ste-1045,INSTRUCTION,n,E,
+aprovada,267,INTERNO,adj,Que está dentro de um sistema ou de uma organização.,ste-1063,INTERNAL,adj,E,
+nao_aprovada,,interromper,v,PARAR (v); PAUSAR (v),ste-1868,STOP,v,via_alternativa,PARAR (v)
+aprovada,268,INTERVALO,s,Tempo entre 2 eventos.,ste-1067,INTERVAL,n,E,
+aprovada,269,INVÁLIDO,adj,Que não está de acordo com as regras e que o sistema não aceita.,,,,sem_correspondencia,
+aprovada,270,IR,v,"Mover para outro lugar, também na interface ou no sistema de arquivos. Nota: ""vai"" + infinitivo é o futuro aprovado (02-regras.md, R3.1), uma forma verbal e não outro significado de IR (regra D2).",ste-0880,GO,v,E,
+nao_aprovada,,isso,pron,ESTE (pron) — com o substantivo,ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+nao_aprovada,,isto é,loc,— divida a frase em 2 frases,,,,sem_correspondencia,
+aprovada,271,ITEM,s,Cada uma das partes de uma lista ou de um conjunto.,ste-1079,ITEM,n,E,
+aprovada,272,JÁ,adv,Antes deste momento.,,,,sem_correspondencia,
+nao_aprovada,,já que,loc,PORQUE (conj),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+nao_aprovada,,jogar,v,COLOCAR (v); MOVER (v),ste-1502,PUT,v,via_alternativa,COLOCAR (v)
+aprovada,273,JUNTAR,v,Colocar 2 ou mais itens no mesmo lugar ou no mesmo conjunto.,ste-0355,COLLECT,v,P,
+nao_aprovada,,junto a,loc,COM (prep),ste-2180,WITH,prep,via_alternativa,COM (prep)
+aprovada,274,LADO,s,"Uma das partes de algo, à direita ou à esquerda.",ste-1751,SIDE,n,E,
+aprovada,275,LEITURA,s,Ação de obter dados ou de ler um texto.,,,,sem_correspondencia,
+aprovada,276,LENTO,adj,"Que precisa de mais tempo que o normal. Escreva o valor (02-regras.md, R6.4).",ste-1778,SLOW,adj,E,
+aprovada,277,LER,v,Obter o conteúdo de um texto ou de uma fonte de dados.,ste-1526,READ,v,E,
+nao_aprovada,,levantar,v,IDENTIFICAR (v); INICIAR (v),ste-0964,IDENTIFY,v,via_alternativa,IDENTIFICAR (v)
+nao_aprovada,,levar,v,DEMORAR (v); MOVER (v),ste-1253,MOVE,v,via_alternativa,DEMORAR (v)
+nao_aprovada,,lhe,pron,VOCÊ (pron) — ou reescreva,ste-2195,YOU,pron,via_alternativa,VOCÊ (pron)
+aprovada,278,LIBERAR,v,Fazer um recurso ficar disponível de novo.,ste-1582,RELEASE,v,E,
+aprovada,279,LIGAR,v,Fornecer energia a um equipamento para que o equipamento comece a funcionar.,ste-0650,ENERGIZE,v,E,
+aprovada,280,LIMITAR,v,Definir um valor máximo para algo.,,,,sem_correspondencia,
+aprovada,281,LIMITE,s,Valor máximo ou mínimo permitido.,ste-1137,LIMIT,n,E,
+aprovada,282,LIMPAR,v,"Remover o conteúdo de um campo, de um cache ou de uma área, sem excluir o item.",ste-0328,CLEAN,v,P,
+aprovada,283,LINHA,s,"Série horizontal de itens ou de caracteres em uma tabela, em um arquivo ou em uma tela.",ste-1668,ROW,n,P,
+aprovada,284,LISTA,s,"Série de itens, um depois do outro.",,,,sem_correspondencia,
+aprovada,285,LISTAR,v,Mostrar itens em uma lista.,,,,sem_correspondencia,
+aprovada,286,LIVRE,adj,Que não está em uso e que você pode usar.,ste-0827,FREE,adj,P,
+aprovada,287,LOCAL,adj,"Que está no seu computador ou na sua rede, não em um sistema remoto.",ste-1152,LOCAL,adj,E,
+nao_aprovada,,localizar,v,ENCONTRAR (v),ste-0775,FIND,v,via_alternativa,ENCONTRAR (v)
+nao_aprovada,,logo,conj,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+nao_aprovada,,logo que,loc,QUANDO (conj),ste-2158,WHEN,conj,via_alternativa,QUANDO (conj)
+aprovada,288,LONGO,adj,Com tamanho ou duração maior que o normal.,ste-1158,LONG,adj,E,
+aprovada,289,LUGAR,s,Ponto ou área onde algo está.,ste-1155,LOCATION,n,E,
+aprovada,290,EMPRESA,s,Organização que vende produtos ou serviços.,,,,sem_correspondencia,
+aprovada,291,FORNECEDOR,s,Empresa que vende um produto ou um serviço a outra empresa.,,,,sem_correspondencia,
+aprovada,292,DOCUMENTAÇÃO,s,"Conjunto dos documentos sobre um produto, um sistema ou um processo.",,,,sem_correspondencia,
+aprovada,293,ENERGIA,s,Eletricidade que faz um equipamento funcionar.,,,,sem_correspondencia,
+aprovada,294,IDEMPOTENTE,adj,Que tem o mesmo resultado se você executar a operação 1 vez ou mais vezes.,,,,sem_correspondencia,
+aprovada,295,EXCEÇÃO,s,"Condição em que uma regra não se aplica. Para a exceção de código, use o nome técnico (04-termos-tecnicos.md).",,,,sem_correspondencia,
+aprovada,296,JUNTO,adj,Que funciona ou está com outro item ao mesmo tempo.,,,,sem_correspondencia,
+aprovada,297,DESCONHECIDO,adj,Que ninguém sabe ou identificou.,ste-2064,UNKNOWN,adj,E,
+nao_aprovada,,desejar,v,PRECISAR (v) — ou escreva a condição exata,,,,sem_correspondencia,
+nao_aprovada,,lembrar,v,— escreva a ação no imperativo,,,,sem_correspondencia,
+nao_aprovada,,estabelecer,v,DEFINIR (v); CRIAR (v),ste-1182,MAKE,v,via_alternativa,DEFINIR (v)
+nao_aprovada,,demais,pron,OUTRO (pron),ste-1336,OTHER,pron,via_alternativa,OUTRO (pron)
+nao_aprovada,,esgotar,v,— escreva o valor do recurso,,,,sem_correspondencia,
+aprovada,298,DIZER,v,"Ter um conteúdo escrito. O sujeito é um texto, uma regra ou um log.",,,,sem_correspondencia,
+aprovada,299,FALTAR,v,Não existir ou não estar no lugar em que precisa estar.,,,,sem_correspondencia,
+aprovada,300,DÚVIDA,s,Condição em que uma pessoa não sabe se um fato é verdadeiro ou se uma decisão está correta.,,,,sem_correspondencia,
+aprovada,301,FATO,s,Informação que uma pessoa pode verificar.,ste-0742,FACT,n,E,
+aprovada,302,GERAL,adj,Que se aplica a todos os itens ou à maioria dos itens de um grupo.,ste-0858,GENERAL,adj,E,
+aprovada,303,ESTÁVEL,adj,Que não tem alterações frequentes.,ste-1845,STABLE,adj,E,
+aprovada,304,DISTRIBUIR,v,Dividir itens ou trabalho entre 2 ou mais destinos.,,,,sem_correspondencia,
+aprovada,305,ESTRANGEIRO,adj,Que é de outro país ou de outra língua.,,,,sem_correspondencia,
+aprovada,306,FAIXA,s,Conjunto de valores entre um valor mínimo e um valor máximo.,ste-1519,RANGE,n,E,
+aprovada,307,ENVIO,s,"Ação de enviar dados, uma mensagem ou um arquivo.",,,,sem_correspondencia,
+aprovada,308,FORMAL,adj,Que segue um processo definido e que tem um registro escrito.,,,,sem_correspondencia,
+aprovada,309,INDEPENDENTE,adj,Que não depende de outro item.,,,,sem_correspondencia,
+aprovada,310,IDEIA,s,Plano ou proposta que uma pessoa tem.,,,,sem_correspondencia,
+aprovada,311,FÍSICO,adj,"Que é um objeto real, não um software.",,,,sem_correspondencia,
+aprovada,312,MAIOR,adj,"Com mais tamanho, mais quantidade ou mais valor que outro item.",,,,sem_correspondencia,
+aprovada,313,MAIORIA,s,A parte maior de um grupo.,,,,sem_correspondencia,
+aprovada,314,MAIS,adv,Em quantidade ou em nível maior.,ste-1246,MORE,adv,E,
+nao_aprovada,,mandar,v,ENVIAR (v),ste-1710,SEND,v,via_alternativa,ENVIAR (v)
+aprovada,315,MANTER,v,Fazer algo continuar no mesmo estado ou no mesmo lugar.,ste-1087,KEEP,v,E,
+nao_aprovada,,manipular,v,ALTERAR (v); USAR (v),ste-0308,CHANGE,v,via_alternativa,ALTERAR (v)
+aprovada,316,MANUAL,adj,"Que uma pessoa faz, sem automação.",ste-1189,MANUAL,adj,E,
+aprovada,317,MANUALMENTE,adv,"Por uma pessoa, sem automação.",ste-1191,MANUALLY,adv,E,
+aprovada,318,MANUTENÇÃO,s,Trabalho que mantém um sistema funcionando corretamente.,ste-1180,MAINTENANCE,n,E,
+aprovada,319,MARCAR,v,Colocar um sinal em um item para identificar o item.,,,,sem_correspondencia,
+aprovada,320,MAS,conj,Indica uma diferença ou um limite ao texto anterior.,ste-0268,BUT,conj,E,
+nao_aprovada,,matar,v,PARAR (v),ste-1868,STOP,v,via_alternativa,PARAR (v)
+aprovada,321,MÁXIMO,adj,O maior valor permitido ou possível.,ste-1204,MAXIMUM,adj,E,
+aprovada,322,MEDIDA,s,Valor que você obtém quando mede algo.,,,,sem_correspondencia,
+nao_aprovada,,mediante,prep,COM (prep); DEPOIS DE (prep),ste-2180,WITH,prep,via_alternativa,COM (prep)
+aprovada,323,MEDIR,v,"Obter um valor, por exemplo um tempo ou um tamanho, com uma ferramenta.",ste-1207,MEASURE,v,E,
+aprovada,324,MELHORAR,v,Fazer algo ficar melhor.,,,,sem_correspondencia,
+nao_aprovada,,mencionado,adj,ESTE (pron),ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+aprovada,325,MENOR,adj,"Com menos tamanho, menos quantidade ou menos valor que outro item.",ste-1122,LESS,adj,P,
+aprovada,326,MENOS,adv,Em quantidade ou em nível menor.,,,,sem_correspondencia,
+aprovada,327,MENSAGEM,s,Texto que um sistema ou uma pessoa envia ou mostra.,,,,sem_correspondencia,
+aprovada,328,MÊS,s,Cada um dos 12 períodos de um ano.,,,,sem_correspondencia,
+aprovada,329,MESMO,adj,Que não é diferente de outro item.,ste-1678,SAME,adj,E,
+nao_aprovada,,mesmo que,loc,MAS (conj); SE (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+aprovada,330,METADE,s,Uma de 2 partes iguais.,,,,sem_correspondencia,
+nao_aprovada,,mexer,v,ALTERAR (v),ste-0308,CHANGE,v,via_alternativa,ALTERAR (v)
+aprovada,331,MÍNIMO,adj,O menor valor permitido ou possível.,ste-1224,MINIMUM,adj,E,
+aprovada,332,MINUTO,s,Período de 60 s. Símbolo depois de um número: min.,,,,sem_correspondencia,
+nao_aprovada,,mitigar,v,DIMINUIR (v),ste-0480,DECREASE,v,via_alternativa,DIMINUIR (v)
+aprovada,333,MODELO,s,Estrutura padrão que você usa para criar itens iguais.,,,,sem_correspondencia,
+nao_aprovada,,modificar,v,ALTERAR (v),ste-0308,CHANGE,v,via_alternativa,ALTERAR (v)
+aprovada,334,MODO,s,Estado de funcionamento que um usuário ou uma configuração escolhe para um sistema.,ste-1235,MODE,n,E,
+aprovada,335,MOMENTO,s,Ponto específico no tempo.,ste-1991,TIME,n,P,
+aprovada,336,MONITORAMENTO,s,"Ação de monitorar um sistema, sem parar, para encontrar alterações ou problemas.",,,,sem_correspondencia,
+aprovada,337,MONITORAR,v,Ver os dados de um sistema durante um tempo para encontrar alterações ou problemas.,ste-1243,MONITOR,v,E,
+aprovada,338,MOSTRAR,v,Fazer algo ficar visível para uma pessoa.,ste-1749,SHOW,v,E,
+nao_aprovada,,motivo,s,CAUSA (s),ste-0294,CAUSE,n,via_alternativa,CAUSA (s)
+aprovada,339,MOVER,v,Fazer um item ir de um lugar para outro. O item não está mais no lugar original.,ste-1253,MOVE,v,E,
+nao_aprovada,,mudar,v,ALTERAR (v); MOVER (v),ste-0308,CHANGE,v,via_alternativa,ALTERAR (v)
+nao_aprovada,,muito,adv,— dê o valor exato; MAIS (adv),ste-1246,MORE,adv,via_alternativa,MAIS (adv)
+aprovada,340,NÃO,adv,Indica negação.,ste-1283,NOT,adv,E,
+nao_aprovada,,não obstante,loc,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+aprovada,341,NECESSÁRIO,adj,Que precisa existir ou acontecer para obter um resultado.,ste-1263,NECESSARY,adj,E,
+nao_aprovada,,necessariamente,adv,DEVER (v) — ou remova,ste-1258,MUST,v,via_alternativa,DEVER (v)
+aprovada,342,NECESSIDADE,s,O que uma pessoa ou um sistema precisa.,,,,sem_correspondencia,
+nao_aprovada,,necessitar,v,PRECISAR (v),,,,sem_correspondencia,
+aprovada,343,NEM,conj,E também não.,,,,sem_correspondencia,
+aprovada,344,NENHUM,pron,Nem um único item.,ste-1278,NONE,pron,E,
+aprovada,345,NÍVEL,s,Posição em uma escala.,ste-1126,LEVEL,n,P,
+nao_aprovada,,no entanto,loc,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+nao_aprovada,,no que diz respeito a,loc,SOBRE (prep),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+nao_aprovada,,no que tange a,loc,SOBRE (prep),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+nao_aprovada,,no sentido de,loc,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+aprovada,346,NOME,s,Palavra ou conjunto de caracteres que identifica um item.,ste-1259,NAME,n,E,
+aprovada,347,NORMA,s,Documento com regras obrigatórias.,,,,sem_correspondencia,
+aprovada,348,NORMAL,adj,De acordo com o estado comum de um sistema.,ste-2106,USUAL,adj,P,
+nao_aprovada,,normalmente,adv,APROXIMADAMENTE (adv) — ou dê a frequência,ste-0142,APPROXIMATELY,adv,via_alternativa,APROXIMADAMENTE (adv)
+nao_aprovada,,nós,pron,"— escreva o sujeito real. Nota: ""nós"", plural do nome técnico ""nó"" (04-termos-tecnicos.md, NT-12), é permitido depois de um artigo, de uma contração ou de um número (regra D11).",,,,sem_correspondencia,
+aprovada,349,NOTA,s,"Palavra de sinalização de uma informação a mais, que não é um aviso. Use apenas da forma que 02-regras.md, seção 7, define.",,,,sem_correspondencia,
+nao_aprovada,,notificar,v,INFORMAR (v); ENVIAR (v),ste-1947,TELL,v,via_alternativa,INFORMAR (v)
+nao_aprovada,,novamente,adv,DE NOVO (adv),ste-0075,AGAIN,adv,via_alternativa,DE NOVO (adv)
+aprovada,350,NOVO,adj,"Que começa a existir, a funcionar ou a ser usado depois de outro item ou depois de um evento. Não use para comparar um item com a data do texto (02-regras.md, R9.4).",ste-1270,NEW,adj,E,
+aprovada,351,NÚMERO,s,Valor que indica uma quantidade ou uma posição.,ste-1288,NUMBER,n,E,
+aprovada,352,NUNCA,adv,Em nenhum momento.,,,,sem_correspondencia,
+aprovada,353,O,art,Artigo definido masculino. Indica um item conhecido ou que o texto já indicou.,ste-1958,THE,art,E,
+nao_aprovada,,o mesmo,pron,ESTE (pron) — ou repita o substantivo,ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+nao_aprovada,,o qual,pron,QUE (pron),ste-1957,THAT,pron,via_alternativa,QUE (pron)
+nao_aprovada,,o senhor,pron,VOCÊ (pron) — ou use o imperativo,ste-2195,YOU,pron,via_alternativa,VOCÊ (pron)
+aprovada,354,OBJETIVO,s,Resultado que uma ação ou um processo precisa obter.,,,,sem_correspondencia,
+nao_aprovada,,objetivar,v,OBJETIVO (s),,,,sem_correspondencia,
+aprovada,355,OBRIGATÓRIO,adj,Que você precisa fazer ou usar.,ste-1187,MANDATORY,adj,E,
+nao_aprovada,,obrigatoriamente,adv,DEVER (v); OBRIGATÓRIO (adj),ste-1258,MUST,v,via_alternativa,DEVER (v)
+aprovada,356,OBSOLETO,adj,"Que ainda existe, mas que não tem mais suporte e que você não deve usar.",,,,sem_correspondencia,
+nao_aprovada,,observação,s,NOTA (s),,,,sem_correspondencia,
+nao_aprovada,,observar,v,"VER (v); ANALISAR (v) — para ""Observe que"", use NOTA",ste-1703,SEE,v,via_alternativa,VER (v)
+aprovada,357,OBTER,v,Começar a ter algo.,ste-0866,GET,v,E,
+aprovada,358,OCULTAR,v,Fazer algo não estar visível.,,,,sem_correspondencia,
+aprovada,359,OCUPAR,v,Usar um espaço de memória ou de disco.,,,,sem_correspondencia,
+nao_aprovada,,ocorrer,v,ACONTECER (v),ste-1296,OCCUR,v,via_alternativa,ACONTECER (v)
+aprovada,360,ONDE,adv,"Em que lugar (uma pasta, um servidor ou uma tela).",ste-2160,WHERE,conj,P,
+aprovada,361,OPÇÃO,s,Um dos itens que o usuário pode escolher.,ste-0106,ALTERNATIVE,n,P,
+aprovada,362,OPCIONAL,adj,Que não é obrigatório.,ste-1327,OPTIONAL,adj,E,
+aprovada,363,OPERAÇÃO,s,Ação que um sistema faz.,ste-1321,OPERATION,n,E,
+nao_aprovada,,operacionalizar,v,FAZER (v) — ou verbo específico,ste-0578,DO,v,via_alternativa,FAZER (v)
+nao_aprovada,,operar,v,USAR (v); CONTROLAR (v),ste-2105,USE,v,via_alternativa,USAR (v)
+aprovada,364,ORDEM,s,Sequência em que itens ou ações acontecem.,ste-1718,SEQUENCE,n,P,
+aprovada,365,ORDENAR,v,Colocar itens em uma ordem definida.,,,,sem_correspondencia,
+aprovada,366,ORGANIZAR,v,Colocar itens em uma ordem ou em uma estrutura.,,,,sem_correspondencia,
+aprovada,367,ORIGEM,s,"Lugar ou sistema em que um dado, uma requisição ou um item começa.",ste-1810,SOURCE,n,P,
+nao_aprovada,,otimizar,v,MELHORAR (v),,,,sem_correspondencia,
+aprovada,368,OU,conj,Indica uma alternativa entre itens.,ste-1328,OR,conj,E,
+nao_aprovada,,ou seja,loc,— divida a frase em 2 frases,,,,sem_correspondencia,
+aprovada,369,OUTRO,pron,Diferente do item de que o texto fala.,ste-1336,OTHER,pron,E,
+nao_aprovada,,outrossim,adv,TAMBÉM (adv),ste-0099,ALSO,adv,via_alternativa,TAMBÉM (adv)
+aprovada,370,PADRÃO,s,Valor ou modelo que um sistema usa quando ninguém define outro.,,,,sem_correspondencia,
+nao_aprovada,,pane,s,FALHA (s),ste-1186,MALFUNCTION,n,via_alternativa,FALHA (s)
+aprovada,371,PARA,prep,"Indica destino, objetivo ou limite de tempo.",ste-0811,FOR,prep,E,
+nao_aprovada,,para que,loc,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+nao_aprovada,,parametrizar,v,CONFIGURAR (v),ste-1728,SET,v,via_alternativa,CONFIGURAR (v)
+aprovada,372,PARAR,v,"Fazer um processo, um serviço ou um equipamento não funcionar mais.",ste-1868,STOP,v,E,
+aprovada,373,PARCIAL,adj,Que tem apenas uma parte.,,,,sem_correspondencia,
+nao_aprovada,,parcialmente,adv,PARCIAL (adj),,,,sem_correspondencia,
+aprovada,374,PARTE,s,"Um dos itens menores que, juntos, são um item completo.",ste-1368,PART,n,E,
+aprovada,375,PASSO,s,Uma instrução numerada de um procedimento.,ste-1861,STEP,n,E,
+aprovada,376,PAUSAR,v,"Parar uma operação por um tempo, com a possibilidade de continuar depois.",,,,sem_correspondencia,
+aprovada,377,PEDIDO,s,"Mensagem em que uma pessoa pede algo a outra pessoa, a uma equipe ou a um sistema, por exemplo uma compra. Para um pedido de suporte ou de acesso em um sistema de chamados, use o nome técnico ""chamado"" (04-termos-tecnicos.md, NT-20).",,,,sem_correspondencia,
+aprovada,378,PEDIR,v,Informar a uma pessoa ou a um sistema que você precisa de algo.,,,,sem_correspondencia,
+nao_aprovada,,pegar,v,OBTER (v); COPIAR (v),ste-0866,GET,v,via_alternativa,OBTER (v)
+aprovada,379,PENDENTE,adj,Que ainda não terminou ou que ainda não tem resposta.,,,,sem_correspondencia,
+aprovada,380,PERDA,s,Condição de não ter mais algo.,,,,sem_correspondencia,
+aprovada,381,PERDER,v,Não ter mais algo.,,,,sem_correspondencia,
+aprovada,382,PERIGO,s,"Palavra de sinalização de aviso. Use apenas da forma que 02-regras.md, seção 7, define.",,,,sem_correspondencia,
+aprovada,383,PERIGOSO,adj,Que tem risco de dano ou de perda.,ste-0466,DANGEROUS,adj,E,
+aprovada,384,PERÍODO,s,Tempo entre 2 momentos.,ste-1387,PERIOD,n,E,
+aprovada,385,PERMANENTE,adj,Que continua a existir sem limite de tempo.,ste-1389,PERMANENT,adj,E,
+nao_aprovada,,permanecer,v,CONTINUAR (v); ESTAR (v),ste-0421,CONTINUE,v,via_alternativa,CONTINUAR (v)
+aprovada,386,PERMISSÃO,s,Direito de acessar ou de alterar um item.,,,,sem_correspondencia,
+aprovada,387,PERMITIR,v,Dar a possibilidade ou o direito de fazer algo.,ste-1123,LET,v,P,
+aprovada,388,PERSONALIZAR,v,Alterar algo para as necessidades de uma pessoa ou de uma equipe.,,,,sem_correspondencia,
+nao_aprovada,,pertinente,adj,IMPORTANTE (adj),ste-0979,IMPORTANT,adj,via_alternativa,IMPORTANTE (adj)
+nao_aprovada,,pesquisar,v,PROCURAR (v),ste-1163,LOOK,v,via_alternativa,PROCURAR (v)
+aprovada,389,PESSOA,s,Ser humano.,ste-1397,PERSON,n,E,
+aprovada,390,PLANEJAR,v,Decidir antes o que fazer e como fazer.,ste-1687,SCHEDULE,v,P,
+aprovada,391,PLANO,s,"Lista de ações que você decide fazer, em uma ordem.",,,,sem_correspondencia,
+aprovada,392,PODER,v,Ter a capacidade ou a permissão de fazer algo.,ste-0278,CAN,v,E,
+nao_aprovada,,pois,conj,PORQUE (conj),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+aprovada,393,POR,prep,"Indica o caminho, o item que uma ação usa ou a quantidade em cada unidade.",ste-0270,BY,prep,P,
+aprovada,394,POR CAUSA DE,prep,Indica a causa de algo.,ste-0211,BECAUSE OF,prep,E,
+nao_aprovada,,por conseguinte,loc,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+aprovada,395,POR EXEMPLO,adv,Indica um item que mostra a regra geral.,ste-0812,FOR EXAMPLE,,E,
+nao_aprovada,,por favor,loc,— remova (use o imperativo),,,,sem_correspondencia,
+nao_aprovada,,por intermédio de,loc,COM (prep),ste-2180,WITH,prep,via_alternativa,COM (prep)
+nao_aprovada,,por isso,loc,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+nao_aprovada,,por meio de,loc,COM (prep); POR (prep),ste-2180,WITH,prep,via_alternativa,COM (prep)
+nao_aprovada,,porém,conj,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+aprovada,396,PORCENTAGEM,s,Valor em partes de 100.,,,,sem_correspondencia,
+nao_aprovada,,porquanto,conj,PORQUE (conj),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+aprovada,397,PORQUE,conj,Indica a causa.,ste-0210,BECAUSE,conj,E,
+aprovada,398,PORTANTO,conj,Indica uma consequência do texto anterior.,ste-1984,THUS,adv,P,
+nao_aprovada,,posicionar,v,COLOCAR (v),ste-1502,PUT,v,via_alternativa,COLOCAR (v)
+aprovada,399,POSIÇÃO,s,Lugar de um item em relação a outros itens.,ste-1420,POSITION,n,E,
+nao_aprovada,,possibilitar,v,PERMITIR (v),ste-1123,LET,v,via_alternativa,PERMITIR (v)
+aprovada,400,POSSÍVEL,adj,Que acontece ou existe em 1 condição ou mais.,ste-1422,POSSIBLE,adj,E,
+nao_aprovada,,possivelmente,adv,— escreva o fato que você verificou ou o passo que verifica a causa,,,,sem_correspondencia,
+nao_aprovada,,possuir,v,TER (v),ste-0919,HAVE,v,via_alternativa,TER (v)
+nao_aprovada,,posterior,adj,PRÓXIMO (adj); DEPOIS (adv),ste-1271,NEXT,adj,via_alternativa,PRÓXIMO (adj)
+nao_aprovada,,posteriormente,adv,DEPOIS (adv),ste-1961,THEN,adv,via_alternativa,DEPOIS (adv)
+nao_aprovada,,praticamente,adv,APROXIMADAMENTE (adv) — ou dê o valor exato,ste-0142,APPROXIMATELY,adv,via_alternativa,APROXIMADAMENTE (adv)
+aprovada,401,PRAZO,s,Data ou tempo máximo para terminar algo.,,,,sem_correspondencia,
+aprovada,402,PRECISAR,v,Ter necessidade de algo.,,,,sem_correspondencia,
+aprovada,403,PREENCHER,v,Colocar dados em todos os campos de um formulário.,ste-0770,FILL,v,P,
+aprovada,404,PREPARAR,v,Fazer o que é necessário antes de uma tarefa.,ste-1440,PREPARE,v,E,
+aprovada,405,PRESSIONAR,v,Aplicar força a uma tecla ou a um botão físico.,ste-1501,PUSH,v,E,
+nao_aprovada,,previamente,adv,ANTES (adv),ste-1454,PREVIOUSLY,adv,via_alternativa,ANTES (adv)
+nao_aprovada,,prévio,adj,ANTERIOR (adj),ste-1453,PREVIOUS,adj,via_alternativa,ANTERIOR (adj)
+nao_aprovada,,primeiramente,adv,PRIMEIRO (num),ste-0784,FIRST,adv,via_alternativa,PRIMEIRO (num)
+aprovada,406,PRIMEIRO,num,Que está antes de todos os outros na ordem.,ste-0784,FIRST,adv,P,
+aprovada,407,PRINCIPAL,adj,Mais importante entre vários itens.,ste-1456,PRIMARY,adj,E,
+aprovada,408,PRIORIDADE,s,Nível que define a ordem das tarefas.,,,,sem_correspondencia,
+aprovada,409,PRIORIZAR,v,Decidir a ordem das tarefas de acordo com o impacto e com o prazo.,,,,sem_correspondencia,
+aprovada,410,PRIVADO,adj,Que apenas pessoas ou sistemas autorizados podem acessar.,,,,sem_correspondencia,
+aprovada,411,PROBLEMA,s,Condição que impede o funcionamento correto ou o resultado esperado.,ste-1464,PROBLEM,n,E,
+aprovada,412,PROCEDIMENTO,s,Série de passos para fazer uma tarefa.,ste-1465,PROCEDURE,n,E,
+nao_aprovada,,proceder,v,FAZER (v); CONTINUAR (v),ste-0578,DO,v,via_alternativa,FAZER (v)
+aprovada,413,PROCESSO,s,"Série de atividades que gera um resultado a partir de uma entrada. Para o processo do sistema operacional, use o nome técnico (04-termos-tecnicos.md).",,,,sem_correspondencia,
+aprovada,414,PROCURAR,v,Tentar encontrar algo.,ste-1163,LOOK,v,P,
+nao_aprovada,,produzir,v,GERAR (v),,,,sem_correspondencia,
+nao_aprovada,,propiciar,v,PERMITIR (v),ste-1123,LET,v,via_alternativa,PERMITIR (v)
+nao_aprovada,,propósito,s,OBJETIVO (s),,,,sem_correspondencia,
+nao_aprovada,,prosseguir,v,CONTINUAR (v),ste-0421,CONTINUE,v,via_alternativa,CONTINUAR (v)
+aprovada,415,PROTEGER,v,"Impedir dano, perda ou acesso sem autorização.",,,,sem_correspondencia,
+nao_aprovada,,provavelmente,adv,— escreva o fato que você verificou ou o passo que verifica a causa,,,,sem_correspondencia,
+nao_aprovada,,prover,v,FORNECER (v),ste-1910,SUPPLY,v,via_alternativa,FORNECER (v)
+nao_aprovada,,providenciar,v,FAZER (v); OBTER (v); PREPARAR (v),ste-0578,DO,v,via_alternativa,FAZER (v)
+aprovada,416,PRÓXIMO,adj,Que está imediatamente depois na ordem.,ste-1271,NEXT,adj,E,
+aprovada,417,PUBLICAR,v,"Fazer um conteúdo, um pacote ou uma versão ficar disponível para outras pessoas.",,,,sem_correspondencia,
+aprovada,418,PÚBLICO,adj,Que qualquer pessoa ou qualquer sistema pode acessar.,,,,sem_correspondencia,
+nao_aprovada,,puxar,v,OBTER (v),ste-0866,GET,v,via_alternativa,OBTER (v)
+aprovada,419,QUAL,pron,Indica uma pergunta sobre um item de um grupo.,ste-2162,WHICH,pron,E,
+aprovada,420,QUALIDADE,s,Nível em que um item está de acordo com os requisitos.,ste-1505,QUALITY,n,E,
+aprovada,421,QUALQUER,pron,"Um item, sem importar qual.",,,,sem_correspondencia,
+aprovada,422,QUANDO,conj,No momento em que.,ste-2158,WHEN,conj,E,
+aprovada,423,QUANTIDADE,s,Número ou volume de itens.,ste-1506,QUANTITY,n,E,
+nao_aprovada,,quase,adv,APROXIMADAMENTE (adv),ste-0142,APPROXIMATELY,adv,via_alternativa,APROXIMADAMENTE (adv)
+aprovada,424,QUE,pron,Pronome relativo. Liga uma frase ao substantivo anterior.,ste-1957,THAT,pron,E,
+aprovada,425,QUE,conj,"Liga uma frase a verbos como mostrar, indicar e informar.",ste-1956,THAT,conj,E,
+nao_aprovada,,questão,s,PROBLEMA (s),ste-1464,PROBLEM,n,via_alternativa,PROBLEMA (s)
+nao_aprovada,,rapidamente,adv,RÁPIDO (adj); IMEDIATAMENTE (adv),ste-0755,FAST,adj,via_alternativa,RÁPIDO (adj)
+aprovada,426,RÁPIDO,adj,"Que precisa de pouco tempo. Escreva o valor (02-regras.md, R6.4).",ste-0755,FAST,adj,E,
+nao_aprovada,,razão,s,CAUSA (s),ste-0294,CAUSE,n,via_alternativa,CAUSA (s)
+aprovada,427,REAL,adj,Que existe de fato e não é simulado.,,,,sem_correspondencia,
+nao_aprovada,,realizar,v,FAZER (v) — ou verbo específico,ste-0578,DO,v,via_alternativa,FAZER (v)
+nao_aprovada,,realmente,adv,— remova a palavra,,,,sem_correspondencia,
+aprovada,428,RECEBER,v,Começar a ter algo que outra pessoa ou outro sistema envia.,ste-1540,RECEIVE,v,E,
+aprovada,429,RECOMENDAR,v,Informar que uma opção é a melhor.,ste-1549,RECOMMEND,v,E,
+aprovada,430,RECUPERAR,v,Ter de novo algo perdido ou excluído.,,,,sem_correspondencia,
+aprovada,431,RECUSAR,v,Não aceitar.,ste-1576,REJECT,v,E,
+aprovada,432,REDEFINIR,v,"Definir de novo um valor que já tem um valor, por exemplo com o valor padrão.",,,,sem_correspondencia,
+nao_aprovada,,reduzir,v,DIMINUIR (v),ste-0480,DECREASE,v,via_alternativa,DIMINUIR (v)
+aprovada,433,REFERÊNCIA,s,"Nome ou número de outro documento, de outra seção ou de outro item que o texto indica.",,,,sem_correspondencia,
+nao_aprovada,,referente a,loc,SOBRE (prep),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+nao_aprovada,,referido,adj,ESTE (pron),ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+aprovada,434,REGISTRAR,v,Gravar uma informação para usar depois.,ste-1552,RECORD,v,E,
+aprovada,435,REGRA,s,Instrução que define o que é permitido ou obrigatório.,,,,sem_correspondencia,
+aprovada,436,REINICIAR,v,Parar e iniciar de novo.,,,,sem_correspondencia,
+nao_aprovada,,reiterar,v,REPETIR (v),,,,sem_correspondencia,
+nao_aprovada,,relativo a,loc,SOBRE (prep),ste-0009,ABOUT,prep,via_alternativa,SOBRE (prep)
+aprovada,437,RELATÓRIO,s,Documento que mostra resultados ou dados de um período.,ste-1605,REPORT,n,E,
+nao_aprovada,,relevante,adj,IMPORTANTE (adj),ste-0979,IMPORTANT,adj,via_alternativa,IMPORTANTE (adj)
+aprovada,438,REMOTO,adj,Que está em outro computador ou em outra rede.,,,,sem_correspondencia,
+aprovada,439,REMOVER,v,"Fazer um item sair de um lugar, de um grupo ou de um sistema. REMOVER não diz que o item não existe mais (para este significado, use EXCLUIR).",ste-1590,REMOVE,v,E,
+aprovada,440,RENOMEAR,v,Dar outro nome a um item.,,,,sem_correspondencia,
+aprovada,441,REPARAR,v,Fazer um equipamento danificado funcionar de novo.,ste-1597,REPAIR,v,E,
+aprovada,442,REPETIR,v,Fazer de novo.,,,,sem_correspondencia,
+nao_aprovada,,reportar,v,INFORMAR (v),ste-1947,TELL,v,via_alternativa,INFORMAR (v)
+aprovada,443,REPRODUZIR,v,Fazer um erro acontecer de novo para analisar o erro.,,,,sem_correspondencia,
+nao_aprovada,,requerer,v,PRECISAR (v),,,,sem_correspondencia,
+nao_aprovada,,requisitar,v,PEDIR (v),,,,sem_correspondencia,
+aprovada,444,REQUISITO,s,"Condição obrigatória para um sistema, uma tarefa ou uma instalação.",,,,sem_correspondencia,
+aprovada,445,RESERVAR,v,Separar um recurso para usar depois.,,,,sem_correspondencia,
+nao_aprovada,,resetar,v,REDEFINIR (v); REINICIAR (v),,,,sem_correspondencia,
+aprovada,446,RESOLVER,v,Fazer um problema não existir mais.,,,,sem_correspondencia,
+nao_aprovada,,respectivamente,adv,— reescreva em frases separadas,,,,sem_correspondencia,
+aprovada,447,RESPONDER,v,"Dar uma resposta a uma pergunta, a uma mensagem ou a uma requisição.",,,,sem_correspondencia,
+aprovada,448,RESPONSÁVEL,s,Pessoa ou equipe que faz uma etapa de um processo ou de um procedimento.,,,,sem_correspondencia,
+aprovada,449,RESPOSTA,s,O que um sistema ou uma pessoa envia depois de receber uma pergunta ou uma requisição.,,,,sem_correspondencia,
+nao_aprovada,,ressaltar,v,— use NOTA (s),,,,sem_correspondencia,
+aprovada,450,RESTAURAR,v,Fazer um sistema ou um conjunto de dados voltar a um estado anterior com uma cópia.,,,,sem_correspondencia,
+aprovada,451,RESULTADO,s,O que uma ação ou um processo gera.,ste-1626,RESULT,n,E,
+aprovada,452,RESUMO,s,Texto curto com as informações principais.,,,,sem_correspondencia,
+nao_aprovada,,retirar,v,REMOVER (v),ste-1590,REMOVE,v,via_alternativa,REMOVER (v)
+nao_aprovada,,retorno,s,RESPOSTA (s),,,,sem_correspondencia,
+aprovada,453,REVISÃO,s,Leitura ou análise de algo para encontrar e corrigir erros.,ste-1040,INSPECTION,n,P,
+aprovada,454,REVISAR,v,Ler ou analisar algo para encontrar e corrigir erros.,ste-0693,EXAMINE,v,P,
+aprovada,455,RISCO,s,"Possibilidade de dano, perda ou falha.",ste-1653,RISK,n,E,
+nao_aprovada,,rodar,v,EXECUTAR (v),ste-1320,OPERATE,v,via_alternativa,EXECUTAR (v)
+aprovada,456,SABER,v,Ter uma informação.,ste-1093,KNOW,v,E,
+aprovada,457,SAÍDA,s,"Dados, um documento ou um item que um sistema ou uma etapa de um processo gera como resultado.",ste-1347,OUTPUT,n,E,
+aprovada,458,SAIR,v,Terminar uma sessão ou fechar um programa.,,,,sem_correspondencia,
+nao_aprovada,,sanar,v,RESOLVER (v); CORRIGIR (v),ste-0438,CORRECT,v,via_alternativa,RESOLVER (v)
+aprovada,459,SE,conj,Indica uma condição.,ste-0966,IF,conj,E,
+aprovada,460,SEÇÃO,s,Parte numerada de um documento.,,,,sem_correspondencia,
+nao_aprovada,,seguinte,adj,PRÓXIMO (adj); ABAIXO (adv),ste-1271,NEXT,adj,via_alternativa,PRÓXIMO (adj)
+aprovada,461,SEGUIR,v,"Fazer uma ação de acordo com uma regra, uma instrução ou uma ordem.",ste-1289,OBEY,v,E,
+aprovada,462,SEGUNDO,s,Unidade de tempo. Símbolo depois de um número: s. Um minuto tem 60 s.,,,,sem_correspondencia,
+aprovada,463,SEGURANÇA,s,"Proteção contra dano, perda ou acesso sem autorização.",ste-1674,SAFETY,n,P,
+aprovada,464,SEGURO,adj,"Protegido contra dano, perda ou acesso sem autorização.",ste-1672,SAFE,adj,P,
+aprovada,465,SEM,prep,Indica que um item não faz parte da ação ou do conjunto.,ste-2183,WITHOUT,prep,E,
+aprovada,466,SEMANA,s,Período de 7 dias.,,,,sem_correspondencia,
+aprovada,467,SEMELHANTE,adj,Que tem poucas diferenças de outro item.,,,,sem_correspondencia,
+aprovada,468,SEMPRE,adv,Em todas as situações ou em todos os momentos.,ste-0109,ALWAYS,adv,E,
+nao_aprovada,,sendo assim,loc,PORTANTO (conj),ste-1984,THUS,adv,via_alternativa,PORTANTO (conj)
+aprovada,469,SEPARAR,v,Colocar itens em grupos diferentes.,,,,sem_correspondencia,
+aprovada,470,SEQUÊNCIA,s,Série de itens ou de ações em uma ordem.,ste-1718,SEQUENCE,n,E,
+aprovada,471,SER,v,"Indicar a identidade, uma característica fixa ou o valor de um item.",ste-0209,BE,v,E,
+aprovada,472,SÉRIE,s,"Conjunto de itens do mesmo tipo, um depois do outro.",,,,sem_correspondencia,
+nao_aprovada,,setar,v,DEFINIR (v); CONFIGURAR (v),ste-1728,SET,v,via_alternativa,DEFINIR (v)
+aprovada,473,SEU,pron,"Que pertence a você, o leitor.",ste-2196,YOUR,adj,P,
+nao_aprovada,,similar,adj,SEMELHANTE (adj),,,,sem_correspondencia,
+aprovada,474,SÍMBOLO,s,"Sinal gráfico que indica um item, uma unidade ou uma operação.",ste-1928,SYMBOL,n,E,
+aprovada,475,SIMPLES,adj,Que tem poucas partes ou poucos passos.,,,,sem_correspondencia,
+nao_aprovada,,simplesmente,adv,— remova a palavra,,,,sem_correspondencia,
+aprovada,476,SIMULAR,v,"Fazer um sistema funcionar como em uma condição real, sem esta condição real.",ste-1759,SIMULATE,v,E,
+aprovada,477,SINAL,s,"Marca, som ou luz que dá uma informação.",ste-1755,SIGN,n,P,
+aprovada,478,SISTEMA,s,Conjunto de componentes que funcionam juntos com um objetivo.,ste-1934,SYSTEM,n,E,
+nao_aprovada,,só,adv,APENAS (adv),ste-1313,ONLY,adv,via_alternativa,APENAS (adv)
+aprovada,479,SOBRE,prep,Que tem como assunto.,ste-0009,ABOUT,prep,E,
+nao_aprovada,,solicitar,v,PEDIR (v),,,,sem_correspondencia,
+aprovada,480,SOLUÇÃO,s,Ação que resolve um problema.,,,,sem_correspondencia,
+nao_aprovada,,somente,adv,APENAS (adv),ste-1313,ONLY,adv,via_alternativa,APENAS (adv)
+nao_aprovada,,startar,v,INICIAR (v),ste-1853,START,v,via_alternativa,INICIAR (v)
+nao_aprovada,,subir,v,"INICIAR (v); ENVIAR (v) — para colocar uma versão em um ambiente, use ""executar o deploy""",ste-1853,START,v,via_alternativa,INICIAR (v)
+nao_aprovada,,subsequente,adj,PRÓXIMO (adj),ste-1271,NEXT,adj,via_alternativa,PRÓXIMO (adj)
+aprovada,481,SUBSTITUIR,v,Colocar um item no lugar de outro item.,ste-1602,REPLACE,v,E,
+aprovada,482,SUCESSO,s,Resultado correto e completo de uma operação.,,,,sem_correspondencia,
+aprovada,483,SUFICIENTE,adj,Na quantidade necessária.,ste-1904,SUFFICIENT,adj,E,
+nao_aprovada,,sugerir,v,RECOMENDAR (v),ste-1549,RECOMMEND,v,via_alternativa,RECOMENDAR (v)
+aprovada,484,SUPERIOR,adj,"Que está na parte mais alta de uma tela, de uma página ou de um item.",ste-2000,TOP,adj,E,
+aprovada,485,SUPORTE,s,Equipe que ajuda os usuários a resolver problemas técnicos.,,,,sem_correspondencia,
+nao_aprovada,,suportar,v,ACEITAR (v); COMPATÍVEL (adj),ste-0021,ACCEPT,v,via_alternativa,ACEITAR (v)
+nao_aprovada,,supracitado,adj,ESTE (pron),ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+nao_aprovada,,suprimir,v,REMOVER (v); OCULTAR (v),ste-1590,REMOVE,v,via_alternativa,REMOVER (v)
+aprovada,486,TABELA,s,"Dados organizados em linhas e colunas em um documento. Para a tabela de banco de dados, use o nome técnico (04-termos-tecnicos.md).",,,,sem_correspondencia,
+nao_aprovada,,tais como,loc,POR EXEMPLO (adv),ste-0812,FOR EXAMPLE,,via_alternativa,POR EXEMPLO (adv)
+nao_aprovada,,tal,pron,ESTE (pron),ste-1974,THIS,pron,via_alternativa,ESTE (pron)
+aprovada,487,TAMANHO,s,Medida do espaço que algo ocupa.,ste-0542,DIMENSION,n,P,
+aprovada,488,TAMBÉM,adv,"Indica um item a mais, depois de outros itens que o texto já informou.",ste-0099,ALSO,adv,E,
+aprovada,489,TAREFA,s,Trabalho que uma pessoa ou um sistema precisa fazer.,ste-1942,TASK,n,E,
+aprovada,490,TEMPO,s,Duração de um evento ou de uma ação.,ste-1991,TIME,n,E,
+aprovada,491,TEMPORÁRIO,adj,Que existe apenas durante um período limitado.,ste-1949,TEMPORARY,adj,E,
+nao_aprovada,,temporariamente,adv,TEMPORÁRIO (adj),ste-1949,TEMPORARY,adj,via_alternativa,TEMPORÁRIO (adj)
+nao_aprovada,,tendo em vista,loc,PORQUE (conj),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+aprovada,492,TENTAR,v,Fazer algo sem saber se o resultado vai ser o resultado esperado.,ste-2029,TRY,v,E,
+aprovada,493,TENTATIVA,s,Ação de tentar algo.,,,,sem_correspondencia,
+aprovada,494,TER,v,Conter algo como parte ou como característica.,ste-0919,HAVE,v,E,
+aprovada,495,TERMINAR,v,Chegar ao fim ou fazer algo chegar ao fim.,ste-0373,COMPLETE,v,E,
+aprovada,496,TESTAR,v,Usar um item em condições controladas para saber se o item funciona.,,,,sem_correspondencia,
+aprovada,497,TESTE,s,Procedimento que mostra se algo funciona.,ste-1953,TEST,n,E,
+aprovada,498,TEXTO,s,Conjunto de palavras escritas.,,,,sem_correspondencia,
+aprovada,499,TIPO,s,Grupo de itens com as mesmas características.,ste-2039,TYPE,n,E,
+nao_aprovada,,time,s,EQUIPE (s),ste-1398,PERSONNEL,n,via_alternativa,EQUIPE (s)
+nao_aprovada,,tirar,v,REMOVER (v),ste-1590,REMOVE,v,via_alternativa,REMOVER (v)
+aprovada,500,TÍTULO,s,"Nome de um documento, de uma seção ou de uma janela.",,,,sem_correspondencia,
+aprovada,501,TODO,pron,"O conjunto completo, sem exceção.",,,,sem_correspondencia,
+nao_aprovada,,todavia,conj,MAS (conj),ste-0268,BUT,conj,via_alternativa,MAS (conj)
+aprovada,502,TOTAL,adj,Que contém todas as partes.,ste-2004,TOTAL,adj,E,
+nao_aprovada,,totalmente,adv,COMPLETO (adj),,,,sem_correspondencia,
+aprovada,503,TRANSFERIR,v,Fazer outra pessoa ou outra conta ficar responsável por um item.,,,,sem_correspondencia,
+nao_aprovada,,tratativa,s,AÇÃO (s); SOLUÇÃO (s),,,,sem_correspondencia,
+nao_aprovada,,trocar,v,SUBSTITUIR (v); ALTERAR (v),ste-1602,REPLACE,v,via_alternativa,SUBSTITUIR (v)
+nao_aprovada,,tu,pron,VOCÊ (pron) — ou use o imperativo,ste-2195,YOU,pron,via_alternativa,VOCÊ (pron)
+aprovada,504,ÚLTIMO,adj,"Que está depois de todos os outros, em uma sequência que o texto define.",ste-1100,LAST,adj,E,
+aprovada,505,UM,art,"Artigo indefinido. Indica um item não específico. Para quantidade, use o algarismo (1).",ste-0001,A,art,E,
+nao_aprovada,,uma vez que,loc,PORQUE (conj); DEPOIS DE (prep),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+nao_aprovada,,unicamente,adv,APENAS (adv),ste-1313,ONLY,adv,via_alternativa,APENAS (adv)
+aprovada,506,UNIDADE,s,Quantidade padrão de uma medida.,ste-2063,UNIT,n,P,
+aprovada,507,ÚNICO,adj,Que não tem outro igual no mesmo conjunto.,ste-1312,ONLY,adj,P,
+aprovada,508,URGENTE,adj,Que precisa de uma ação imediatamente.,,,,sem_correspondencia,
+aprovada,509,USAR,v,Fazer algo funcionar para um objetivo.,ste-2105,USE,v,E,
+aprovada,510,USO,s,"Ação de usar um item, uma regra ou um recurso. Para a quantidade de um recurso que um sistema usa, use CONSUMO (s).",,,,sem_correspondencia,
+nao_aprovada,,utilizar,v,USAR (v),ste-2105,USE,v,via_alternativa,USAR (v)
+aprovada,511,VALIDADE,s,Período em que algo é válido.,ste-1131,LIFE,n,P,
+aprovada,512,VÁLIDO,adj,Que está de acordo com as regras e que o sistema aceita.,,,,sem_correspondencia,
+aprovada,513,VALOR,s,"Número, texto ou dado de uma variável, de um campo ou de uma medida.",ste-2112,VALUE,n,E,
+aprovada,514,VÁRIOS,pron,"Mais de 2. Se você sabe o número, escreva o número (02-regras.md, R6.4).",,,,sem_correspondencia,
+aprovada,515,VAZIO,adj,Sem conteúdo.,ste-0642,EMPTY,adj,E,
+aprovada,516,VELOCIDADE,s,Quantidade de dados ou de ações por unidade de tempo.,ste-1826,SPEED,n,E,
+aprovada,517,VER,v,"Ler uma informação ou identificar um item em uma tela, em um documento ou em um equipamento.",ste-1703,SEE,v,E,
+aprovada,518,VERDADEIRO,adj,Que está de acordo com os fatos.,,,,sem_correspondencia,
+aprovada,519,VERDE,adj,"Da cor verde. Em painéis, indica um estado normal.",,,,sem_correspondencia,
+aprovada,520,VERIFICAÇÃO,s,Ação que mostra se uma condição é verdadeira ou se um valor está correto.,ste-0312,CHECK,n,E,
+aprovada,521,VERIFICAR,v,Ver ou medir algo para saber se uma condição é verdadeira ou se um valor está correto.,ste-1184,MAKE SURE,v,P,
+aprovada,522,VERMELHO,adj,"Da cor vermelha. Em painéis, indica um estado de erro.",,,,sem_correspondencia,
+aprovada,523,VERSÃO,s,Estado identificado de um software ou de um documento em um momento.,,,,sem_correspondencia,
+aprovada,524,VEZ,s,Cada ocorrência de um evento em uma sequência.,ste-1991,TIME,n,P,
+nao_aprovada,,via,prep,POR (prep); COM (prep),ste-0270,BY,prep,via_alternativa,POR (prep)
+nao_aprovada,,viabilizar,v,PERMITIR (v),ste-1123,LET,v,via_alternativa,PERMITIR (v)
+nao_aprovada,,vincular,v,ASSOCIAR (v),,,,sem_correspondencia,
+nao_aprovada,,visando,v,PARA (prep),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+aprovada,525,VISÍVEL,adj,Que uma pessoa pode ver.,ste-2132,VISUAL,adj,P,
+nao_aprovada,,visto que,loc,PORQUE (conj),ste-0210,BECAUSE,conj,via_alternativa,PORQUE (conj)
+nao_aprovada,,visualizar,v,VER (v); MOSTRAR (v),ste-1703,SEE,v,via_alternativa,VER (v)
+aprovada,526,VOCÊ,pron,A pessoa que lê o texto.,ste-2195,YOU,pron,E,
+aprovada,527,VOLTAR,v,Ir de novo para um lugar ou para um estado anterior.,,,,sem_correspondencia,
+nao_aprovada,,zerar,v,REDEFINIR (v); LIMPAR (v),ste-0328,CLEAN,v,via_alternativa,REDEFINIR (v)
+aprovada,528,PROJETO,s,"Trabalho com um objetivo e um prazo definidos, com os arquivos e os recursos deste trabalho.",,,,sem_correspondencia,
+aprovada,529,PAGAMENTO,s,Transferência de dinheiro de um cliente para uma empresa.,,,,sem_correspondencia,
+aprovada,530,RESTAURAÇÃO,s,Ação de restaurar um sistema ou um conjunto de dados.,,,,sem_correspondencia,
+aprovada,531,PRONTO,adj,Que pode começar o trabalho.,,,,sem_correspondencia,
+aprovada,532,NADA,pron,Nenhum item. Use com NÃO antes do verbo.,ste-1278,NONE,pron,P,
+aprovada,533,TUDO,pron,Todos os itens de um conjunto.,,,,sem_correspondencia,
+aprovada,534,QUEM,pron,Pronome relativo para uma pessoa ou para uma equipe.,ste-2167,WHO,pron,E,
+aprovada,535,SIM,adv,Indica uma resposta afirmativa.,ste-2192,YES,adv,E,
+aprovada,536,PRÓPRIO,adj,Que pertence ao item de que a frase fala.,,,,sem_correspondencia,
+aprovada,537,PEQUENO,adj,"Com tamanho ou quantidade menor que o normal. Escreva o valor (02-regras.md, R6.4).",ste-1782,SMALL,adj,E,
+aprovada,538,SOLTAR,v,Parar de pressionar um botão ou uma tecla.,ste-1582,RELEASE,v,P,
+nao_aprovada,,principalmente,adv,— escreva a condição exata,,,,sem_correspondencia,
+nao_aprovada,,mencionar,v,INFORMAR (v); ESCREVER (v),ste-1947,TELL,v,via_alternativa,INFORMAR (v)
+nao_aprovada,,tornar-se,v,FICAR (v),ste-0212,BECOME,v,via_alternativa,FICAR (v)
+nao_aprovada,,ocasionar,v,CAUSAR (v),ste-0295,CAUSE,v,via_alternativa,CAUSAR (v)
+nao_aprovada,,terceiro,num,"— use o número: ""o passo 3"", ""a tentativa 3""",,,,sem_correspondencia,
+nao_aprovada,,perfil de acesso,loc,"— use o nome técnico ""papel de acesso"" (04-termos-tecnicos.md, NT-16)",,,,sem_correspondencia,
+nao_aprovada,,plantonista,s,"— use o nome técnico ""analista de plantão"" (04-termos-tecnicos.md, NT-19)",,,,sem_correspondencia,
+nao_aprovada,,reinício,s,REINICIAR (v),,,,sem_correspondencia,
+nao_aprovada,,status,s,"ESTADO (s) — ""status"" apenas em literais e no nome técnico ""código de status"" (04-termos-tecnicos.md)",ste-0392,CONDITION,n,via_alternativa,ESTADO (s)
+aprovada,539,SITUAÇÃO,s,Conjunto dos fatos e das condições de um momento.,ste-0392,CONDITION,n,P,
+aprovada,540,OCORRÊNCIA,s,"Cada vez que uma palavra, um termo ou um evento aparece.",,,,sem_correspondencia,
+aprovada,541,OFICIAL,adj,Que a organização responsável publica ou aprova.,,,,sem_correspondencia,
+aprovada,542,TRABALHO,s,"Atividade que uma pessoa, uma equipe ou um sistema faz para obter um resultado.",ste-2185,WORK,n,E,
+aprovada,543,ORIGINAL,adj,Que existe antes de uma cópia ou de uma alteração.,,,,sem_correspondencia,
+aprovada,544,TRADUZIR,v,Escrever um texto em outra língua com o mesmo significado.,,,,sem_correspondencia,
+aprovada,545,RESPONSABILIDADE,s,Tarefa ou resultado que uma pessoa ou uma equipe precisa fazer ou obter.,,,,sem_correspondencia,
+aprovada,546,PRÁTICA,s,Forma de trabalho que uma equipe usa de forma regular.,,,,sem_correspondencia,
+aprovada,547,TRANSFERÊNCIA,s,Ação de transferir um item.,,,,sem_correspondencia,
+aprovada,548,PERTENCER,v,Ser parte de um grupo ou de um conjunto.,,,,sem_correspondencia,
+aprovada,549,TÉCNICO,adj,Que é sobre tecnologia ou sobre o funcionamento de um sistema.,,,,sem_correspondencia,
+aprovada,550,MÉDIO,adj,Que é a soma dos valores dividida pelo número de valores.,,,,sem_correspondencia,
+aprovada,551,MELHOR,adj,Que tem mais qualidade que os outros itens de um grupo.,,,,sem_correspondencia,
+aprovada,552,SECRETO,adj,Que apenas as pessoas ou os sistemas com permissão podem saber.,,,,sem_correspondencia,
+aprovada,553,REUNIÃO,s,Evento com 2 ou mais pessoas para decidir ou para informar algo.,,,,sem_correspondencia,
+aprovada,554,PROCESSAR,v,Executar operações com dados para obter um resultado.,,,,sem_correspondencia,
+aprovada,555,VENDER,v,"Dar um produto, ou o uso de um produto, a um cliente pelo pagamento de um valor.",,,,sem_correspondencia,
+aprovada,556,NINGUÉM,pron,Nenhuma pessoa.,,,,sem_correspondencia,
+aprovada,557,ORGANIZAÇÃO,s,"Grupo de pessoas com estrutura e objetivo comuns, por exemplo uma empresa.",,,,sem_correspondencia,
+aprovada,558,NATIVO,adj,Que tem a língua do texto como primeira língua.,,,,sem_correspondencia,
+aprovada,559,PROIBIR,v,Não permitir uma ação com uma regra.,,,,sem_correspondencia,
+aprovada,560,PREFERIDO,adj,Que a regra ou a equipe escolhe entre 2 ou mais opções.,,,,sem_correspondencia,
+nao_aprovada,,transmitir,v,ENVIAR (v),ste-1710,SEND,v,via_alternativa,ENVIAR (v)
+aprovada,561,PAÍS,s,"Área com leis próprias, por exemplo o Brasil.",,,,sem_correspondencia,
+aprovada,562,SIGNIFICAR,v,"Ter um significado. O sujeito é uma palavra, uma sigla ou um termo.",,,,sem_correspondencia,
+aprovada,563,ADIAR,v,Alterar a data de uma ação ou de um evento para uma data depois da data planejada.,,,,sem_correspondencia,
+aprovada,564,ALEATÓRIO,adj,Escolhido sem uma ordem e sem um critério.,ste-1517,RANDOM,adj,E,
+aprovada,565,AMBÍGUO,adj,Que tem 2 ou mais significados possíveis.,,,,sem_correspondencia,
+aprovada,566,AMOSTRA,s,Parte de um conjunto que a equipe analisa para conhecer o conjunto.,ste-1680,SAMPLE,n,E,
+aprovada,567,ANUAL,adj,Que acontece 1 vez por ano.,,,,sem_correspondencia,
+aprovada,568,APRENDER,v,Obter um conhecimento novo.,,,,sem_correspondencia,
+aprovada,569,ARREDONDAR,v,Alterar um número para o valor mais próximo com menos algarismos depois da vírgula.,,,,sem_correspondencia,
+aprovada,570,ATA,s,Documento com as decisões e as tarefas de uma reunião.,,,,sem_correspondencia,
+aprovada,571,AUSENTE,adj,"Que não está em um lugar, em uma lista ou em um conjunto.",ste-1230,MISSING,adj,E,
+aprovada,572,AUTOR,s,"Pessoa que criou um texto, um commit ou um comentário.",,,,sem_correspondencia,
+aprovada,573,BASE,s,Item que outro item usa como ponto de início ou como referência.,,,,sem_correspondencia,
+aprovada,574,CÁLCULO,s,Operação que obtém um valor a partir de outros valores.,,,,sem_correspondencia,
+aprovada,575,CAMADA,s,Parte de um sistema que está sobre outra parte e que tem um objetivo próprio.,ste-1109,LAYER,n,P,
+aprovada,576,CANAL,s,"Ferramenta ou lugar em que um grupo de pessoas recebe mensagens, por exemplo um canal do Slack.",,,,sem_correspondencia,
+aprovada,577,CARACTERÍSTICA,s,Qualidade que identifica um item ou que separa um item de outros itens.,ste-1484,PROPERTY,n,P,
+aprovada,578,CARGA,s,Quantidade de requisições ou de trabalho que um sistema recebe em um período.,,,,sem_correspondencia,
+aprovada,579,CATÁLOGO,s,Lista organizada dos produtos ou dos serviços que uma empresa vende.,,,,sem_correspondencia,
+aprovada,580,CÉLULA,s,"Parte de uma tabela que contém 1 valor, em 1 linha e em 1 coluna.",,,,sem_correspondencia,
+aprovada,581,CICLO,s,"Sequência de etapas que acontece de novo, sempre na mesma ordem.",ste-0458,CYCLE,n,E,
+aprovada,582,CITAR,v,"Escrever no texto o nome, o número ou as palavras de outro item.",,,,sem_correspondencia,
+aprovada,583,COBRIR,v,"Ter uma situação, um item ou um risco dentro do escopo de um teste, de uma licença ou de um contrato.",,,,sem_correspondencia,
+aprovada,584,COMENTAR,v,Escrever um comentário sobre um item.,,,,sem_correspondencia,
+aprovada,585,COMERCIAL,adj,Que é sobre a venda de produtos ou de serviços.,,,,sem_correspondencia,
+aprovada,586,COMPATIBILIDADE,s,Qualidade de 2 itens que funcionam juntos sem erro.,,,,sem_correspondencia,
+aprovada,587,COMUNICADO,s,Texto curto que uma empresa ou uma equipe envia a um grupo de pessoas para informar um fato.,,,,sem_correspondencia,
+aprovada,588,CONFUNDIR,v,"Usar ou entender um item no lugar de outro item, por erro.",,,,sem_correspondencia,
+aprovada,589,CONSUMO,s,"Quantidade de um recurso que um sistema usa, por exemplo CPU, memória, disco ou rede.",,,,sem_correspondencia,
+aprovada,590,CONTATO,s,"Dados que permitem enviar uma mensagem a uma pessoa, por exemplo o e-mail.",,,,sem_correspondencia,
+aprovada,591,CONTRATO,s,Documento formal em que 2 ou mais partes definem o que cada parte faz e recebe.,,,,sem_correspondencia,
+aprovada,592,CONVENÇÃO,s,"Regra que uma equipe ou um grupo de pessoas aceita e segue, mas que não é uma norma oficial.",,,,sem_correspondencia,
+aprovada,593,CONVERSÃO,s,"Ação de converter um item para outro formato, para outra unidade ou para outro tipo.",,,,sem_correspondencia,
+aprovada,594,CORREÇÃO,s,Alteração que remove um erro ou um defeito.,ste-0439,CORRECTION,n,E,
+aprovada,595,CORRESPONDER,v,Ser igual a outro item ou ter uma relação definida com outro item.,ste-0081,AGREE,v,E,
+aprovada,596,CRIAÇÃO,s,Ação de criar um item.,,,,sem_correspondencia,
+aprovada,597,DESTINATÁRIO,s,"Pessoa, equipe ou sistema que recebe uma mensagem.",,,,sem_correspondencia,
+aprovada,598,DESTRUTIVO,adj,"Que exclui ou altera dados, e não é possível desfazer a alteração sem um backup.",,,,sem_correspondencia,
+aprovada,599,DEVOLVER,v,Enviar um item de novo para a pessoa ou para a equipe que enviou o item.,,,,sem_correspondencia,
+aprovada,600,DIAGNÓSTICO,s,Análise que identifica a causa de um problema.,,,,sem_correspondencia,
+aprovada,601,DIÁRIO,adj,Que acontece 1 vez por dia.,,,,sem_correspondencia,
+aprovada,602,DIFÍCIL,adj,"Que precisa de mais esforço, de mais tempo ou de mais conhecimento que o normal.",,,,sem_correspondencia,
+aprovada,603,DIFICULDADE,s,Condição que faz uma tarefa ser difícil.,,,,sem_correspondencia,
+aprovada,604,DIRETO,adj,"Sem um passo, uma pessoa ou um sistema entre a origem e o destino.",,,,sem_correspondencia,
+aprovada,605,DOBRO,s,Quantidade 2 vezes maior que outra quantidade.,,,,sem_correspondencia,
+aprovada,606,DOMINGO,s,Dia da semana antes da segunda-feira.,,,,sem_correspondencia,
+aprovada,607,DUPLICADO,adj,Que existe 2 ou mais vezes no mesmo lugar.,,,,sem_correspondencia,
+aprovada,608,EM ANDAMENTO,adv,Depois do início e antes do fim. Use depois de ESTAR.,ste-0990,IN PROGRESS,adv,E,
+aprovada,609,ENCAMINHAMENTO,s,Ação de encaminhar um item para outra pessoa ou para outra equipe.,,,,sem_correspondencia,
+aprovada,610,ENGENHARIA,s,"Área de uma empresa que planeja, cria e mantém os produtos de software.",,,,sem_correspondencia,
+aprovada,611,ESCOPO,s,"Conjunto dos itens que um projeto, um documento, uma regra ou uma permissão contém ou afeta.",,,,sem_correspondencia,
+aprovada,612,ESFORÇO,s,Quantidade de trabalho que uma tarefa precisa.,,,,sem_correspondencia,
+aprovada,613,ESTIMATIVA,s,Valor que uma pessoa calcula antes de saber o valor real.,ste-0677,ESTIMATE,n,E,
+aprovada,614,ESTOQUE,s,Quantidade de um produto que a empresa tem para vender.,,,,sem_correspondencia,
+aprovada,615,ESTRUTURADO,adj,Que tem um formato fixo de campos e de valores que um programa lê.,,,,sem_correspondencia,
+aprovada,616,EXPLÍCITO,adj,"Que o texto ou o comando escreve, em vez de usar um valor padrão.",,,,sem_correspondencia,
+aprovada,617,EXPOR,v,"Fazer um dado, uma credencial ou um serviço ficar disponível para pessoas ou para sistemas sem permissão.",,,,sem_correspondencia,
+aprovada,618,EXTRAIR,v,"Copiar uma parte de um texto, de um arquivo ou de um conjunto de dados para outro lugar.",,,,sem_correspondencia,
+aprovada,619,FABRICANTE,s,Empresa que cria e vende um equipamento ou um software.,,,,sem_correspondencia,
+aprovada,620,FASE,s,"Parte de um processo ou de um projeto, com início e fim definidos.",,,,sem_correspondencia,
+aprovada,621,FERIADO,s,Dia em que a empresa não funciona por causa de uma data oficial.,,,,sem_correspondencia,
+aprovada,622,FIGURA,s,"Imagem ou gráfico de um documento, com um número e uma legenda.",,,,sem_correspondencia,
+aprovada,623,FIXAR,v,Definir uma versão ou um valor que o sistema não altera de forma automática.,,,,sem_correspondencia,
+aprovada,624,FONTE,s,Documento ou arquivo que contém a informação original ou o texto original.,ste-1810,SOURCE,n,P,
+aprovada,625,FÓRMULA,s,Regra com números e operações que calcula um valor a partir de outros valores.,,,,sem_correspondencia,
+aprovada,626,FREQUENTE,adj,"Que acontece 2 ou mais vezes em um período curto. Escreva a frequência com um número (02-regras.md, R6.4).",ste-0832,FREQUENT,adj,E,
+aprovada,627,HIPÓTESE,s,Causa possível que a equipe ainda não confirmou.,,,,sem_correspondencia,
+aprovada,628,IGNORAR,v,"Não processar um item, por causa de uma regra ou de uma decisão.",ste-0968,IGNORE,v,E,
+aprovada,629,IMPLÍCITO,adj,Que o texto ou o comando não escreve. O leitor ou o sistema usa um valor que o texto não mostra.,,,,sem_correspondencia,
+aprovada,630,INCOMPLETO,adj,Que não tem todas as partes.,,,,sem_correspondencia,
+aprovada,631,INDIRETO,adj,"Com 1 ou mais passos, pessoas ou sistemas entre a origem e o destino.",,,,sem_correspondencia,
+aprovada,632,INSTÁVEL,adj,Que tem resultados ou estados diferentes sem uma causa conhecida.,,,,sem_correspondencia,
+aprovada,633,INTERAÇÃO,s,Ação de uma pessoa com um elemento de interface.,,,,sem_correspondencia,
+aprovada,634,IRREVERSÍVEL,adj,Que não é possível desfazer.,,,,sem_correspondencia,
+aprovada,635,JUSTIFICAR,v,Explicar por que uma decisão ou uma ação é necessária.,,,,sem_correspondencia,
+aprovada,636,JUSTIFICATIVA,s,Texto que explica por que uma decisão ou uma ação é necessária.,,,,sem_correspondencia,
+aprovada,637,LEGADO,adj,"Que é de uma versão ou de uma tecnologia anterior, e que a empresa ainda usa.",,,,sem_correspondencia,
+aprovada,638,LOJA,s,Site ou lugar em que uma empresa vende produtos aos clientes.,,,,sem_correspondencia,
+aprovada,639,LOTE,s,"Grupo de itens que um sistema processa juntos, em 1 operação.",,,,sem_correspondencia,
+aprovada,640,MATERIAL,s,Documento ou arquivo que uma pessoa usa para aprender ou para fazer uma tarefa.,ste-1200,MATERIAL,n,P,
+aprovada,641,MEIO,s,Ponto ou parte entre o início e o fim.,ste-1221,MIDDLE,n,E,
+aprovada,642,MENSAL,adj,Que acontece 1 vez por mês.,,,,sem_correspondencia,
+aprovada,643,MOEDA,s,"Unidade dos preços e dos pagamentos de um país, por exemplo o real (R$).",,,,sem_correspondencia,
+aprovada,644,MULTIPLICAR,v,Calcular o resultado de um número vezes outro número.,ste-1257,MULTIPLY,v,E,
+aprovada,645,NEGÓCIO,s,Atividade de uma empresa para vender produtos ou serviços aos clientes.,,,,sem_correspondencia,
+aprovada,646,NOMEAR,v,Dar um nome a um item.,,,,sem_correspondencia,
+aprovada,647,NUMERADO,adj,Que tem um número de ordem em cada item.,,,,sem_correspondencia,
+aprovada,648,PARTICIPANTE,s,"Pessoa que faz parte de uma reunião, de um treinamento ou da resposta a um incidente.",,,,sem_correspondencia,
+aprovada,649,PERGUNTA,s,Frase que pede uma informação.,,,,sem_correspondencia,
+aprovada,650,PERGUNTAR,v,Pedir uma informação a uma pessoa.,,,,sem_correspondencia,
+aprovada,651,PERTO DE,prep,"Com uma diferença pequena de um valor ou de um lugar. Escreva o valor (02-regras.md, R6.4).",ste-1261,NEAR,prep,E,
+aprovada,652,PICO,s,Valor máximo de uma métrica em um período.,ste-1205,MAXIMUM,n,P,
+aprovada,653,PLANILHA,s,"Arquivo com dados em linhas, em colunas e com fórmulas, por exemplo um arquivo do Excel.",,,,sem_correspondencia,
+aprovada,654,POUCO,pron,"Uma quantidade pequena de itens. Escreva o número (02-regras.md, R6.4).",,,,sem_correspondencia,
+aprovada,655,PRÉ-REQUISITO,s,Condição que precisa ser verdadeira antes do início de um procedimento.,,,,sem_correspondencia,
+aprovada,656,PREÇO,s,Valor de um produto ou de um serviço para o cliente.,,,,sem_correspondencia,
+aprovada,657,PREVISÍVEL,adj,"Que acontece da forma esperada, e que o leitor pode saber antes.",,,,sem_correspondencia,
+aprovada,658,PROGRESSO,s,"Parte de uma tarefa que já terminou, como porcentagem do total.",,,,sem_correspondencia,
+aprovada,659,PROPOSTA,s,Texto que descreve uma solução ou uma alteração para outras pessoas decidirem.,,,,sem_correspondencia,
+aprovada,660,QUESTIONÁRIO,s,Lista de perguntas que um grupo de pessoas responde.,,,,sem_correspondencia,
+aprovada,661,QUARTA-FEIRA,s,Dia da semana depois da terça-feira.,,,,sem_correspondencia,
+aprovada,662,QUINTA-FEIRA,s,Dia da semana depois da quarta-feira.,,,,sem_correspondencia,
+aprovada,663,REESCREVER,v,"Escrever de novo um texto, com outras palavras ou com outra estrutura.",,,,sem_correspondencia,
+aprovada,664,REGISTRO,s,"Texto ou dado que documenta uma ação, um resultado ou um evento.",ste-0662,ENTRY,n,E,
+aprovada,665,REGULAR,adj,"Que acontece sempre da mesma forma, nas mesmas condições.",ste-1568,REGULAR,adj,E,
+aprovada,666,RELAÇÃO,s,"Dependência, ordem ou causa entre 2 ou mais itens.",ste-1580,RELATION,n,E,
+aprovada,667,RELÓGIO,s,Componente ou programa que mantém a data e a hora de um sistema.,,,,sem_correspondencia,
+aprovada,668,REMETENTE,s,Pessoa ou sistema que envia uma mensagem.,,,,sem_correspondencia,
+aprovada,669,RENOVAR,v,"Dar a um certificado, a uma licença ou a um token um período de validade novo.",,,,sem_correspondencia,
+aprovada,670,REPROCESSAR,v,Processar de novo dados que o sistema já processou.,,,,sem_correspondencia,
+aprovada,671,RESOLUÇÃO,s,Ação de resolver um problema ou um incidente.,,,,sem_correspondencia,
+aprovada,672,RESTRIÇÃO,s,Regra que limita o que uma pessoa ou um sistema pode fazer.,,,,sem_correspondencia,
+aprovada,673,RETRABALHO,s,Trabalho que uma pessoa precisa fazer de novo por causa de um erro.,,,,sem_correspondencia,
+aprovada,674,REVERSÍVEL,adj,Que é possível desfazer com um procedimento conhecido.,,,,sem_correspondencia,
+aprovada,675,SÁBADO,s,Dia da semana depois da sexta-feira.,,,,sem_correspondencia,
+aprovada,676,SEGUNDA-FEIRA,s,Dia da semana depois do domingo.,,,,sem_correspondencia,
+aprovada,677,SEMANAL,adj,Que acontece 1 vez por semana.,,,,sem_correspondencia,
+aprovada,678,SETOR,s,"Parte de uma empresa com um objetivo e com um gestor próprios, por exemplo o setor de compras.",,,,sem_correspondencia,
+aprovada,679,SEXTA-FEIRA,s,Dia da semana depois da quinta-feira.,,,,sem_correspondencia,
+aprovada,680,SOMAR,v,Calcular o total de 2 ou mais números.,ste-0050,ADD,v,P,
+aprovada,681,TECNOLOGIA,s,"Conjunto de ferramentas e de conhecimentos de uma área, por exemplo de TI.",,,,sem_correspondencia,
+aprovada,682,TENDÊNCIA,s,Forma como um valor aumenta ou diminui durante um período.,,,,sem_correspondencia,
+aprovada,683,TERÇA-FEIRA,s,Dia da semana depois da segunda-feira.,,,,sem_correspondencia,
+aprovada,684,TRANSIÇÃO,s,"Período em que um sistema, uma versão ou um processo antigo e um novo funcionam ao mesmo tempo.",,,,sem_correspondencia,
+aprovada,685,TRECHO,s,"Parte de um texto, de um código ou de um log.",,,,sem_correspondencia,
+aprovada,686,TREINAMENTO,s,Atividade em que uma pessoa aprende um trabalho ou uma ferramenta.,,,,sem_correspondencia,
+aprovada,687,TREINAR,v,Fazer uma pessoa aprender um trabalho ou uma ferramenta.,,,,sem_correspondencia,
+aprovada,688,TRIAGEM,s,"Primeira análise de um chamado ou de um incidente, para definir a prioridade e o responsável.",,,,sem_correspondencia,
+aprovada,689,TRIMESTRAL,adj,Que acontece 1 vez por trimestre.,,,,sem_correspondencia,
+aprovada,690,TRIMESTRE,s,Período de 3 meses.,,,,sem_correspondencia,
+aprovada,691,VAGO,adj,Que não tem um valor ou um significado exato.,,,,sem_correspondencia,
+aprovada,692,VALER,v,"Ter validade em um período, em uma situação ou em um lugar.",,,,sem_correspondencia,
+aprovada,693,VARIAR,v,Ter valores diferentes em momentos ou em situações diferentes.,,,,sem_correspondencia,
+nao_aprovada,,adotar,v,USAR (v),ste-2105,USE,v,via_alternativa,USAR (v)
+nao_aprovada,,ao acaso,loc,ALEATÓRIO (adj),ste-1517,RANDOM,adj,via_alternativa,ALEATÓRIO (adj)
+nao_aprovada,,admitir,v,ACEITAR (v),ste-0021,ACCEPT,v,via_alternativa,ACEITAR (v)
+nao_aprovada,,coisa,s,ITEM (s),ste-1079,ITEM,n,via_alternativa,ITEM (s)
+nao_aprovada,,combinação,s,"— escreva os itens. Para teclas, escreva ""as teclas"" e o nome de cada tecla (04-termos-tecnicos.md, NT-06)",,,,sem_correspondencia,
+nao_aprovada,,combinar,v,JUNTAR (v),ste-0355,COLLECT,v,via_alternativa,JUNTAR (v)
+nao_aprovada,,começo,s,INÍCIO (s),ste-1852,START,n,via_alternativa,INÍCIO (s)
+nao_aprovada,,concreto,adj,ESPECÍFICO (adj),ste-0482,DEDICATED,adj,via_alternativa,ESPECÍFICO (adj)
+nao_aprovada,,considerar,v,"— reescreva com USAR (v), CONTAR (v) ou AVALIAR (v)",ste-2105,USE,v,via_alternativa,USAR (v)
+nao_aprovada,,departamento,s,SETOR (s),,,,sem_correspondencia,
+nao_aprovada,,equivalente,adj,IGUAL (adj),ste-0663,EQUAL,adj,via_alternativa,IGUAL (adj)
+nao_aprovada,,esclarecer,v,EXPLICAR (v),,,,sem_correspondencia,
+nao_aprovada,,evidência,s,REGISTRO (s),ste-0662,ENTRY,n,via_alternativa,REGISTRO (s)
+nao_aprovada,,expressar,v,INDICAR (v),ste-1749,SHOW,v,via_alternativa,INDICAR (v)
+nao_aprovada,,facilitar,v,— escreva o efeito com um valor,,,,sem_correspondencia,
+nao_aprovada,,genérico,adj,"— reescreva com NÃO (adv) e ESPECÍFICO (adj), ou escreva o nome do item",ste-1283,NOT,adv,via_alternativa,NÃO (adv)
+nao_aprovada,,gestão,s,— reescreva com GERENCIAR (v),,,,sem_correspondencia,
+nao_aprovada,,inclusão,s,ADICIONAR (v),ste-0050,ADD,v,via_alternativa,ADICIONAR (v)
+nao_aprovada,,interpretação,s,— reescreva com ENTENDER (v),,,,sem_correspondencia,
+nao_aprovada,,interpretar,v,ENTENDER (v),,,,sem_correspondencia,
+nao_aprovada,,interrupção,s,"— reescreva com PARAR (v), ou use o nome técnico ""indisponibilidade""",ste-1868,STOP,v,via_alternativa,PARAR (v)
+nao_aprovada,,invisível,adj,— reescreva com NÃO (adv) e VISÍVEL (adj),ste-1283,NOT,adv,via_alternativa,NÃO (adv)
+nao_aprovada,,obrigar,v,DEVER (v),ste-1258,MUST,v,via_alternativa,DEVER (v)
+nao_aprovada,,omitir,v,— reescreva com NÃO (adv) e ESCREVER (v),ste-1283,NOT,adv,via_alternativa,NÃO (adv)
+nao_aprovada,,precedência,s,PRIORIDADE (s),,,,sem_correspondencia,
+nao_aprovada,,previsto,adj,PLANEJAR (v),ste-1687,SCHEDULE,v,via_alternativa,PLANEJAR (v)
+nao_aprovada,,provisório,adj,TEMPORÁRIO (adj),ste-1949,TEMPORARY,adj,via_alternativa,TEMPORÁRIO (adj)
+nao_aprovada,,raro,adj,— dê a frequência exata,,,,sem_correspondencia,
+nao_aprovada,,recarregar,v,ATUALIZAR (v),,,,sem_correspondencia,
+nao_aprovada,,recente,adj,"— escreva a data ou o número da versão (02-regras.md, R9.4)",,,,sem_correspondencia,
+nao_aprovada,,reconhecer,v,IDENTIFICAR (v),ste-0964,IDENTIFY,v,via_alternativa,IDENTIFICAR (v)
+nao_aprovada,,rejeitar,v,RECUSAR (v),ste-1576,REJECT,v,via_alternativa,RECUSAR (v)
+nao_aprovada,,remoção,s,REMOVER (v),ste-1590,REMOVE,v,via_alternativa,REMOVER (v)
+nao_aprovada,,representar,v,INDICAR (v),ste-1749,SHOW,v,via_alternativa,INDICAR (v)
+nao_aprovada,,reprocessamento,s,REPROCESSAR (v),,,,sem_correspondencia,
+nao_aprovada,,resto,s,OUTRO (pron),ste-1336,OTHER,pron,via_alternativa,OUTRO (pron)
+nao_aprovada,,reversibilidade,s,— reescreva com REVERSÍVEL (adj),,,,sem_correspondencia,
+nao_aprovada,,servir,v,— reescreva com PARA (prep) ou com USAR (v),ste-0811,FOR,prep,via_alternativa,PARA (prep)
+nao_aprovada,,tema,s,ASSUNTO (s),,,,sem_correspondencia,
+nao_aprovada,,transformar,v,CONVERTER (v),,,,sem_correspondencia,
+nao_aprovada,,típico,adj,COMUM (adj),ste-2106,USUAL,adj,via_alternativa,COMUM (adj)
+nao_aprovada,,viável,adj,POSSÍVEL (adj),ste-1422,POSSIBLE,adj,via_alternativa,POSSÍVEL (adj)
+aprovada,694,FUNCIONAMENTO,s,Forma como um item funciona.,ste-1321,OPERATION,n,P,
+aprovada,695,CONHECIMENTO,s,Informação que uma pessoa sabe e que usa em um trabalho.,,,,sem_correspondencia,
+aprovada,696,DINHEIRO,s,"Valor em uma moeda, por exemplo em reais.",,,,sem_correspondencia,
+aprovada,697,COR,s,"Qualidade que uma pessoa vê em um item, por exemplo verde, amarelo ou vermelho.",ste-0356,COLOR,n,E,
+aprovada,698,PROTEÇÃO,s,"Ação ou item que protege um sistema, um dado ou uma pessoa.",ste-1489,PROTECTION,n,E,
+aprovada,699,EXPOSIÇÃO,s,"Estado de um dado, de uma credencial ou de um serviço que pessoas sem permissão podem acessar.",,,,sem_correspondencia,
+aprovada,700,URGÊNCIA,s,Necessidade de fazer uma ação em um prazo curto.,,,,sem_correspondencia,
+aprovada,701,EFICÁCIA,s,Capacidade de uma ação de obter o resultado planejado.,,,,sem_correspondencia,
+aprovada,702,EXATIDÃO,s,Qualidade de um valor exato.,ste-1432,PRECISION,n,E,
+aprovada,703,PESSOAL,adj,Que é de uma pessoa ou que identifica uma pessoa.,,,,sem_correspondencia,
+aprovada,704,OPINIÃO,s,"O que uma pessoa diz sobre a qualidade de um item, com os próprios critérios.",,,,sem_correspondencia,
+aprovada,705,AJUDAR,v,Dar a uma pessoa a informação ou a ação de que a pessoa precisa para fazer uma tarefa.,ste-0933,HELP,v,E,
+aprovada,706,JURÍDICO,adj,"Que é sobre leis, contratos ou normas oficiais.",,,,sem_correspondencia,
+nao_aprovada,,à mão,loc,MANUAL (adj); MANUALMENTE (adv),ste-1189,MANUAL,adj,via_alternativa,MANUAL (adj)
+aprovada,707,ADOÇÃO,s,"Processo em que uma equipe ou uma empresa começa a usar uma ferramenta, um padrão ou um processo e chega ao uso regular.",,,,sem_correspondencia,
+aprovada,708,SUBMISSÃO,s,Primeiro envio de um documento ou de um código para uma revisão.,,,,sem_correspondencia,
+aprovada,709,OBRIGAÇÃO,s,"Ação que uma pessoa ou uma empresa deve fazer por causa de uma regra, de uma lei ou de um contrato.",,,,sem_correspondencia,
+aprovada,710,REPROVAR,v,"Decidir que um documento, um código ou uma versão não cumpre os critérios de uma revisão.",ste-1576,REJECT,v,P,
+nao_aprovada,,abertura,s,CRIAÇÃO (s),,,,sem_correspondencia,
+nao_aprovada,,aba,s,"— use o nome técnico ""guia"" (04-termos-tecnicos.md, NT-05)",,,,sem_correspondencia,
+nao_aprovada,,pesquisa,s,"— na interface, use o nome técnico ""busca"" (04-termos-tecnicos.md, NT-05). Para perguntas a um grupo de pessoas, use QUESTIONÁRIO (s)",,,,sem_correspondencia,
+aprovada,711,CONVITE,s,"Mensagem com um link que dá a uma pessoa o acesso a uma equipe, a um projeto ou a uma reunião.",,,,sem_correspondencia,
+aprovada,712,CONVIDAR,v,Enviar um convite a uma pessoa.,,,,sem_correspondencia,
+aprovada,713,IDIOMA,s,"Língua de uma interface, de um documento ou de um conteúdo, por exemplo o português ou o inglês.",,,,sem_correspondencia,
+aprovada,714,CADASTRO,s,Conjunto dos dados de uma pessoa ou de um item que um sistema registra.,,,,sem_correspondencia,
+aprovada,715,FOTO,s,"Imagem de uma pessoa, de um lugar ou de um item, em um arquivo.",,,,sem_correspondencia,
+aprovada,716,VÍDEO,s,Arquivo com uma sequência de imagens que um programa mostra em ordem.,,,,sem_correspondencia,
+aprovada,717,RASCUNHO,s,"Versão de um texto, de um documento ou de uma mensagem que o autor ainda não publicou nem enviou.",,,,sem_correspondencia,
+aprovada,718,HORIZONTAL,adj,"Na direção da esquerda para a direita, ou da direita para a esquerda.",ste-0951,HORIZONTAL,adj,E,
+aprovada,719,VERTICAL,adj,"Na direção da parte superior para a parte inferior, ou da parte inferior para a parte superior.",ste-2120,VERTICAL,adj,E,
+aprovada,720,DIREÇÃO,s,"Caminho de um lado para outro lado, por exemplo da esquerda para a direita.",ste-0547,DIRECTION,n,E,
+aprovada,721,MEMBRO,s,"Pessoa ou conta de uma equipe, de um grupo ou de um projeto.",,,,sem_correspondencia,
+aprovada,722,RECUPERAÇÃO,s,"Ação de recuperar dados, um item ou o funcionamento de um serviço depois de uma perda ou de uma falha.",,,,sem_correspondencia,
+aprovada,723,GRAVAÇÃO,s,Ação de gravar dados.,,,,sem_correspondencia,
