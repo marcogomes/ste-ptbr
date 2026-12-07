@@ -1,0 +1,11 @@
+{
+  "name": "ste-ptbr-site",
+  "private": true,
+  "scripts": {
+    "check": "wrangler deploy --dry-run",
+    "preview": "wrangler versions upload"
+  },
+  "devDependencies": {
+    "wrangler": "4.171.1"
+  }
+}
