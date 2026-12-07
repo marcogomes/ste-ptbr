@@ -1,0 +1,567 @@
+# fase 3: propostas de termo_pt para as palavras aprovadas do ste sem par no pts-br
+# formato: id|termo_pt|nao_usar_pt (separado por ;)|exemplo_pt
+# todas entram como PROPOSTA, fonte_pt = proposta. o marco aprova ou rejeita na fase 4.
+ste-0010|ACIMA DE|sobre; por cima de|Levante o cilindro acima da posição de instalação.
+ste-0011|ABRASIVO|áspero|Pula a superfície com uma lixa abrasiva.
+ste-0016|ABSORVER|sugar; amortecer|O pano absorve o óleo.
+ste-0026|ACIDENTE|sinistro|Um acidente pode causar ferimentos.
+ste-0027|ACIDENTAL|involuntário; casual|Evite a operação acidental do interruptor.
+ste-0028|ACIDENTALMENTE|sem querer; por engano|Se o líquido cair acidentalmente na pele, lave a pele com água.
+ste-0037|EXATAMENTE|precisamente|Meça a folga exatamente.
+ste-0041|DE UM LADO AO OUTRO DE|de lado a lado de|Passe a régua de um lado ao outro da superfície.
+ste-0049|ADAPTAR|adequar|Adapte o procedimento à configuração do equipamento.
+ste-0056|ADJACENTE|vizinho; contíguo; contíguo a|Examine a estrutura adjacente.
+ste-0057|ADJACENTE A|ao lado de|O sensor está adjacente à válvula.
+ste-0060|AJUSTÁVEL|regulável|A haste tem um comprimento ajustável.
+ste-0061|AJUSTE|regulagem|Faça um ajuste pequeno no parafuso.
+ste-0070|TRASEIRO|de ré; posterior|Abra a porta traseira.
+ste-0071|PARA TRÁS|à ré|Mova o assento para trás.
+ste-0072|DEPOIS QUE|após; uma vez que|Depois que a pressão diminuir, abra a válvula.
+ste-0074|ATRÁS DE|à ré de|O painel está atrás do assento.
+ste-0077|AGENTE|substância ativa|Aplique o agente de limpeza na superfície.
+ste-0086|EM VOO|aerotransportado|Os sistemas em voo recebem energia do gerador.
+ste-0088|FLUXO DE AR|corrente de ar|Verifique se o fluxo de ar não tem obstrução.
+ste-0090|ALINHAR|nivelar|Alinhe as marcas das 2 peças.
+ste-0092|TODOS|a totalidade de|Remova todos os parafusos.
+ste-0096|QUASE|praticamente|O tanque está quase vazio.
+ste-0097|AO LONGO DE|por toda a extensão de|Coloque o cabo ao longo da parede.
+ste-0105|ALTERNATIVO|substituto|Use um material alternativo.
+ste-0108|EMBORA|apesar de que; ainda que; conquanto|Embora a pressão diminua, a válvula fica fechada.
+ste-0114|UMA||Instale uma arruela nova.
+ste-0115|ANALÓGICO||Leia o valor no indicador analógico.
+ste-0120|ANGULAR||A peça tem uma forma angular.
+ste-0128|SEPARADO|à parte|Mantenha as 2 peças separadas.
+ste-0132|APLICÁVEL|pertinente; cabível|Use as ferramentas aplicáveis.
+ste-0140|APROVADO|homologado|Use apenas materiais aprovados.
+ste-0141|APROXIMADO|estimado|O valor aproximado é 5 kg.
+ste-0145|ARMAR||Arme o sistema de ejeção.
+ste-0146|EM VOLTA DE|ao redor de; em torno de|Gire o eixo em volta do seu centro.
+ste-0151|SETA|flecha|A seta mostra a direção do fluxo.
+ste-0155|TÃO ... QUANTO|tanto ... quanto|A peça nova é tão forte quanto a peça original.
+ste-0158|MONTAR|juntar as peças|Monte a bomba.
+ste-0159|CONJUNTO MONTADO|montagem|Remova o conjunto montado da bomba.
+ste-0170|EM|junto a|Instale o sensor em A.
+ste-0181|AUTORIDADE|órgão regulador|A autoridade aprova o procedimento.
+ste-0185|AUXILIAR||Ligue a bomba auxiliar.
+ste-0190|LONGE DE|afastado de|Mantenha as mãos longe das peças que giram.
+ste-0191|AXIAL||Meça a folga axial.
+ste-0192|AXIALMENTE||Mova o eixo axialmente.
+ste-0194|DE VOLTA|de retorno|Coloque o interruptor de volta na posição OFF.
+ste-0200|RUIM|mau; insatisfatório|Se o resultado for ruim, faça o teste de novo.
+ste-0202|EQUILIBRAR|balancear|Equilibre a carga nos 2 lados.
+ste-0204|EXPOSTO|desprotegido; nu|Proteja o metal exposto.
+ste-0208|BÁSICO|elementar; fundamental|Faça o teste básico.
+ste-0213|ANTES QUE|previamente a|Antes que você aplique a fita, limpe a superfície.
+ste-0217|DETRÁS DE|por trás de|O filtro está detrás do painel.
+ste-0219|ABAIXO DE|sob; debaixo de; embaixo de|Coloque um recipiente abaixo da válvula.
+ste-0220|DOBRA|vinco|Examine a curva de dobra do tubo.
+ste-0221|CURVAR|entortar|Não curve o cabo.
+ste-0230|SANGRAR|purgar|Sangre o ar do sistema hidráulico.
+ste-0233|OBSTRUÇÃO|entupimento; bloqueio físico|Remova a obstrução do tubo.
+ste-0234|OBSTRUÍDO|entupido; tapado|Se o tubo estiver obstruído, limpe o tubo.
+ste-0236|SOPRAR|insuflar|Sopre ar seco no conector.
+ste-0237|SEM CORTE|cego; rombudo|Use uma ferramenta sem corte.
+ste-0240|LIGAÇÃO|vínculo|Meça a resistência da ligação.
+ste-0241|UNIR|ligar eletricamente; colar|Una o painel à estrutura.
+ste-0244|FUNDO|base inferior|Limpe o fundo do tanque.
+ste-0251|QUEBRAR|romper; partir|Não quebre o selo.
+ste-0253|RESPIRAR|inalar|Não respire os vapores.
+ste-0254|BRILHANTE|luminoso|A luz fica brilhante.
+ste-0255|COM BRILHO|intensamente|A lâmpada acende com brilho.
+ste-0262|BOLHA||Examine o fluido para encontrar bolhas.
+ste-0266|QUEIMAR|incinerar|Não queime o material.
+ste-0272|DESVIAR|contornar|Desvie o circuito do relé.
+ste-0275|CALIBRAR|aferir|Calibre o manômetro.
+ste-0276|CALIBRAÇÃO|aferição|Faça a calibração do instrumento.
+ste-0280|NÃO PODER|ser incapaz de|Se você não puder abrir a porta, chame a equipe de suporte.
+ste-0286|CUIDADOSO|cauteloso; atento|Seja cuidadoso com as bordas cortantes.
+ste-0287|CUIDADOSAMENTE|com cautela|Remova a tampa cuidadosamente.
+ste-0292|APARAR|pegar no ar|Apare a peça quando ela cair.
+ste-0311|CARREGAR|recarregar|Carregue a bateria.
+ste-0314|QUÍMICO||Use luvas contra produtos químicos.
+ste-0315|QUIMICAMENTE||Limpe a superfície quimicamente.
+ste-0323|CIRCULAR|redondo|A janela tem uma forma circular.
+ste-0327|LIMPO|asseado|Verifique se a superfície está limpa.
+ste-0330|DESOBSTRUÍDO|desimpedido; livre de obstrução|Verifique se a entrada de ar está desobstruída.
+ste-0332|FOLGA|espaço livre|Meça a folga entre a alavanca e o rolete.
+ste-0333|CLARAMENTE|nitidamente|Fale claramente.
+ste-0334|ESTALO|clique|Gire o ajustador 5 estalos.
+ste-0337|NO SENTIDO HORÁRIO|horário|Gire o bocal 40 graus no sentido horário.
+ste-0338|ENTUPIDO|obstruído por sujeira|Se o filtro estiver entupido, substitua o filtro.
+ste-0347|CÓDIGO||Escreva o código da peça.
+ste-0349|BOBINA|espiral; rolo|Examine a bobina.
+ste-0353|FRIO|gelado|Deixe o motor ficar frio.
+ste-0361|VIR|aproximar-se|Venha para a cabine.
+ste-0362|ACENDER|iluminar-se|A luz acende.
+ste-0367|COMUNICAÇÃO|contato|A comunicação com a torre continua.
+ste-0374|CONCLUÍDO|finalizado; acabado|O teste está concluído.
+ste-0381|COMPRIMIR|apertar; compactar|Comprima a mola.
+ste-0386|CONCENTRAÇÃO|teor; dosagem|Meça a concentração da solução.
+ste-0387|CONCÊNTRICO|coaxial|Os anéis são concêntricos.
+ste-0391|CONDENSAÇÃO||Remova a condensação do vidro.
+ste-0410|CONSTANTEMENTE|sem parar; incessantemente|Monitore a pressão constantemente.
+ste-0413|CONTATAR|entrar em contato com; contactar|Contate o fabricante.
+ste-0415|RECIPIENTE|vasilha; reservatório|Coloque o recipiente abaixo do bujão de dreno.
+ste-0418|CONTAMINAÇÃO|poluição; impureza|A poeira causa contaminação nos filtros.
+ste-0422|CONTÍNUO|ininterrupto|O sinal é contínuo.
+ste-0423|CONTINUAMENTE|ininterruptamente|Aplique pressão continuamente.
+ste-0424|CONTORNO|perfil; silhueta|Marque o contorno da peça.
+ste-0425|COMANDO|controle físico|Mova o comando para a posição 2.
+ste-0431|FRESCO||Guarde o material em um local fresco.
+ste-0447|NO SENTIDO ANTI-HORÁRIO|anti-horário|Gire a tampa no sentido anti-horário.
+ste-0455|CURVA|arco|O raio da curva é 8 mm no mínimo.
+ste-0457|CORTAR|seccionar|Corte o cabo em 3 partes iguais.
+ste-0484|PROFUNDO|fundo|O furo é profundo.
+ste-0485|DEFEITUOSO|avariado|Substitua a válvula defeituosa.
+ste-0487|ESVAZIAR|desinflar; murchar|Esvazie o pneu.
+ste-0491|DESABASTECER|retirar combustível|Desabasteça o tanque.
+ste-0506|POSICIONAR PARA USO|implantar; distender|Posicione o escorregador para uso.
+ste-0510|PROFUNDIDADE||Meça a profundidade do risco.
+ste-0520|DETERIORAÇÃO|degradação; desgaste|Examine a vedação para encontrar deterioração.
+ste-0525|DISPOSITIVO|aparelho; mecanismo pequeno|Instale o dispositivo de travamento.
+ste-0528|DIAGONALMENTE|em diagonal|Corte a placa diagonalmente.
+ste-0533|DE FORMA DIFERENTE|diferentemente|O sistema reage de forma diferente.
+ste-0537|DIGITAL|numérico|Leia o valor no indicador digital.
+ste-0538|DIGITALMENTE|numericamente|O valor aparece digitalmente.
+ste-0541|TÊNUE|apagado; opaco|A luz está tênue.
+ste-0544|DE FORMA TÊNUE|fracamente|A tela acende de forma tênue.
+ste-0548|DIRETAMENTE|imediatamente por|Conecte o cabo diretamente à bateria.
+ste-0549|SUJO|imundo|Substitua o óleo sujo.
+ste-0551|DESARMAR|neutralizar|Desarme o sistema de ejeção.
+ste-0552|DESMONTAR|desarmar peças|Desmonte a bomba.
+ste-0559|DESENGATAR|desacoplar|Desengate a trava.
+ste-0565|VISOR|tela; display|O visor mostra a pressão.
+ste-0570|DISTÂNCIA|afastamento|Meça a distância entre os 2 furos.
+ste-0581|EMBAIXO|abaixado|Verifique se a âncora está embaixo.
+ste-0582|PARA BAIXO|para o chão|O ponteiro se move para baixo.
+ste-0583|DESCENDO|descendo por|Deixe a luva mover descendo o tubo-guia.
+ste-0584|A JUSANTE|após o fluxo|Desconecte a conexão a jusante.
+ste-0585|NO SENTIDO DO FLUXO|com o fluxo|Mova a sonda no sentido do fluxo.
+ste-0586|A JUSANTE DE|depois de no fluxo|Desconecte a conexão a jusante da válvula.
+ste-0589|DRENAR|escoar|Drene o sistema totalmente.
+ste-0593|BEBER|ingerir líquido|Não beba o fluido.
+ste-0596|GOTA|pingo|Aplique uma gota de óleo.
+ste-0598|SECO|enxuto|Verifique se a superfície está seca.
+ste-0599|SECAR|enxugar|Seque a peça com ar.
+ste-0605|CADA UM DOS|todo; qualquer|Examine cada um dos parafusos.
+ste-0607|UM AO OUTRO|mutuamente|As 2 peças tocam uma à outra.
+ste-0613|FACILMENTE|sem esforço|A tampa sai facilmente.
+ste-0614|FÁCIL|simples de fazer|O acesso é fácil.
+ste-0615|COMER|ingerir alimento|Não coma na área de trabalho.
+ste-0616|ARESTA|borda; beirada|Lixe a aresta da placa.
+ste-0628|EJETAR|expelir|O assento ejeta.
+ste-0631|ELÉTRICO||Desligue a bomba elétrica.
+ste-0632|ELÉTRICO||Faça o teste da conexão elétrica.
+ste-0633|ELETRICAMENTE||A válvula opera eletricamente.
+ste-0634|ELETROMAGNÉTICO||A interferência eletromagnética causa ruído.
+ste-0635|ELETROMAGNETICAMENTE||A trava opera eletromagneticamente.
+ste-0636|ELETRÔNICO||Substitua a unidade eletrônica.
+ste-0637|ELETRONICAMENTE||O sistema controla a vazão eletronicamente.
+ste-0639|EMERGÊNCIA|urgência perigosa|Em uma emergência, pare o motor.
+ste-0652|ENGATAR|encaixar; acoplar|Engate a trava.
+ste-0661|ENTRADA DE ACESSO|portal; acesso físico|Mantenha a entrada de acesso livre.
+ste-0665|IGUALMENTE|na mesma medida|Distribua a carga igualmente.
+ste-0669|EQUIVALENTE|correspondente; análogo|Use um material equivalente.
+ste-0670|EQUIVALENTE|substituto equivalente|Se você não tiver esta ferramenta, use um equivalente.
+ste-0712|GÁS DE ESCAPE|exaustão; descarga|Não fique na área do gás de escape.
+ste-0716|PASSAGEM DE SAÍDA|porta de saída|Mantenha a passagem de saída livre.
+ste-0717|EXPANDIR|dilatar|O gás expande quando a temperatura aumenta.
+ste-0720|VENCIDO|expirado; caducado|Descarte o material vencido.
+ste-0722|EXPLOSÃO|detonação|Uma faísca pode causar uma explosão.
+ste-0723|EXPLOSIVO|detonante|Mantenha o material explosivo longe do calor.
+ste-0725|ESTENDER|prolongar; alongar|Estenda a escada.
+ste-0726|EXTENSÃO|prolongamento|Meça a extensão da haste.
+ste-0730|EXTERNAMENTE|por fora|Limpe a unidade externamente.
+ste-0731|EXTINGUIR|apagar o fogo|Extinga o fogo.
+ste-0738|FACE|frente da peça|Limpe a face do conector.
+ste-0749|CAIR|despencar|Não deixe a peça cair.
+ste-0753|DISTANTE|afastado; longínquo|Coloque o recipiente em um local distante.
+ste-0762|EMBANDEIRAR||Embandeire a hélice.
+ste-0765|SENTIR|apalpar|Sinta se a superfície tem rebarbas.
+ste-0773|FILTRADO||Use ar filtrado.
+ste-0779|ACABAMENTO|revestimento final|Examine o acabamento da superfície.
+ste-0781|FOGO|incêndio|Se houver fogo, vá para uma área segura.
+ste-0782|DISPARAR|acionar o explosivo; deflagrar|Não dispare o cartucho.
+ste-0785|ENCAIXE|acoplamento|Verifique o encaixe entre o eixo e o rolamento.
+ste-0788|CHAMA|labareda|Mantenha as chamas longe do tanque.
+ste-0789|INFLAMÁVEL|combustível fácil|O solvente é inflamável.
+ste-0790|FLANGE|aba; rebordo|Instale o flange no tubo.
+ste-0791|PISCAR|cintilar|A luz pisca.
+ste-0792|PLANO|chato|Coloque a peça em uma superfície plana.
+ste-0797|FLEXÍVEL|maleável|Use um tubo flexível.
+ste-0798|VOO||Durante o voo, monitore a temperatura.
+ste-0801|ESCOAR|fluir|O óleo escoa pelo tubo.
+ste-0803|FLUIDO||Drene o fluido do sistema.
+ste-0804|RENTE|faceado|O rebite está rente à superfície.
+ste-0805|ENXAGUAR|lavar com jato|Enxague o tubo com água.
+ste-0808|DOBRAR|vincar|Dobre a capa.
+ste-0809|VIR DEPOIS|suceder|Os passos que vêm depois mostram o teste.
+ste-0821|DIANTEIRO|anterior; frontal de veículo|Abra a porta dianteira.
+ste-0822|PARA A FRENTE|adiante|Mova o assento para a frente.
+ste-0823|À FRENTE DE|adiante de|A antena está à frente da porta.
+ste-0830|LIVREMENTE|sem resistência|Verifique se a alavanca se move livremente.
+ste-0831|CONGELAR|gelar|A água congela abaixo de 0 °C.
+ste-0833|FREQUENTEMENTE|amiúde; muitas vezes|Examine o filtro frequentemente.
+ste-0836|FRONTAL|da frente|Remova o painel frontal.
+ste-0837|FRENTE|parte da frente|Limpe a frente da unidade.
+ste-0841|TOTALMENTE|completamente; inteiramente|Abra a válvula totalmente.
+ste-0853|GÁS|vapor|Não respire o gás.
+ste-0877|LUSTROSO|brilhoso|A tinta tem um acabamento lustroso.
+ste-0881|APAGAR|desligar a luz|A luz apaga.
+ste-0882|BOM|satisfatório de qualidade|A vedação está em bom estado.
+ste-0888|GRADUALMENTE|aos poucos; paulatinamente|Aumente a pressão gradualmente.
+ste-0897|RANHURA|sulco; canaleta|Instale o anel na ranhura.
+ste-0898|SOLO|chão; terra|Coloque o equipamento no solo.
+ste-0899|ATERRAR|fazer terra|Aterre o veículo antes do abastecimento.
+ste-0911|PENDURAR|suspender|Pendure a etiqueta na alavanca.
+ste-0913|DURO||O material é duro.
+ste-0924|CABEÇA|topo|Marque a cabeça do parafuso.
+ste-0926|OUVIR||Se você ouvir um ruído, pare o motor.
+ste-0927|CALOR|aquecimento|O calor pode danificar a vedação.
+ste-0929|PESADO||A unidade é pesada.
+ste-0930|ALTURA||Meça a altura da pilha.
+ste-0935|AQUI|neste ponto|Instale o sensor aqui.
+ste-0941|BATER|golpear|Não bata na peça.
+ste-0945|SEGURAR|manter preso|Segure o cabo.
+ste-0948|FURO|orifício; buraco|Limpe o furo.
+ste-0952|HORIZONTALMENTE|na horizontal|Coloque a unidade horizontalmente.
+ste-0953|QUENTE|aquecido|Não toque no tubo quente.
+ste-0955|COMO|de que modo|Este capítulo mostra como remover a bomba.
+ste-0960|HIDRÁULICO||Desligue a bomba hidráulica.
+ste-0961|HIDRAULICAMENTE||O trem opera hidraulicamente.
+ste-0963|IDENTIFICAÇÃO||Leia a identificação na placa.
+ste-0969|ILUMINAR|clarear|Ilumine a área com uma lanterna.
+ste-0987|PARA DENTRO|adentro|Empurre o pino para dentro.
+ste-0989|NA FRENTE DE|diante de|Não fique na frente da entrada de ar.
+ste-0994|INTERNO AO EIXO|de dentro do eixo|Remova o painel interno ao eixo.
+ste-0995|EM DIREÇÃO AO EIXO|para o centro|Mova o carrinho em direção ao eixo.
+ste-0996|MAIS PRÓXIMO DO EIXO QUE|interno a|A antena está mais próxima do eixo que o motor.
+ste-0997|INCIDENTE|ocorrência perigosa|Registre o incidente.
+ste-0999|INCLUIR|abranger; englobar|O kit inclui 2 juntas.
+ste-1006|INCORRETAMENTE|erradamente|Se você instalar a peça incorretamente, ela pode falhar.
+ste-1009|INCREMENTO|passo de ajuste|Gire o ajustador em incrementos de 1 estalo.
+ste-1012|INDEPENDENTEMENTE|separadamente|Os 2 sistemas operam independentemente.
+ste-1014|INDICAÇÃO|leitura|Leia a indicação no instrumento.
+ste-1018|INFLAR|encher de ar|Infle o pneu até 8 bar.
+ste-1026|INICIALMENTE|no início|Inicialmente, aperte os parafusos com a mão.
+ste-1031|FERIMENTO|lesão|O material pode causar ferimentos.
+ste-1032|INTERIOR|mais interno|Remova o anel interior.
+ste-1046|INSTRUMENTO|aparelho de medida|Leia o valor no instrumento.
+ste-1048|ISOLAMENTO|isolante|Examine o isolamento do cabo.
+ste-1052|INTENSIDADE|força|Ajuste a intensidade da luz.
+ste-1053|INTERCAMBIAR|permutar|Não intercambie as 2 válvulas.
+ste-1054|INTERCAMBIÁVEL|permutável|As 2 bombas são intercambiáveis.
+ste-1056|INTERFACE|ligação entre sistemas|Examine a interface entre os 2 sistemas.
+ste-1061|INTERMITENTE|descontínuo|O sinal é intermitente.
+ste-1062|INTERMITENTEMENTE|de forma descontínua|A luz acende intermitentemente.
+ste-1064|INTERNAMENTE|por dentro|Limpe o tubo internamente.
+ste-1068|PARA DENTRO DE|adentro de|Coloque a peça para dentro da caixa.
+ste-1070|INVESTIGAÇÃO|apuração; inquérito|A autoridade faz uma investigação do incidente.
+ste-1073|IRREGULAR|desigual|A superfície é irregular.
+ste-1075|IRREGULARMENTE|de forma desigual|O motor opera irregularmente.
+ste-1076|ISOLAR|cortar o fornecimento|Isole o circuito antes do trabalho.
+ste-1078|ELE|o mesmo; a mesma|Remova o filtro e limpe ele.
+ste-1080|DELE|seu (de coisa)|Remova a bomba e a tampa dela.
+ste-1085|JUNTA|junção; emenda|Examine a junta para encontrar trincas.
+ste-1089|MATAR|levar à morte|Esta tensão pode matar.
+ste-1096|LAMINADO||O vidro é laminado.
+ste-1097|LAMINAÇÃO|camadas coladas|Examine a laminação para encontrar separação.
+ste-1101|POR ÚLTIMO|finalmente; enfim|Por último, feche a tampa.
+ste-1103|TRANCAR|fechar com trinco|Tranque a porta com o trinco.
+ste-1106|LATERAL||Remova o painel lateral.
+ste-1107|LATERALMENTE|de lado|Mova a peça lateralmente.
+ste-1111|VAZAMENTO|fuga|Examine a conexão para encontrar vazamentos.
+ste-1113|QUANTIDADE VAZADA|perda por vazamento|Meça a quantidade vazada em 1 minuto.
+ste-1120|COMPRIMENTO||Meça o comprimento do cabo.
+ste-1125|NIVELADO|aprumado|Verifique se a plataforma está nivelada.
+ste-1132|LEVANTAR|erguer; içar|Levante a tampa.
+ste-1133|LEVE||Use uma ferramenta leve.
+ste-1135|ILUMINAÇÃO|luz ambiente|Ligue a iluminação da cabine.
+ste-1136|LEVEMENTE|ligeiramente; suavemente|Bata levemente na peça.
+ste-1140|LINEAR|retilíneo|O movimento é linear.
+ste-1141|LINEARMENTE|em linha reta|A haste move linearmente.
+ste-1143|LÍQUIDO|fluido líquido|Use sabão líquido.
+ste-1144|LÍQUIDO||Não derrame o líquido.
+ste-1146|ESCUTAR|prestar atenção ao som|Escute para encontrar vazamentos de ar.
+ste-1150|CARREGADO COM EXPLOSIVO|ativo; vivo|Não toque no cartucho carregado com explosivo.
+ste-1153|LOCALMENTE|no local|A peça foi fabricada localmente.
+ste-1156|TRAVAR|bloquear mecanicamente|Trave o pino com o contrapino.
+ste-1161|LONGITUDINAL||Meça o movimento longitudinal.
+ste-1162|LONGITUDINALMENTE|no sentido do comprimento|Mova a peça longitudinalmente.
+ste-1164|LAÇO|alça; volta|Faça um laço no cabo.
+ste-1166|SOLTO|frouxo; folgado|Aperte os parafusos soltos.
+ste-1167|FROUXAMENTE|sem apertar|Instale os parafusos frouxamente.
+ste-1168|AFROUXAR|desapertar; soltar um parafuso|Afrouxe a porca.
+ste-1172|ABAIXAR|descer|Abaixe o trem de pouso.
+ste-1174|LUBRIFICAR|engraxar; untar|Lubrifique o rolamento.
+ste-1176|MAGNÉTICO||Use uma ferramenta não magnética.
+ste-1177|MAGNETICAMENTE||A trava opera magneticamente.
+ste-1190|MANUAL|guia; apostila|Consulte o manual de manutenção.
+ste-1193|MUITOS|numerosos; diversos|Muitos parafusos estão soltos.
+ste-1194|MARCA|sinal; traço|Alinhe as marcas.
+ste-1197|MASSA||Calcule a massa da carga.
+ste-1201|DE ENCAIXE|correspondente|Limpe a superfície de encaixe.
+ste-1202|FOSCO|mate; opaco de tinta|Aplique uma tinta fosca.
+ste-1208|MECÂNICO||Faça um teste mecânico.
+ste-1209|MECANICAMENTE||Trave a porta mecanicamente.
+ste-1210|MECANISMO|engrenagem|Lubrifique o mecanismo.
+ste-1211|MÉDICO|clínico|Se a pele queimar, obtenha ajuda médica.
+ste-1214|DERRETER|fundir|O calor derrete a vedação.
+ste-1218|MÉTODO|técnica|Use o método aprovado.
+ste-1220|DO MEIO|intermediário|Remova o parafuso do meio.
+ste-1225|MÍNIMO|piso|Mantenha a pressão no mínimo.
+ste-1227|MENOS|subtraído de|10 menos 2 é 8.
+ste-1232|MISTURAR|combinar; mesclar|Misture os 2 componentes.
+ste-1233|MISTURA|composto|Aplique a mistura na superfície.
+ste-1234|MÓVEL|portátil|Conecte a unidade móvel de energia.
+ste-1236|MODERADO|médio de intensidade|Aplique uma carga moderada.
+ste-1237|MODERADAMENTE|com moderação|A superfície está moderadamente seca.
+ste-1239|ÚMIDO|molhado levemente|Limpe o painel com um pano úmido.
+ste-1241|MOMENTANEAMENTE|por um instante|Pare a bomba momentaneamente.
+ste-1244|AMARRAR|atracar|Amarre o barco ao cais.
+ste-1245|MAIS|uma quantidade maior de|Adicione mais óleo.
+ste-1247|A MAIOR PARTE DE|a maioria de|A maior parte dos parafusos está solta.
+ste-1248|O MAIS|maximamente|Este é o ponto mais quente.
+ste-1252|DESLOCÁVEL|móvel de lugar|O painel é deslocável.
+ste-1254|MOVIMENTO|deslocamento|Monitore o movimento da alavanca.
+ste-1255|MUITO|grande quantidade de|Não aplique muita força.
+ste-1256|BASTANTE|demasiadamente|A pressão aumenta bastante.
+ste-1260|PERTO|vizinho|Use a saída mais perto.
+ste-1267|NEUTRO||Coloque a alavanca na posição neutra.
+ste-1274|NENHUM|nem um|Não há nenhum vazamento.
+ste-1275|NÃO|negativo|A luz acende? Não.
+ste-1276|RUÍDO|barulho|Se você ouvir um ruído, pare o motor.
+ste-1282|PONTA|bico; nariz|Examine a ponta da sonda.
+ste-1284|ENTALHE|recorte em V|Alinhe o entalhe com o pino.
+ste-1290|OBJETO|coisa|Remova os objetos soltos.
+ste-1298|DESLIGADO|inoperante|Verifique se a bomba está desligada.
+ste-1299|FORA DE OPERAÇÃO|parado|Coloque o interruptor fora de operação.
+ste-1300|FORA DO CONTATO COM|afastado de|Mantenha a ferramenta fora do contato com o painel.
+ste-1306|LIGADO|em funcionamento|Verifique se as baterias estão ligadas.
+ste-1307|EM OPERAÇÃO|funcionando|Verifique se a luz de aviso fica em operação.
+ste-1308|EM CIMA DE|por cima de|Coloque as peças em cima do suporte.
+ste-1311|UM|o mesmo item|Se a etiqueta não estiver lá, cole uma nova.
+ste-1314|PARA CIMA DE|para sobre|Mova a bomba para cima dos suportes.
+ste-1318|ABERTURA|vão; orifício grande|Cubra a abertura.
+ste-1324|OPOSTO|contrário|Gire o eixo na direção oposta.
+ste-1325|EM FRENTE A|defronte de|A válvula fica em frente ao filtro.
+ste-1335|OUTRO|diverso|Use o outro lado.
+ste-1338|FORA|ausente do lugar|Verifique se o pino está fora.
+ste-1339|PARA FORA|externamente|Puxe a alavanca para fora.
+ste-1341|EXTERNO AO EIXO|da ponta|Remova o painel externo ao eixo.
+ste-1342|EM DIREÇÃO À PONTA|para fora do eixo|Mova o carrinho em direção à ponta.
+ste-1343|MAIS LONGE DO EIXO QUE|externo a|A luz está mais longe do eixo que o motor.
+ste-1344|AO AR LIVRE|fora de casa; externamente|Guarde o equipamento ao ar livre.
+ste-1345|EXTERIOR|mais externo|Remova o anel exterior.
+ste-1354|AO MAR|borda fora|Não jogue material ao mar.
+ste-1359|SOBREPOSIÇÃO|recobrimento|Meça a sobreposição das 2 placas.
+ste-1361|ANULAR A OPERAÇÃO AUTOMÁTICA|sobrepor; forçar|Anule a operação automática do alarme.
+ste-1364|PINTAR||Pinte a superfície.
+ste-1365|PAR|dupla|Instale um par de juntas.
+ste-1366|PARALELO||As linhas são paralelas.
+ste-1367|ESTACIONAR|parquear|Estacione o veículo.
+ste-1372|PARTÍCULA|grão; fragmento|Remova as partículas do filtro.
+ste-1379|PASTA|massa|Aplique a pasta na rosca.
+ste-1380|REMENDO|emenda de reparo|Aplique um remendo no furo.
+ste-1390|PERMANENTEMENTE|definitivamente|Marque a peça permanentemente.
+ste-1393|PERMITIDO|autorizado|A pressão máxima permitida é 8 bar.
+ste-1394|PERPENDICULAR||O furo é perpendicular à superfície.
+ste-1401|PEDAÇO|parte avulsa|Corte um pedaço de fita.
+ste-1406|JOGO|folga de movimento|Meça o jogo da alavanca.
+ste-1409|MAIS|somado a|10 mais 2 é 12.
+ste-1410|PNEUMÁTICO||Conecte a linha pneumática.
+ste-1411|PNEUMATICAMENTE||A porta opera pneumaticamente.
+ste-1412|PONTO|ponta afiada|Marque o ponto central.
+ste-1413|APONTAR|direcionar|Aponte a lanterna para o furo.
+ste-1414|VENENOSO|tóxico|O fluido é venenoso.
+ste-1415|POLIR|lustrar|Pula a superfície.
+ste-1423|POSSIVELMENTE|talvez; provavelmente|O comprimento da haste possivelmente está incorreto.
+ste-1427|PRECAUÇÃO|cautela|Obedeça estas precauções.
+ste-1448|PRESSURIZAÇÃO||Monitore a pressurização da cabine.
+ste-1449|PRESSURIZAR||Pressurize o sistema hidráulico.
+ste-1485|PROPORÇÃO|razão; taxa de mistura|Misture na proporção de 2 para 1.
+ste-1490|PROTETOR|de proteção|Use óculos protetores.
+ste-1491|SOBRESSAIR|saliente; projetar-se|O rebite não pode sobressair da superfície.
+ste-1496|PUXAR|tracionar|Puxe a alavanca.
+ste-1503|VESTIR|calçar; colocar no corpo|Vista a máscara.
+ste-1510|RAPIDAMENTE|depressa|Feche a válvula rapidamente.
+ste-1513|RADIAL||Meça a folga radial.
+ste-1514|RADIALMENTE||Mova a peça radialmente.
+ste-1515|RADIOATIVO||Não toque no material radioativo.
+ste-1518|ALEATORIAMENTE|ao acaso|Escolha 3 peças aleatoriamente.
+ste-1532|DE TRÁS|posterior em relação ao observador|Remova o painel de trás.
+ste-1533|PARTE TRASEIRA|traseira|Limpe a parte traseira da unidade.
+ste-1536|NO SENTIDO DA TRASEIRA|para a ré|Mova a carga no sentido da traseira.
+ste-1541|REBAIXO|recesso; cavidade|Faça um rebaixo para os prisioneiros.
+ste-1556|RECICLAR|reaproveitar|Recicle o material usado.
+ste-1558|CONSULTAR|reportar-se a; ver em|Consulte a seção 3.
+ste-1564|REFLEXO|reflexão|Evite o reflexo da luz na tela.
+ste-1565|REABASTECER|abastecer|Reabasteça o tanque.
+ste-1569|REGULARMENTE|periodicamente|Limpe o filtro regularmente.
+ste-1579|RELACIONADO|associado; ligado a|Faça os testes relacionados.
+ste-1586|RESTANTE|remanescente|Remova o fluido restante.
+ste-1589|REMOÇÃO|retirada|Faça a remoção da bomba.
+ste-1596|REPARO|conserto|O reparo está concluído.
+ste-1603|PEÇA DE SUBSTITUIÇÃO|reposição|Instale a peça de substituição.
+ste-1616|RESISTENTE|à prova de|Use luvas resistentes a produtos químicos.
+ste-1632|RECOLHER|retrair|Recolha o trem de pouso.
+ste-1634|RECOLHIMENTO|retração|Monitore o recolhimento da haste.
+ste-1648|RÍGIDO|duro de dobrar|Use um tubo rígido.
+ste-1659|ÁSPERO|rugoso|A superfície está áspera.
+ste-1663|ARREDONDADO|boleado|As bordas são arredondadas.
+ste-1667|ROTEAMENTO|passagem dos cabos|Verifique o roteamento dos cabos.
+ste-1669|ESFREGAR|friccionar|Esfregue a superfície com um pano.
+ste-1673|COM SEGURANÇA|seguramente|Trabalhe com segurança.
+ste-1675|FRENAR|contrapinar; travar com arame|Frene a porca com arame.
+ste-1679|O MESMO|idem|Faça o mesmo no outro lado.
+ste-1682|SATISFATORIAMENTE|a contento|Verifique se a unidade opera satisfatoriamente.
+ste-1683|SATISFATÓRIO|adequado; aceitável|O resultado é satisfatório.
+ste-1694|VEDAÇÃO|selo; junta de vedação|Substitua a vedação.
+ste-1695|VEDAR|selar|Vede a junta.
+ste-1698|SECUNDÁRIO||Ligue o sistema secundário.
+ste-1708|SELEÇÃO|escolha|Faça a seleção da faixa.
+ste-1709|SEMICIRCULAR||A peça tem uma forma semicircular.
+ste-1712|SENSÍVEL||O instrumento é sensível à umidade.
+ste-1717|SEPARAÇÃO|desprendimento|Examine a laminação para encontrar separação.
+ste-1721|SERRILHADO|dentado|Limpe o serrilhado.
+ste-1725|EM CONDIÇÃO DE USO|operacional; utilizável|Verifique se a unidade está em condição de uso.
+ste-1726|PREPARAÇÃO PARA OPERAÇÃO|abastecimento de serviço|Faça a preparação para operação do veículo.
+ste-1734|SACUDIR|agitar|Sacuda a lata antes do uso.
+ste-1736|FORMATO FÍSICO|feitio|Examine o formato físico da peça.
+ste-1738|AFIADO|cortante; pontiagudo|Cuidado com as bordas afiadas.
+ste-1741|FOLHA|chapa fina|Coloque uma folha de papel embaixo.
+ste-1744|BRILHOSO|refletor|Polir até a superfície ficar brilhosa.
+ste-1745|CHOQUE|impacto|Um choque elétrico pode matar.
+ste-1762|DESDE QUE|a partir do momento em que|Desde que você instalou a peça, ela não vaza.
+ste-1776|INCLINAÇÃO|declive; rampa|Não estacione em uma inclinação.
+ste-1777|FENDA|rasgo; abertura estreita|Instale a lingueta na fenda.
+ste-1780|LENTAMENTE|devagar|Abra a válvula lentamente.
+ste-1784|CHEIRAR|farejar|Se você cheirar fumaça, pare o motor.
+ste-1785|FUMAÇA|fumo|Se houver fumaça, desligue a energia.
+ste-1786|FUMAR||Não fume na área.
+ste-1787|LISO|sem aspereza; uniforme|Verifique se a superfície está lisa.
+ste-1789|SUAVEMENTE|sem trancos|Mova a alavanca suavemente.
+ste-1794|EMBEBER|encharcar; mergulhar|Embeba o pano no solvente.
+ste-1796|MACIO|mole|Use um pano macio.
+ste-1799|SÓLIDO||O material é sólido.
+ste-1800|SÓLIDO||Remova os sólidos do tanque.
+ste-1802|SOLUÇÃO LÍQUIDA|mistura dissolvida|Prepare uma solução de sabão.
+ste-1804|ALGUNS|certos; uns|Alguns parafusos estão soltos.
+ste-1808|SOM||Escute o som do motor.
+ste-1816|FAÍSCA|centelha|Evite faíscas perto do combustível.
+ste-1818|FALAR|dizer em voz alta|Fale com a torre.
+ste-1819|ESPECIAL|particular|Use a ferramenta especial.
+ste-1820|ESPECIALMENTE|particularmente|A peça foi feita especialmente para este sistema.
+ste-1823|ESPECIFICADO|previsto; determinado|Aperte com o torque especificado.
+ste-1827|ESFÉRICO|redondo como bola|O rolamento é esférico.
+ste-1828|DERRAMAR|entornar|Não derrame o combustível.
+ste-1837|BORRIFO|jato de gotas; névoa|O borrifo pode causar ferimentos nos olhos.
+ste-1838|PULVERIZAR|borrifar|Pulverize o produto na superfície.
+ste-1850|PADRONIZADO|normal; usual|Use as ferramentas padronizadas.
+ste-1858|PERMANECER|continuar em|Permaneça na cabine.
+ste-1870|GUARDAR|acondicionar; arrumar|Guarde a escada.
+ste-1871|RETO|reto sem curva|Verifique se a haste está reta.
+ste-1878|TIRA|fita; faixa de material|Corte uma tira de 10 cm.
+ste-1880|LISTRA|risca|Pinte uma listra vermelha.
+ste-1883|FORTE|resistente|Use uma corda forte.
+ste-1884|ESTRUTURAL||Faça um reparo estrutural.
+ste-1885|ESTRUTURALMENTE||A peça está estruturalmente danificada.
+ste-1887|SUBCONJUNTO|submontagem|Remova o subconjunto.
+ste-1890|SUBSEQUENTE|seguinte; posterior|Faça os passos subsequentes.
+ste-1891|SUBSEQUENTEMENTE|em seguida; posteriormente|Subsequentemente, faça o teste.
+ste-1897|SUBTRAIR|deduzir|Subtraia o valor da tara.
+ste-1899|TAL|semelhante|Em tal condição, pare o motor.
+ste-1902|SÚBITO|repentino; brusco|Uma queda súbita da pressão indica um vazamento.
+ste-1903|SUBITAMENTE|de repente; bruscamente|Se o motor parar subitamente, examine a entrada.
+ste-1905|SUFICIENTEMENTE|o bastante|Aperte o parafuso suficientemente.
+ste-1908|SOMA|adição|Calcule a soma dos valores.
+ste-1909|SUPRIMENTO|abastecimento|Desligue o suprimento de ar.
+ste-1913|CERTO|seguro de|Se você não tiver certeza, faça o teste de novo.
+ste-1914|SUPERFÍCIE|face externa|Limpe a superfície.
+ste-1921|ENGOLIR|deglutir|Não engula o fluido.
+ste-1929|SIMÉTRICO||As 2 metades são simétricas.
+ste-1930|SIMETRICAMENTE||Instale as peças simetricamente.
+ste-1931|SINTOMA|indício|Registre os sintomas da falha.
+ste-1933|SINCRONIZADO|em sincronia|Os 2 motores estão sincronizados.
+ste-1935|PEGAJOSO|grudento|Aguarde até a tinta ficar pegajosa.
+ste-1936|ETIQUETAR|rotular|Etiquete o cabo.
+ste-1940|DAR BATIDAS LEVES|bater de leve|Dê batidas leves na peça com um martelo de plástico.
+ste-1946|TELESCÓPICO||Estenda a haste telescópica.
+ste-1948|TEMPORARIAMENTE|provisoriamente|Instale a tampa temporariamente.
+ste-1952|TERCIÁRIO||Ligue o sistema terciário.
+ste-1955|DO QUE|que (comparação)|A pressão é maior do que 5 bar.
+ste-1959|DELES|seus (deles)|Remova os parafusos e as arruelas deles.
+ste-1960|OS|eles (objeto)|Remova os parafusos e descarte os parafusos.
+ste-1962|LÁ|ali; acolá|Coloque a ferramenta lá.
+ste-1963|EXISTIR|haver; ter (existência)|Se existir fumaça, pare o motor.
+ste-1965|ESTES|esses|Use estes materiais.
+ste-1966|ESTES|esses|Obedeça estes.
+ste-1967|ELES|elas|As bombas operam quando eles recebem energia.
+ste-1968|ESPESSO|grosso|Aplique uma camada espessa.
+ste-1969|ESPESSURA|grossura|Meça a espessura da placa.
+ste-1970|FINO|delgado|Aplique uma camada fina.
+ste-1972|PENSAR|julgar; supor; achar|Se você pensar que o resultado está incorreto, faça o teste de novo.
+ste-1973|ESTE|esse|Este procedimento tem 5 passos.
+ste-1977|AQUELES|aquelas|Use estes parafusos, não aqueles.
+ste-1980|DE LADO A LADO|atravessando|Empurre o pino de lado a lado.
+ste-1981|ATRAVÉS DE|por dentro de|Passe os cabos através do conduíte.
+ste-1983|DE ... A|até (sequência)|Faça os passos de 3 a 5.
+ste-1986|APERTADO|justo|Verifique se a porca está apertada.
+ste-1987|APERTAR||Aperte os parafusos.
+ste-1988|FIRMEMENTE|com força|Feche a tampa firmemente.
+ste-1990|INCLINAR|tombar|Incline a unidade.
+ste-1996|JUNTOS|em conjunto|Mantenha os cabos juntos.
+ste-1997|TOLERÂNCIA|margem|O valor está dentro da tolerância.
+ste-1998|DEMAIS|excessivamente|Não aperte demais.
+ste-2001|TOPO|parte de cima|Limpe o topo do tanque.
+ste-2003|APLICAR TORQUE|torquear|Aplique torque de 10 N·m na porca.
+ste-2005|TOTAL|montante|Calcule o total.
+ste-2006|TOCAR|encostar|Não toque no tubo quente.
+ste-2007|REBOCAR|puxar com cabo|Reboque a aeronave.
+ste-2017|TRANSMITIR|emitir|O transmissor transmite o sinal.
+ste-2018|TRANSPARENTE|translúcido|Use um saco plástico transparente.
+ste-2021|CURSO|movimento da peça|Meça o curso da haste.
+ste-2031|SINTONIZAR|afinar|Sintonize o rádio.
+ste-2032|VOLTA|giro completo|Gire o parafuso 2 voltas.
+ste-2033|GIRAR|rodar; rotacionar|Gire o eixo em volta do seu centro.
+ste-2038|TORCER|retorcer|Não torça o cabo.
+ste-2040|TÍPICO|característico|A figura mostra uma instalação típica.
+ste-2050|NÃO COMANDADO|espontâneo; inesperado|Registre a operação não comandada.
+ste-2058|DESDOBRAR|abrir dobrado|Desdobre a capa.
+ste-2066|A MENOS QUE|exceto se|Não abra a válvula a menos que a pressão seja zero.
+ste-2078|INSATISFATORIAMENTE|mal|Se a bomba operar insatisfatoriamente, substitua a bomba.
+ste-2079|INSATISFATÓRIO|inadequado|Se o resultado for insatisfatório, substitua a unidade.
+ste-2081|SEM CONDIÇÃO DE USO|inoperante; inservível|Descarte as peças sem condição de uso.
+ste-2083|ATÉ QUE|até o momento em que|Aguarde até que a luz apague.
+ste-2086|INCOMUM|anormal; estranho|Escute para encontrar ruídos incomuns.
+ste-2087|DE FORMA INCOMUM|anormalmente|O motor opera de forma incomum.
+ste-2088|INDESEJADO|indevido|Remova o material indesejado.
+ste-2089|DESENROLAR|desbobinar|Desenrole o cabo.
+ste-2090|EM CIMA|levantado|Verifique se a alavanca está em cima.
+ste-2091|PARA CIMA|ao alto|Mova a alavanca para cima.
+ste-2092|SUBINDO|subindo por|Mova a luva subindo o tubo.
+ste-2097|A MONTANTE|antes no fluxo|Desconecte a conexão a montante.
+ste-2098|CONTRA O FLUXO|no sentido oposto ao fluxo|Mova a sonda contra o fluxo.
+ste-2099|A MONTANTE DE|antes de no fluxo|A válvula está a montante do filtro.
+ste-2107|NORMALMENTE|geralmente; costumeiramente|A válvula normalmente fica fechada.
+ste-2121|VERTICALMENTE|na vertical|Coloque a unidade verticalmente.
+ste-2122|MUITO|extremamente|A superfície está muito quente.
+ste-2125|VIBRAÇÃO|trepidação|Monitore a vibração do motor.
+ste-2127|VISÃO|campo de visão|Mantenha a visão livre.
+ste-2133|VISUALMENTE|a olho|Examine a peça visualmente.
+ste-2135|VOZ||Fale em voz clara.
+ste-2137|VOLUME||Meça o volume do tanque.
+ste-2139|CAMINHAR|andar|Não caminhe na asa.
+ste-2140|QUERER|desejar|Se você quiser parar o teste, pressione o botão.
+ste-2141|MORNO|tépido|Lave com água morna.
+ste-2148|NÓS|a empresa|Nós recomendamos este procedimento.
+ste-2149|FRACO|débil|O sinal está fraco.
+ste-2151|DESGASTAR|gastar|O cabo desgasta no ponto de contato.
+ste-2152|CLIMA|tempo atmosférico|Não pinte em clima úmido.
+ste-2154|PESAR||Pese a carga.
+ste-2155|PESO||O peso máximo é 20 kg.
+ste-2157|MOLHADO|encharcado|Não toque no painel com as mãos molhadas.
+ste-2172|LARGO|amplo|Use uma fita larga.
+ste-2173|LARGURA||Meça a largura do rasgo.
+ste-2174|IR + INFINITIVO|futuro simples|A porta vai abrir.
+ste-2175|ENROLAR|bobinar|Enrole o cabo no carretel.

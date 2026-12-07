@@ -1,0 +1,880 @@
+id,termo_en_ste,classe,significado_pt,termo_pt,nao_usar_pt,exemplo_pt,fonte_pt,status,versao
+ste-0001,A,art,,UM,,Crie um usuário.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0009,ABOUT,prep,,SOBRE,a respeito de; acerca de; com relação a; em relação a; no que diz respeito a; no que tange a; referente a; relativo a,Este guia tem informações sobre a API de pagamentos.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0010,ABOVE,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0011,ABRASIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0016,ABSORB,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0021,ACCEPT,v,,ACEITAR,admitir; esperar; suportar,O servidor aceita apenas conexões TLS 1.3.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0024,ACCESS,n,,ACESSO,,O grupo de suporte tem acesso de leitura ao banco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0026,ACCIDENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0027,ACCIDENTAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0028,ACCIDENTALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0036,ACCURATE,adj,,EXATO,,Copie o comando exato.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0037,ACCURATELY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0041,ACROSS,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0044,ACTIVATE,v,,ATIVAR,acionar; habilitar,Ative a MFA na sua conta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0045,ACTIVE,adj,,ATIVO,,Mostre apenas os usuários ativos.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0049,ADAPT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0050,ADD,v,,ADICIONAR,acrescentar; cadastrar; incluir; inclusão; inserir,Adicione o usuário ao grupo `admin`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0056,ADJACENT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0057,ADJACENT TO,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0059,ADJUST,v,,AJUSTAR,,Ajuste o tempo limite para 60 s.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0060,ADJUSTABLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0061,ADJUSTMENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0070,AFT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0071,AFT,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0072,AFTER,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0073,AFTER,prep,,DEPOIS DE,após; assim que; mediante; uma vez que,Teste a aplicação depois do deploy.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0074,AFT OF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0075,AGAIN,adv,,DE NOVO,novamente,Execute o teste de novo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0076,AGAINST,prep,,CONTRA,,Proteja o servidor contra acesso sem autorização.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0077,AGENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0081,AGREE,v,,CORRESPONDER,,Cada linha do arquivo corresponde a 1 pedido.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0083,AID,n,,AJUDA,,"Para obter ajuda, digite `--help`.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0086,AIRBORNE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0088,AIRFLOW,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0090,ALIGN,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0092,ALL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0096,ALMOST,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0097,ALONG,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0099,ALSO,adv,,TAMBÉM,ademais; adicionalmente; além de; além disso; outrossim,O pacote também instala a ferramenta de linha de comando.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0105,ALTERNATIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0106,ALTERNATIVE,n,,ALTERNATIVA,,"Se a porta 8080 não estiver livre, use a alternativa: a porta 8081.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0108,ALTHOUGH,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0109,ALWAYS,adv,,SEMPRE,,Sempre faça um backup antes de uma migração.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0114,AN,art,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0115,ANALOG,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0119,AND,conj,,E,além de; bem como; e/ou,Pare e inicie o serviço.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0120,ANGULAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0128,APART,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0132,APPLICABLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0134,APPLY,v,,APLICAR,efetivar,Aplique a política de senha a todos os usuários.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0138,APPROVAL,n,,APROVAÇÃO,,A alteração precisa da aprovação de 2 revisores.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0140,APPROVED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0141,APPROXIMATE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0142,APPROXIMATELY,adv,,APROXIMADAMENTE,cerca de; geralmente; normalmente; praticamente; quase,A migração demora aproximadamente 20 min.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0143,AREA,n,,ÁREA,,A área de mensagens está no canto superior direito.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0145,ARM,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0146,AROUND,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0151,ARROW,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0153,AS,prep,,COMO,,Execute o script como administrador. / Salve o relatório como CSV.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0155,AS ... AS,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0158,ASSEMBLE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0159,ASSEMBLY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0170,AT,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0171,ATTACH,v,,ANEXAR,,Anexe o log ao chamado.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0181,AUTHORITY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0183,AUTOMATIC,adj,,AUTOMÁTICO,,O backup automático começa às 02:00 UTC-03:00.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0184,AUTOMATICALLY,adv,,AUTOMATICAMENTE,,O sistema exclui os arquivos temporários automaticamente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0185,AUXILIARY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0186,AVAILABLE,adj,,DISPONÍVEL,,A versão 4.1 está disponível na página de versões.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0190,AWAY FROM,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0191,AXIAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0192,AXIALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0194,BACK,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0200,BAD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0202,BALANCE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0204,BARE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0208,BASIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0209,BE,v,,ESTAR,constar; permanecer,O serviço está ativo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0210,BECAUSE,conj,,PORQUE,dado que; haja vista; já que; pois; porquanto; tendo em vista; uma vez que; visto que,O serviço parou porque o disco está cheio.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0211,BECAUSE OF,prep,,POR CAUSA DE,devido a; em razão de; em virtude de,A fila parou por causa de um erro de permissão.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0212,BECOME,v,,FICAR,tornar-se,O ícone fica verde quando o serviço inicia.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0213,BEFORE,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0214,BEFORE,prep,,ANTES DE,antes que,Pare o serviço antes da atualização.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0217,BEHIND,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0219,BELOW,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0220,BEND,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0221,BEND,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0224,BETWEEN,prep,,ENTRE,dentre,Use um valor entre 1 e 100.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0230,BLEED,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0233,BLOCKAGE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0234,BLOCKED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0236,BLOW,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0237,BLUNT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0240,BOND,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0241,BOND,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0243,BOTTOM,adj,,INFERIOR,,O botão **Salvar** está no canto inferior direito.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0244,BOTTOM,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0251,BREAK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0253,BREATHE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0254,BRIGHT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0255,BRIGHTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0262,BUBBLE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0266,BURN,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0268,BUT,conj,,MAS,ainda que; contudo; embora; entretanto; mesmo que; no entanto; não obstante; porém; todavia,"O serviço inicia, mas não responde na porta 80.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0270,BY,prep,,POR,através de; por meio de; via,O limite é de 100 requisições por minuto.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0272,BYPASS,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0273,CALCULATE,v,,CALCULAR,,Calcule o espaço necessário para o backup.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0275,CALIBRATE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0276,CALIBRATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0278,CAN,v,,PODER,conseguir,Você pode cancelar a operação a qualquer momento.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0279,CANCEL,v,,CANCELAR,abortar,Cancele o upload.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0280,CANNOT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0284,CAPACITY,n,,CAPACIDADE,,A capacidade do disco é de 500 GB.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0286,CAREFUL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0287,CAREFULLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0292,CATCH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0294,CAUSE,n,,CAUSA,motivo; razão,Encontre a causa da falha.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0295,CAUSE,v,,CAUSAR,acarretar; fazer com que; ocasionar,Uma senha incorreta causa o bloqueio da conta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0307,CHANGE,n,,ALTERAÇÃO,,Registre cada alteração no changelog.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0308,CHANGE,v,,ALTERAR,adaptar; adequar; manipular; mexer; modificar; mudar; trocar,Altere a senha do usuário `root`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0311,CHARGE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0312,CHECK,n,,VERIFICAÇÃO,,A verificação de integridade falhou.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0314,CHEMICAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0315,CHEMICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0323,CIRCULAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0327,CLEAN,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0328,CLEAN,v,,LIMPAR,apagar; zerar,Limpe o cache do navegador.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0330,CLEAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0332,CLEARANCE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0333,CLEARLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0334,CLICK,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0337,CLOCKWISE,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0338,CLOGGED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0340,CLOSE,v,,FECHAR,encerrar,Feche a conexão depois da consulta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0347,CODE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0349,COIL,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0353,COLD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0355,COLLECT,v,,COLETAR,,Colete os logs dos 3 nós.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0356,COLOR,n,,COR,,Não use apenas a cor para indicar um estado. Escreva também o nome do estado.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0361,COME,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0362,COME ON,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0367,COMMUNICATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0368,COMPARE,v,,COMPARAR,conferir; em relação a,Compare os 2 arquivos de configuração.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0370,COMPATIBLE,adj,,COMPATÍVEL,suportar,A versão 3.2 é compatível com Python 3.12.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0373,COMPLETE,v,,TERMINAR,completar; concluir; encerrar; finalizar,A cópia termina em 10 min.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0374,COMPLETED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0379,COMPONENT,n,,COMPONENTE,,Atualize cada componente do cluster.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0381,COMPRESS,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0386,CONCENTRATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0387,CONCENTRIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0391,CONDENSATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0392,CONDITION,n,,CONDIÇÃO,,A regra tem 2 condições.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0400,CONNECT,v,,CONECTAR,,Conecte a aplicação cliente ao banco de dados.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0401,CONNECTION,n,,CONEXÃO,,A conexão com o banco falhou.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0409,CONSTANT,adj,,FIXO,,Use um endereço IP fixo para o servidor de banco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0410,CONSTANTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0413,CONTACT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0414,CONTAIN,v,,CONTER,incluir,O arquivo contém as chaves públicas.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0415,CONTAINER,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0418,CONTAMINATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0419,CONTENTS,n,,CONTEÚDO,,Copie o conteúdo do arquivo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0421,CONTINUE,v,,CONTINUAR,dar continuidade; permanecer; proceder; prosseguir,Clique em **Próximo** para continuar.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0422,CONTINUOUS,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0423,CONTINUOUSLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0424,CONTOUR,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0425,CONTROL,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0426,CONTROL,v,,CONTROLAR,operar,O agendador controla a ordem dos jobs.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0431,COOL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0434,COPY,n,,CÓPIA,,Mantenha uma cópia do arquivo original.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0436,CORNER,n,,CANTO,,O ícone de ajuda está no canto superior direito.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0437,CORRECT,adj,,CORRETO,certo,Digite a senha correta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0438,CORRECT,v,,CORRIGIR,consertar; sanar,Esta versão corrige o erro de login.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0439,CORRECTION,n,,CORREÇÃO,,A versão 2.4.1 tem a correção do defeito do login.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0440,CORRECTLY,adv,,CORRETAMENTE,adequadamente; bem; devidamente,O serviço funciona corretamente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0446,COUNT,v,,CONTAR,considerar,Conte as linhas do arquivo com o comando `wc -l`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0447,COUNTERCLOCKWISE,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0455,CURVE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0457,CUT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0458,CYCLE,n,,CICLO,,Cada ciclo de backup tem 1 backup completo e 6 backups incrementais.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0460,DAMAGE,n,,DANO,,Uma falha de energia durante uma operação de escrita causa dano ao disco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0462,DAMAGED,adj,,DANIFICADO,,Substitua o disco danificado.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0466,DANGEROUS,adj,,PERIGOSO,,Não execute comandos perigosos em produção sem aprovação.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0468,DATA,n,,DADO,,Faça um backup dos dados antes da migração.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0469,DATE,n,,DATA,,Digite a data no formato AAAA-MM-DD.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0470,DEACTIVATE,v,,DESATIVAR,desabilitar,Desative a conta do usuário `jsilva`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0477,DECISION,n,,DECISÃO,,Registre a decisão no ADR.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0480,DECREASE,v,,DIMINUIR,mitigar; reduzir,Diminua o número de workers para 4.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0482,DEDICATED,adj,,ESPECÍFICO,concreto; genérico,Use uma tag específica para cada versão.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0483,DE-ENERGIZE,v,,DESLIGAR,,Desligue o servidor antes de substituir o disco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0484,DEEP,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0485,DEFECTIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0487,DEFLATE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0491,DEFUEL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0506,DEPLOY,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0510,DEPTH,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0520,DETERIORATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0525,DEVICE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0528,DIAGONALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0531,DIFFERENCE,n,,DIFERENÇA,,O comando `diff` mostra a diferença entre os arquivos.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0532,DIFFERENT,adj,,DIFERENTE,distinto,Use uma senha diferente para cada conta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0533,DIFFERENTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0537,DIGITAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0538,DIGITALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0541,DIM,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0542,DIMENSION,n,,TAMANHO,,O tamanho máximo do arquivo é 50 MB.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0544,DIMLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0547,DIRECTION,n,,DIREÇÃO,,A seta indica a direção da ordem: do valor menor para o valor maior.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0548,DIRECTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0549,DIRTY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0551,DISARM,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0552,DISASSEMBLE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0553,DISCARD,v,,DESCARTAR,,Descarte as alterações locais.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0555,DISCONNECT,v,,DESCONECTAR,,Desconecte o disco externo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0559,DISENGAGE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0565,DISPLAY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0570,DISTANCE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0577,DIVIDE,v,,DIVIDIR,,Divida o arquivo em partes de 100 MB.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0578,DO,v,,FAZER,desempenhar; efetuar; operacionalizar; proceder; providenciar; realizar,Faça um backup do banco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0581,DOWN,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0582,DOWN,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0583,DOWN,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0584,DOWNSTREAM,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0585,DOWNSTREAM,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0586,DOWNSTREAM OF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0589,DRAIN,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0593,DRINK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0596,DROP,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0598,DRY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0599,DRY,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0603,DURING,prep,,DURANTE,,Não desligue o equipamento durante a atualização.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0605,EACH,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0606,EACH,pron,,CADA,,Teste cada endpoint.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0607,EACH OTHER,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0613,EASILY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0614,EASY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0615,EAT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0616,EDGE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0617,EFFECT,n,,EFEITO,,A alteração tem efeito depois que você reinicia o serviço.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0628,EJECT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0631,ELECTRIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0632,ELECTRICAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0633,ELECTRICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0634,ELECTROMAGNETIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0635,ELECTROMAGNETICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0636,ELECTRONIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0637,ELECTRONICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0639,EMERGENCY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0642,EMPTY,adj,,VAZIO,,O campo **Nome** está vazio.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0648,END,n,,FIM,,Leia o resumo no fim da página.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0650,ENERGIZE,v,,LIGAR,,Ligue o servidor.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0652,ENGAGE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0661,ENTRANCE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0662,ENTRY,n,,REGISTRO,evidência,Anexe ao chamado o registro da aprovação do gestor.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0663,EQUAL,adj,,IGUAL,equivalente; idêntico,Os 2 hashes são iguais.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0665,EQUALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0667,EQUIPMENT,n,,EQUIPAMENTO,,Desligue o equipamento antes da manutenção.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0669,EQUIVALENT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0670,EQUIVALENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0671,ERASE,v,,EXCLUIR,apagar; deletar; eliminar,Exclua os snapshots com mais de 30 dias.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0674,ERROR,n,,ERRO,,O comando retorna o erro 403.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0677,ESTIMATE,n,,ESTIMATIVA,,A estimativa da migração é de 3 dias úteis.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0693,EXAMINE,v,,REVISAR,,Revise o código antes do merge.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0694,EXAMPLE,n,,EXEMPLO,,O exemplo abaixo mostra uma requisição `GET`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0712,EXHAUST,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0716,EXIT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0717,EXPAND,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0720,EXPIRED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0722,EXPLOSION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0723,EXPLOSIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0725,EXTEND,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0726,EXTENSION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0729,EXTERNAL,adj,,EXTERNO,,Não use serviços externos sem aprovação.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0730,EXTERNALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0731,EXTINGUISH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0738,FACE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0742,FACT,n,,FATO,,Escreva o fato: o serviço não respondeu em 30 s.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0749,FALL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0753,FAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0755,FAST,adj,,RÁPIDO,rapidamente,"Com o índice, a consulta é mais rápida: 40 ms em vez de 900 ms.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0762,FEATHER,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0765,FEEL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0770,FILL,v,,PREENCHER,,Preencha o formulário de pedido de acesso.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0773,FILTERED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0775,FIND,v,,ENCONTRAR,achar; constatar; descobrir; localizar,Encontre o processo que usa a porta 80.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0779,FINISH,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0781,FIRE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0782,FIRE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0784,FIRST,adv,,PRIMEIRO,inicialmente; primeiramente,O primeiro passo é fazer um backup.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0785,FIT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0788,FLAME,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0789,FLAMMABLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0790,FLANGE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0791,FLASH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0792,FLAT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0797,FLEXIBLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0798,FLIGHT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0800,FLOW,n,,FLUXO,,A seção 3 descreve o fluxo de autenticação.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0801,FLOW,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0803,FLUID,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0804,FLUSH,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0805,FLUSH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0808,FOLD,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0809,FOLLOW,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0811,FOR,prep,,PARA,a fim de; a fim de que; com o intuito de; com o objetivo de; de forma a; de modo que; no sentido de; para que; servir; visando,Envie o log para o suporte.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0812,FOR EXAMPLE,,,POR EXEMPLO,etc.; tais como,"Use um formato de texto, por exemplo JSON ou YAML.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0821,FORWARD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0822,FORWARD,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0823,FORWARD OF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0827,FREE,adj,,LIVRE,,Verifique o espaço livre em disco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0830,FREELY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0831,FREEZE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0832,FREQUENT,adj,,FREQUENTE,,O erro 503 é frequente: 40 vezes em 1 h.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0833,FREQUENTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0835,FROM,prep,,A PARTIR DE,,A opção `--json` está disponível a partir da versão 2.3.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0836,FRONT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0837,FRONT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0840,FULL,adj,,CHEIO,,O disco está cheio.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0841,FULLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0842,FUNCTION,n,,FUNCIONALIDADE,,A versão 2.4 tem uma funcionalidade nova: exportar o relatório em PDF.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0853,GAS,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0858,GENERAL,adj,,GERAL,,A seção 2 tem as regras gerais.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0866,GET,v,,OBTER,adquirir; buscar; conseguir; pegar; providenciar; puxar,Obtenha o token na página de configurações.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0873,GIVE,v,,DAR,conceder; disponibilizar,Dê permissão de escrita ao grupo `deploy`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0877,GLOSSY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0880,GO,v,,IR,,Vá para a pasta `/var/log`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0881,GO OFF,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0882,GOOD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0888,GRADUALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0897,GROOVE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0898,GROUND,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0899,GROUND,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0900,GROUP,n,,GRUPO,,Adicione o usuário ao grupo `devops`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0911,HANG,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0913,HARD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0919,HAVE,v,,TER,dispor de; haver; possuir,O cluster tem 3 nós.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0924,HEAD,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0926,HEAR,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0927,HEAT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0929,HEAVY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0930,HEIGHT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0933,HELP,v,,AJUDAR,,A mensagem de erro ajuda o usuário a corrigir o campo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0935,HERE,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0937,HIGH,adj,,ALTO,,"A latência está alta: 2 s, com o limite de 500 ms.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0941,HIT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0945,HOLD,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0948,HOLE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0951,HORIZONTAL,adj,,HORIZONTAL,,Role a tabela na direção horizontal para ver as outras colunas.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0952,HORIZONTALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0953,HOT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0955,HOW,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0960,HYDRAULIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0961,HYDRAULICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0963,IDENTIFICATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0964,IDENTIFY,v,,IDENTIFICAR,levantar; reconhecer,Identifique o processo que usa mais memória.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0966,IF,conj,,SE,a menos que; caso; desde que; mesmo que,"Se o teste falhar, não execute o deploy.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0968,IGNORE,v,,IGNORAR,,O linter ignora o texto dentro de um bloco de código.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0969,ILLUMINATE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0971,IMMEDIATELY,adv,,IMEDIATAMENTE,rapidamente,Revogue a chave imediatamente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0979,IMPORTANT,adj,,IMPORTANTE,crucial; fundamental; pertinente; relevante,Leia as informações importantes antes de começar.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0987,IN,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0988,IN,prep,,EM,a nível de; em nível de,Salve o arquivo em `/etc/app`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0989,IN FRONT OF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0990,IN PROGRESS,adv,,EM ANDAMENTO,,O deploy está em andamento. Aguarde o fim do deploy.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-0994,INBOARD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0995,INBOARD,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0996,INBOARD OF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0997,INCIDENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-0999,INCLUDE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1005,INCORRECT,adj,,INCORRETO,errado,A senha está incorreta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1006,INCORRECTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1008,INCREASE,v,,AUMENTAR,,Aumente o limite de memória para 2 GB.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1009,INCREMENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1012,INDEPENDENTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1014,INDICATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1018,INFLATE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1020,INFORMATION,n,,INFORMAÇÃO,,Esta seção tem informações sobre limites de uso.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1025,INITIAL,adj,,INICIAL,,Altere a senha inicial no primeiro login.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1026,INITIALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1031,INJURY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1032,INNER,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1034,INPUT,n,,ENTRADA,,O script valida cada entrada. / A entrada da etapa 2 é o pedido aprovado.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1040,INSPECTION,n,,REVISÃO,,A revisão do código é obrigatória.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1041,INSTALL,v,,INSTALAR,,Instale o agente de monitoramento.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1042,INSTALLATION,n,,INSTALAÇÃO,,A instalação precisa de acesso à internet.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1045,INSTRUCTION,n,,INSTRUÇÃO,,Siga as instruções do arquivo `README.md`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1046,INSTRUMENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1048,INSULATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1052,INTENSITY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1053,INTERCHANGE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1054,INTERCHANGEABLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1056,INTERFACE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1061,INTERMITTENT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1062,INTERMITTENTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1063,INTERNAL,adj,,INTERNO,,Use o servidor DNS interno.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1064,INTERNALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1067,INTERVAL,n,,INTERVALO,,Defina um intervalo de 30 s entre as tentativas.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1068,INTO,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1070,INVESTIGATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1073,IRREGULAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1075,IRREGULARLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1076,ISOLATE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1078,IT,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1079,ITEM,n,,ITEM,coisa,Escolha um item da lista.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1080,ITS,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1085,JOINT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1087,KEEP,v,,MANTER,deixar; guardar,Mantenha o servidor ligado durante a cópia.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1089,KILL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1093,KNOW,v,,SABER,descobrir,"Para saber a versão, execute `app --version`.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1096,LAMINATED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1097,LAMINATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1099,LARGE,adj,,GRANDE,,"Um arquivo grande, com mais de 10 GB, demora mais de 1 h para copiar.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1100,LAST,adj,,ÚLTIMO,,Desfaça a última alteração.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1101,LAST,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1103,LATCH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1106,LATERAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1107,LATERALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1109,LAYER,n,,CAMADA,,A camada de cache responde a 80% das requisições.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1111,LEAK,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1113,LEAKAGE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1117,LEFT,adj,,ESQUERDO,,O menu está no lado esquerdo da tela.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1120,LENGTH,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1122,LESS,adj,,MENOR,,Use um valor menor que 1000.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1123,LET,v,,PERMITIR,deixar; possibilitar; propiciar; viabilizar,A regra permite tráfego na porta 443.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1125,LEVEL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1126,LEVEL,n,,NÍVEL,,Defina o nível de log como `INFO`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1131,LIFE,n,,VALIDADE,,A validade do certificado é de 90 dias.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1132,LIFT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1133,LIGHT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1135,LIGHTING,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1136,LIGHTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1137,LIMIT,n,,LIMITE,,O limite é de 100 requisições por minuto.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1140,LINEAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1141,LINEARLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1143,LIQUID,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1144,LIQUID,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1146,LISTEN,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1150,LIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1152,LOCAL,adj,,LOCAL,,Faça o teste no ambiente local.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1153,LOCALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1155,LOCATION,n,,LUGAR,,Mantenha o backup em um lugar seguro.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1156,LOCK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1158,LONG,adj,,LONGO,,Divida as frases longas.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1161,LONGITUDINAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1162,LONGITUDINALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1163,LOOK,v,,PROCURAR,buscar; pesquisar,"Procure a mensagem ""timeout"" no log.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1164,LOOP,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1166,LOOSE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1167,LOOSELY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1168,LOOSEN,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1171,LOW,adj,,BAIXO,,O espaço livre em disco está baixo: 5%.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1172,LOWER,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1174,LUBRICATE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1176,MAGNETIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1177,MAGNETICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1180,MAINTENANCE,n,,MANUTENÇÃO,,Ative o modo de manutenção antes da migração.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1182,MAKE,v,,CRIAR,elaborar; estabelecer,Crie um usuário para o serviço.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1184,MAKE SURE,v,,VERIFICAR,assegurar; atentar; averiguar; certificar-se; checar; conferir; constatar; examinar; garantir; inspecionar,Verifique se a porta 443 está aberta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1186,MALFUNCTION,n,,FALHA,pane,Uma falha no disco parou o banco de dados.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1187,MANDATORY,adj,,OBRIGATÓRIO,obrigatoriamente,O campo **E-mail** é obrigatório.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1189,MANUAL,adj,,MANUAL,à mão,A aprovação é manual.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1190,MANUAL,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1191,MANUALLY,adv,,MANUALMENTE,à mão,Execute o script manualmente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1193,MANY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1194,MARK,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1197,MASS,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1200,MATERIAL,n,,MATERIAL,,Envie o material do treinamento aos participantes.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1201,MATING,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1202,MATT (or MATTE),adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1204,MAXIMUM,adj,,MÁXIMO,,O tamanho máximo do arquivo é 10 MB.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1205,MAXIMUM,n,,PICO,,"O pico de tráfego é de 3 000 requisições por segundo, às 20:00 UTC-03:00.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1207,MEASURE,v,,MEDIR,,Meça o tempo de resposta da API.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1208,MECHANICAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1209,MECHANICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1210,MECHANISM,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1211,MEDICAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1214,MELT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1218,METHOD,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1220,MIDDLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1221,MIDDLE,n,,MEIO,,Não escreva uma nota no meio de um passo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1224,MINIMUM,adj,,MÍNIMO,,O valor mínimo é 1.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1225,MINIMUM,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1227,MINUS,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1230,MISSING,adj,,AUSENTE,,O campo `email` está ausente na resposta da API.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1232,MIX,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1233,MIXTURE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1234,MOBILE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1235,MODE,n,,MODO,,O agente tem 2 modos: local e remoto.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1236,MODERATE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1237,MODERATELY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1239,MOIST,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1241,MOMENTARILY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1243,MONITOR,v,,MONITORAR,acompanhar,Monitore o consumo de CPU por 10 min.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1244,MOOR,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1245,MORE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1246,MORE,adv,,MAIS,muito,Adicione mais memória ao nó.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1247,MOST,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1248,MOST,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1252,MOVABLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1253,MOVE,v,,MOVER,jogar; levar; mudar,Mova o log para `/var/archive`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1254,MOVEMENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1255,MUCH,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1256,MUCH,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1257,MULTIPLY,v,,MULTIPLICAR,,"Para obter a memória total, multiplique por 8 GiB o número dos nós do cluster.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1258,MUST,v,,DEVER,exigir; necessariamente; obrigar; obrigatoriamente,A senha deve ter 12 caracteres ou mais.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1259,NAME,n,,NOME,,Digite o nome do bucket.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1260,NEAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1261,NEAR,prep,,PERTO DE,,"O consumo de disco está perto do limite: 88%, com o limite de 90%.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1263,NECESSARY,adj,,NECESSÁRIO,crucial; essencial; fundamental; imprescindível,Instale as dependências necessárias.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1267,NEUTRAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1270,NEW,adj,,NOVO,,Crie um token novo. / O Python 3.12 é mais novo que o Python 3.9.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1271,NEXT,adj,,PRÓXIMO,posterior; seguinte; subsequente,Vá para o próximo passo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1274,NO,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1275,NO,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1276,NOISE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1278,NONE,pron,,NENHUM,,Nenhum teste falhou.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1282,NOSE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1283,NOT,adv,,NÃO,genérico; invisível; omitir,Não desligue o servidor.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1284,NOTCH,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1288,NUMBER,n,,NÚMERO,,Informe o número da versão.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1289,OBEY,v,,SEGUIR,atender,Siga as instruções na tela.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1290,OBJECT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1296,OCCUR,v,,ACONTECER,ocorrer,O erro acontece apenas no ambiente de produção.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1297,OF,prep,,DE,,Copie o arquivo do servidor de origem.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1298,OFF,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1299,OFF,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1300,OFF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1306,ON,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1307,ON,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1308,ON,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1311,ONE,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1312,ONLY,adj,,ÚNICO,,Cada pedido tem um ID único.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1313,ONLY,adv,,APENAS,exclusivamente; somente; só; unicamente,Apenas administradores podem excluir projetos.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1314,ONTO,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1316,OPEN,adj,,ABERTO,,Verifique se a porta 443 está aberta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1317,OPEN,v,,ABRIR,,Abra o arquivo `config.yaml`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1318,OPENING,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1320,OPERATE,v,,FUNCIONAR,,O backup funciona corretamente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1321,OPERATION,n,,OPERAÇÃO,,A operação de cópia demora 10 min.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1324,OPPOSITE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1325,OPPOSITE,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1327,OPTIONAL,adj,,OPCIONAL,,Este passo é opcional.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1328,OR,conj,,OU,e/ou,Use o arquivo `.yaml` ou o arquivo `.json`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1335,OTHER,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1336,OTHER,pron,,OUTRO,demais; resto,Use outro nome de usuário.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1338,OUT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1339,OUT,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1340,OUT OF,prep,,FORA DE,,Não armazene senhas fora do cofre de segredos.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1341,OUTBOARD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1342,OUTBOARD,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1343,OUTBOARD OF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1344,OUTDOORS,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1345,OUTER,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1347,OUTPUT,n,,SAÍDA,,Redirecione a saída para um arquivo. / A saída da etapa 2 é o relatório aprovado.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1354,OVERBOARD,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1359,OVERLAP,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1361,OVERRIDE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1364,PAINT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1365,PAIR,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1366,PARALLEL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1367,PARK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1368,PART,n,,PARTE,,A primeira parte do guia descreve a instalação.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1372,PARTICLE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1379,PASTE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1380,PATCH,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1386,PERFORMANCE,n,,DESEMPENHO,,Esta versão melhora o desempenho do login.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1387,PERIOD,n,,PERÍODO,,Escolha o período do relatório.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1389,PERMANENT,adj,,PERMANENTE,,A exclusão é permanente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1390,PERMANENTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1393,PERMITTED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1394,PERPENDICULAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1397,PERSON,n,,PESSOA,,Uma pessoa precisa aprovar a alteração.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1398,PERSONNEL,n,,EQUIPE,time,A equipe de plantão recebe o alerta.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1401,PIECE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1406,PLAY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1409,PLUS,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1410,PNEUMATIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1411,PNEUMATICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1412,POINT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1413,POINT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1414,POISONOUS,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1415,POLISH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1420,POSITION,n,,POSIÇÃO,,Altere a posição da coluna na tabela.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1422,POSSIBLE,adj,,POSSÍVEL,viável,Teste todas as entradas possíveis.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1423,POSSIBLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1427,PRECAUTION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1432,PRECISION,n,,EXATIDÃO,,Verifique a exatidão do valor total do pedido.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1440,PREPARE,v,,PREPARAR,providenciar,Prepare o ambiente de teste.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1448,PRESSURIZATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1449,PRESSURIZE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1450,PREVENT,v,,IMPEDIR,,O bloqueio impede o acesso ao banco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1453,PREVIOUS,adj,,ANTERIOR,prévio,Volte para a versão anterior.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1454,PREVIOUSLY,adv,,ANTES,anteriormente; previamente,Faça um backup antes.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1456,PRIMARY,adj,,PRINCIPAL,,O arquivo principal da configuração é `config.yaml`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1464,PROBLEM,n,,PROBLEMA,questão,Descreva o problema no chamado.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1465,PROCEDURE,n,,PROCEDIMENTO,,Siga este procedimento para restaurar o banco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1484,PROPERTY,n,,CARACTERÍSTICA,,O tipo de disco é uma característica da instância.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1485,PROPORTION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1489,PROTECTION,n,,PROTEÇÃO,,A proteção do bucket bloqueia o acesso público.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1490,PROTECTIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1491,PROTRUDE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1496,PULL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1501,PUSH,v,,PRESSIONAR,acionar,Pressione **Enter**.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1502,PUT,v,,COLOCAR,botar; inserir; jogar; posicionar,Coloque o arquivo `.env` na pasta principal do projeto.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1503,PUT ON,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1505,QUALITY,n,,QUALIDADE,,A revisão melhora a qualidade do código.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1506,QUANTITY,n,,QUANTIDADE,,Informe a quantidade de réplicas.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1510,QUICKLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1513,RADIAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1514,RADIALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1515,RADIOACTIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1517,RANDOM,adj,,ALEATÓRIO,ao acaso,Escolha uma amostra aleatória de 10 chamados do mês.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1518,RANDOMLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1519,RANGE,n,,FAIXA,,Use uma porta da faixa 8000 a 8999.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1522,RATE,n,,FREQUÊNCIA,,Defina a frequência do backup: 1 vez por dia.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1526,READ,v,,LER,atentar,Leia o arquivo `README`. / O serviço lê a configuração no início.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1532,REAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1533,REAR,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1536,REARWARD,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1540,RECEIVE,v,,RECEBER,,O servidor recebe a requisição na porta 443.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1541,RECESS,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1549,RECOMMEND,v,,RECOMENDAR,sugerir,A equipe de segurança recomenda chaves SSH do tipo Ed25519.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1552,RECORD,v,,REGISTRAR,cadastrar,O sistema registra cada tentativa de login.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1556,RECYCLE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1558,REFER,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1564,REFLECTION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1565,REFUEL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1568,REGULAR,adj,,REGULAR,,O comportamento regular do job é: o job termina em 5 min.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1569,REGULARLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1576,REJECT,v,,RECUSAR,rejeitar,O servidor recusa a conexão.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1579,RELATED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1580,RELATION,n,,RELAÇÃO,,Descreva a relação entre o alerta e o incidente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1582,RELEASE,v,,LIBERAR,,Libere espaço em disco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1586,REMAINING,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1589,REMOVAL,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1590,REMOVE,v,,REMOVER,eliminar; remoção; retirar; suprimir; tirar,Remova o usuário do grupo `admin`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1596,REPAIR,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1597,REPAIR,v,,REPARAR,consertar,O fornecedor repara o disco danificado.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1602,REPLACE,v,,SUBSTITUIR,trocar,Substitua o certificado antigo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1603,REPLACEMENT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1605,REPORT,n,,RELATÓRIO,,Envie o relatório do incidente em até 48 h.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1616,RESISTANT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1626,RESULT,n,,RESULTADO,,Compare o resultado com a tabela 3.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1632,RETRACT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1634,RETRACTION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1646,RIGHT,adj,,DIREITO,,Clique no ícone no canto superior direito.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1648,RIGID,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1653,RISK,n,,RISCO,,Este comando tem risco de perda de dados.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1659,ROUGH,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1663,ROUNDED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1667,ROUTING,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1668,ROW,n,,LINHA,,Adicione uma linha ao arquivo `hosts`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1669,RUB,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1672,SAFE,adj,,SEGURO,,Armazene a senha em um lugar seguro.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1673,SAFELY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1674,SAFETY,n,,SEGURANÇA,,Leia as instruções de segurança.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1675,SAFETY,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1678,SAME,adj,,MESMO,,Use a mesma versão em todos os nós.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1679,SAME,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1680,SAMPLE,n,,AMOSTRA,,Analise uma amostra de 100 requisições do log.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1682,SATISFACTORILY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1683,SATISFACTORY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1687,SCHEDULE,v,,AGENDAR,,Agende o backup para as 02:00 UTC-03:00.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1694,SEAL,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1695,SEAL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1698,SECONDARY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1703,SEE,v,,VER,observar; visualizar,Veja a tabela 2.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1707,SELECT,v,,ESCOLHER,,Escolha a região `sa-east-1`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1708,SELECTION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1709,SEMICIRCULAR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1710,SEND,v,,ENVIAR,acionar; disparar; mandar; notificar; subir; transmitir,Envie o relatório para o e-mail da equipe.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1711,SENSE,v,,DETECTAR,,O agente de segurança detecta a vulnerabilidade na imagem.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1712,SENSITIVE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1717,SEPARATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1718,SEQUENCE,n,,SEQUÊNCIA,,Execute os comandos nesta sequência.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1721,SERRATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1725,SERVICEABLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1726,SERVICING,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1727,SET,n,,CONJUNTO,,O conjunto de testes tem 120 testes.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1728,SET,v,,CONFIGURAR,parametrizar; setar,Configure o proxy no arquivo `.npmrc`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1734,SHAKE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1736,SHAPE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1738,SHARP,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1741,SHEET,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1744,SHINY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1745,SHOCK,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1746,SHORT,adj,,CURTO,,Use nomes curtos para as variáveis.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1749,SHOW,v,,MOSTRAR,apresentar; demonstrar; evidenciar; exibir; visualizar,A tela mostra o estado da cópia.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1751,SIDE,n,,LADO,,O menu está no lado esquerdo da tela.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1755,SIGN,n,,SINAL,,O sinal verde indica que o nó está pronto.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1759,SIMULATE,v,,SIMULAR,,Simule uma falha de rede no ambiente de teste.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1762,SINCE,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1776,SLOPE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1777,SLOT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1778,SLOW,adj,,LENTO,,"A consulta está lenta: 8 s, em vez de 200 ms.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1780,SLOWLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1782,SMALL,adj,,PEQUENO,,"Use um disco pequeno, de 20 GB, no ambiente de teste.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1784,SMELL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1785,SMOKE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1786,SMOKE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1787,SMOOTH,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1789,SMOOTHLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1794,SOAK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1796,SOFT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1799,SOLID,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1800,SOLID,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1802,SOLUTION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1804,SOME,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1805,SOME,pron,,ALGUM,,"Se algum teste falhar, pare o deploy.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1806,SOMETHING,pron,,ALGO,,"Se algo falhar, veja o log.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1808,SOUND,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1810,SOURCE,n,,ORIGEM,,Verifique o endereço IP de origem.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1811,SPACE,n,,ESPAÇO,,Libere espaço em disco.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1816,SPARK,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1818,SPEAK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1819,SPECIAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1820,SPECIALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1823,SPECIFIED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1826,SPEED,n,,VELOCIDADE,,A velocidade de cópia é de 100 MB/s.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1827,SPHERICAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1828,SPILL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1837,SPRAY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1838,SPRAY,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1845,STABLE,adj,,ESTÁVEL,,Use a versão estável do pacote.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1850,STANDARD,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1852,START,n,,INÍCIO,começo,Volte ao início do procedimento.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1853,START,v,,COMEÇAR,dar início a,A janela de deploy começa às 22:00 UTC-03:00.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1858,STAY,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1861,STEP,n,,PASSO,aqui,Repita o passo 3.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1868,STOP,v,,PARAR,abortar; cair; cessar; derrubar; encerrar; finalizar; interromper; interrupção; matar,Pare o serviço antes do backup.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1870,STOW,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1871,STRAIGHT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1878,STRIP,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1880,STRIPE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1883,STRONG,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1884,STRUCTURAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1885,STRUCTURALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1886,STRUCTURE,n,,ESTRUTURA,,O documento mostra a estrutura do repositório.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1887,SUBASSEMBLY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1890,SUBSEQUENT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1891,SUBSEQUENTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1897,SUBTRACT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1899,SUCH,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1902,SUDDEN,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1903,SUDDENLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1904,SUFFICIENT,adj,,SUFICIENTE,,Verifique se o disco tem espaço suficiente.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1905,SUFFICIENTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1908,SUM,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1909,SUPPLY,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1910,SUPPLY,v,,FORNECER,prover,O provedor de nuvem fornece um certificado para o domínio.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1913,SURE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1914,SURFACE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1921,SWALLOW,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1928,SYMBOL,n,,SÍMBOLO,,O símbolo # indica um comentário.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1929,SYMMETRICAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1930,SYMMETRICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1931,SYMPTOM,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1933,SYNCHRONIZED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1934,SYSTEM,n,,SISTEMA,,O sistema de pagamento tem 3 serviços.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1935,TACKY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1936,TAG,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1940,TAP,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1942,TASK,n,,TAREFA,,Atribua a tarefa ao analista de plantão.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1946,TELESCOPIC,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1947,TELL,v,,INFORMAR,alertar; alinhar; avisar; comunicar; mencionar; notificar; reportar,Informe o número do pedido ao suporte.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1948,TEMPORARILY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1949,TEMPORARY,adj,,TEMPORÁRIO,provisório; temporariamente,Exclua os arquivos temporários.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1952,TERTIARY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1953,TEST,n,,TESTE,,Execute os testes antes do merge.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1955,THAN,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1956,THAT,conj,,QUE,,O log mostra que a conexão falhou.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1957,THAT,pron,,QUE,o qual,Remova o arquivo que o script criou.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1958,THE,art,,O,,Abra o terminal.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1959,THEIR,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1960,THEM,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1961,THEN,adv,,DEPOIS,então; finalmente; posterior; posteriormente,"Salve o arquivo. Depois, feche o editor.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1962,THERE,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1963,THERE,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1965,THESE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1966,THESE,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1967,THEY,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1968,THICK,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1969,THICKNESS,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1970,THIN,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1972,THINK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1973,THIS,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1974,THIS,pron,,ESTE,aquele; aqui; aquilo; ele; esse; isso; mencionado; o mesmo; referido; supracitado; tal,Este comando exclui todos os registros.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1977,THOSE,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1980,THROUGH,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1981,THROUGH,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1983,THRU,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1984,THUS,adv,,PORTANTO,assim sendo; com isso; consequentemente; de modo que; dessa forma; destarte; então; logo; por conseguinte; por isso; sendo assim,"O disco está cheio. Portanto, o serviço parou.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1986,TIGHT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1987,TIGHTEN,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1988,TIGHTLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1990,TILT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1991,TIME,n,,TEMPO,,O tempo de resposta é 200 ms.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1995,TO,prep,,A,,Envie o relatório à equipe de suporte.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-1996,TOGETHER,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1997,TOLERANCE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1998,TOO,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-1999,TOOL,n,,FERRAMENTA,,Use a ferramenta de migração do fornecedor.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2000,TOP,adj,,SUPERIOR,,O menu está na parte superior da tela.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2001,TOP,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2003,TORQUE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2004,TOTAL,adj,,TOTAL,,O uso total de disco é 80%.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2005,TOTAL,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2006,TOUCH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2007,TOW,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2017,TRANSMIT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2018,TRANSPARENT,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2021,TRAVEL,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2029,TRY,v,,TENTAR,,Tente a conexão de novo.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2031,TUNE,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2032,TURN,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2033,TURN,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2038,TWIST,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2039,TYPE,n,,TIPO,,Escolha o tipo de instância.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2040,TYPICAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2050,UNDEMANDED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2058,UNFOLD,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2063,UNIT,n,,UNIDADE,,"Informe o tamanho com a unidade, por exemplo 512 MB.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2064,UNKNOWN,adj,,DESCONHECIDO,,A causa do erro é desconhecida.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2066,UNLESS,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2068,UNLOCK,v,,DESBLOQUEAR,,Desbloqueie a conta do usuário.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2078,UNSATISFACTORILY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2079,UNSATISFACTORY,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2081,UNSERVICEABLE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2083,UNTIL,conj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2084,UNTIL,prep,,ATÉ,,Aguarde até o fim da sincronização.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2086,UNUSUAL,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2087,UNUSUALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2088,UNWANTED,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2089,UNWIND,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2090,UP,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2091,UP,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2092,UP,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2097,UPSTREAM,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2098,UPSTREAM,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2099,UPSTREAM OF,prep,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2105,USE,v,,USAR,adotar; alavancar; considerar; empregar; fazer uso de; manipular; operar; servir; utilizar,Use a opção `--dry-run` para testar.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2106,USUAL,adj,,COMUM,típico,A seção 5 descreve os erros comuns.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2107,USUALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2112,VALUE,n,,VALOR,,Defina o valor da variável `TIMEOUT`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2120,VERTICAL,adj,,VERTICAL,,Role a página na direção vertical até a seção **Pagamentos**.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2121,VERTICALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2122,VERY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2125,VIBRATION,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2127,VIEW,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2132,VISUAL,adj,,VISÍVEL,invisível,O botão **Excluir** está visível apenas para administradores.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2133,VISUALLY,adv,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2135,VOICE,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2137,VOLUME,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2138,WAIT,v,,AGUARDAR,esperar,Aguarde 30 s.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2139,WALK,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2140,WANT,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2141,WARM,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2148,WE,pron,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2149,WEAK,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2151,WEAR,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2152,WEATHER,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2154,WEIGH,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2155,WEIGHT,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2157,WET,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2158,WHEN,conj,,QUANDO,assim que; conforme; logo que,"Quando o disco fica cheio, o serviço não grava os logs. / Quando o build terminar, execute os testes.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2160,WHERE,conj,,ONDE,aonde,Escolha a pasta onde o instalador cria os arquivos.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2162,WHICH,pron,,QUAL,,Verifique qual versão está instalada.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2165,WHILE,conj,,ENQUANTO,,Não feche o terminal enquanto a cópia está em execução.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2167,WHO,pron,,QUEM,,Informe quem executou o deploy.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2172,WIDE,adj,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2173,WIDTH,n,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2174,WILL,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2175,WIND,v,,,,,proposta,PENDENTE,0.1.0-proposta
+ste-2180,WITH,prep,,COM,através de; cujo; junto a; mediante; por intermédio de; por meio de; via,Inicie o contêiner com a opção `-d`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2183,WITHOUT,prep,,SEM,,Execute o comando sem a opção `-f`.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2185,WORK,n,,TRABALHO,,O worker obtém o trabalho da fila.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2189,WRITE,v,,ESCREVER,elaborar; mencionar; omitir,Escreva a causa do incidente no relatório.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2192,YES,adv,,SIM,,"Se a resposta for sim, vá para o passo 4.",PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2195,YOU,pron,,VOCÊ,lhe; o senhor; tu,Você pode cancelar o processo a qualquer momento.,PTS-BR,PROPOSTA,0.1.0-proposta
+ste-2196,YOUR,adj,,SEU,,Digite a sua senha.,PTS-BR,PROPOSTA,0.1.0-proposta
