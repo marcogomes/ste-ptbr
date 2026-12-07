@@ -36,12 +36,20 @@ def arquivos():
         "versao": versao, "linhas": linhas, "creditos": pub.CREDITOS,
         "url_base": f"{pub.URL_SITE}/ste-ptbr/v{versao}/", "url_raiz": f"{pub.URL_SITE}/ste-ptbr/",
     }
+    publicados = (pasta / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
+    for n, b in (("glossario.csv", csv_bytes), (zip_nome, zip_bytes)):
+        if f"{hashlib.sha256(b).hexdigest()}  {n}" not in publicados:
+            sys.exit(f"erro: {n} diferente do publicado em {pasta}")
+    campos["sha_zip"] = hashlib.sha256(zip_bytes).hexdigest()
+    # o claude.ai não aceita .zip dentro de uma skill: o linter vai extraído, arquivo por arquivo,
+    # com o sha-256 de cada um. os arquivos são os do zip publicado, byte a byte.
+    linter = {}
+    with zipfile.ZipFile(io.BytesIO(zip_bytes)) as z:
+        for nome in z.namelist():
+            if not nome.endswith("/"):
+                linter["linter/" + nome] = z.read(nome)
     sums = "".join(f"{hashlib.sha256(b).hexdigest()}  {n}\n"
-                   for n, b in (("glossario.csv", csv_bytes), (zip_nome, zip_bytes)))
-    publicados = (pasta / "SHA256SUMS").read_text(encoding="utf-8")
-    for linha in sums.splitlines():
-        if linha not in publicados.splitlines():
-            sys.exit(f"erro: hash da skill diferente do publicado: {linha}")
+                   for n, b in [("assets/glossario.csv", csv_bytes)] + sorted(linter.items()))
 
     def modelo(nome):
         texto = (MODELOS / nome).read_text(encoding="utf-8")
@@ -52,8 +60,8 @@ def arquivos():
     return versao, {
         "SKILL.md": modelo("SKILL.modelo.md"),
         "assets/glossario.csv": csv_bytes,
-        f"assets/{zip_nome}": zip_bytes,
-        "assets/SHA256SUMS": sums.encode("utf-8"),
+        **linter,
+        "SHA256SUMS": sums.encode("utf-8"),
         "assets/TERMOS-TECNICOS.modelo.md": (MODELOS / "TERMOS-TECNICOS.modelo.md").read_bytes(),
         "scripts/preparar.sh": modelo("scripts/preparar.modelo.sh"),
         "scripts/buscar.py": (MODELOS / "scripts" / "buscar.py").read_bytes(),
@@ -66,7 +74,7 @@ def pacote(arq):
         for nome in sorted(arq):
             info = zipfile.ZipInfo(f"ste-ptbr/{nome}", pub.ZIP_DATA)
             info.compress_type = zipfile.ZIP_STORED
-            info.external_attr = (0o755 if nome.startswith("scripts/") else 0o644) << 16
+            info.external_attr = 0o644 << 16
             z.writestr(info, arq[nome])
     return buf.getvalue()
 
@@ -86,8 +94,6 @@ def main(argv):
         p = DESTINO / n
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(b)
-        if n.startswith("scripts/"):
-            p.chmod(0o755)
     DIST.mkdir(exist_ok=True)
     saida = DIST / f"ste-ptbr-{versao}.skill"
     saida.write_bytes(pacote(arq))

@@ -10,8 +10,8 @@ texto técnico em português controlado: uma palavra, uma classe, um significado
 ## arquivos desta skill
 
 - `assets/glossario.csv`: a tabela (879 palavras aprovadas). colunas: termo_en_ste, classe, significado_pt, termo_pt, nao_usar_pt, exemplo_pt
-- `assets/ste-ptbr-linter-1.0.1.zip`: o linter (python 3, sem dependências)
-- `assets/SHA256SUMS`: os hashes dos dois arquivos, iguais aos publicados em https://marcogomes.com/ste-ptbr/v1.0.1/
+- `linter/ste-ptbr-linter-1.0.1/`: o linter (python 3, sem dependências). são os arquivos do zip publicado em https://marcogomes.com/ste-ptbr/v1.0.1/ (sha-256 do zip `f06ed5cebc81a8abfd22bae04256889a1dd83d7bad60ff354bfe645dc6975055`), extraídos
+- `SHA256SUMS`: o sha-256 de cada arquivo da tabela e do linter
 - `assets/TERMOS-TECNICOS.modelo.md`: modelo da lista de termos técnicos
 - `scripts/preparar.sh`: confere os hashes e extrai o linter na pasta de trabalho
 - `scripts/buscar.py`: consulta a tabela por palavra em português ou em inglês
@@ -24,7 +24,7 @@ texto técnico em português controlado: uma palavra, uma classe, um significado
    bash SKILL_DIR/scripts/preparar.sh
    ```
 
-   `SKILL_DIR` é a pasta desta skill. o script confere o sha-256 dos dois arquivos e extrai o linter em `./ste-ptbr-linter-1.0.1/`. se um hash for diferente, ele para com erro. nesse caso, pare e avise a pessoa. não use arquivos sem conferência.
+   `SKILL_DIR` é a pasta desta skill. o script confere o sha-256 de cada arquivo e copia o linter para `./ste-ptbr-linter-1.0.1/`. se um hash for diferente, ele para com erro. nesse caso, pare e avise a pessoa. não use arquivos sem conferência.
 
 2. monte a lista de termos técnicos em `TERMOS-TECNICOS.md` na pasta de trabalho:
    - se o projeto tiver um doc ou arquivo `TERMOS-TECNICOS.md`, copie esse arquivo sem mudar nada. só a pessoa altera a lista do projeto.
