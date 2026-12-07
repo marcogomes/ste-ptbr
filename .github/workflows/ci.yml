@@ -18,6 +18,37 @@ jobs:
           python-version: "3.12"
       - name: testes dos scripts
         run: python3 -m unittest discover -s testes -v
+      - name: invariantes da tabela
+        run: python3 -I scripts/validar.py
+
+  vale:
+    runs-on: ubuntu-latest
+    env:
+      VALE_VERSION: "3.27.0"
+    steps:
+      - uses: actions/checkout@v4
+      - name: instalar o vale e conferir o sha-256
+        run: |
+          set -euo pipefail
+          base="https://github.com/vale-cli/vale/releases/download/v${VALE_VERSION}"
+          pacote="vale_${VALE_VERSION}_Linux_64-bit.tar.gz"
+          curl --silent --show-error --fail --location --remote-name "$base/$pacote"
+          curl --silent --show-error --fail --location --remote-name "$base/vale_${VALE_VERSION}_checksums.txt"
+          grep " $pacote\$" "vale_${VALE_VERSION}_checksums.txt" | sha256sum --check
+          mkdir -p "$HOME/.local/bin"
+          tar -xzf "$pacote" -C "$HOME/.local/bin" vale
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: texto conforme sem alertas
+        run: |
+          saida=$(vale --config linter/.vale.ini --no-exit --output line testes/linter/conforme.md)
+          echo "$saida"
+          test -z "$saida"
+      - name: texto com erros com alertas
+        run: |
+          set +e
+          vale --config linter/.vale.ini --no-exit --output line testes/linter/com-erros.md | tee saida.txt
+          grep -q "STEPTBR.PalavrasNaoAprovadas" saida.txt
+          grep -q "STEPTBR.Haver" saida.txt
 
   worker:
     runs-on: ubuntu-latest

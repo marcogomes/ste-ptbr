@@ -1,0 +1,880 @@
+id,decisao,ajuste,data,quem,registro
+ste-0001,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0009,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0010,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0011,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0016,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0021,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0024,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0026,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0027,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0028,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0036,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0037,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0041,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0044,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0045,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0049,AJUSTAR,exemplo_pt = Adapte o procedimento ao equipamento.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0050,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0056,AJUSTAR,nao_usar_pt = contíguo; contíguo a | exemplo_pt = Revise a estrutura adjacente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0057,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0059,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0060,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0061,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0070,AJUSTAR,nao_usar_pt = de ré,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0071,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0072,AJUSTAR,nao_usar_pt = após,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0073,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0074,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0075,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0076,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0077,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0081,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0083,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0086,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0088,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0090,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0092,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0096,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0097,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0099,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0105,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0106,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0108,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0109,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0114,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0115,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0119,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0120,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0128,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0132,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0134,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0138,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0140,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0141,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0142,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0143,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0145,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0146,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0151,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0153,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0155,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0158,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0159,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0170,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0171,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0181,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0183,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0184,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0185,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0186,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0190,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0191,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0192,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0194,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0200,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0202,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0204,AJUSTAR,nao_usar_pt = desprotegido,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0208,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0209,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0210,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0211,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0212,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0213,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0214,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0217,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0219,AJUSTAR,nao_usar_pt = sob; debaixo de,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0220,AJUSTAR,exemplo_pt = Revise a dobra do tubo.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0221,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0224,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0230,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0233,AJUSTAR,nao_usar_pt = entupimento,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0234,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0236,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0237,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0240,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0241,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0243,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0244,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0251,AJUSTAR,nao_usar_pt = romper | exemplo_pt = Não quebre a vedação.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0253,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0254,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0255,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0262,AJUSTAR,exemplo_pt = Revise o fluido para encontrar bolhas.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0266,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0268,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0270,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0272,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0273,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0275,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0276,AJUSTAR,exemplo_pt = A calibração do instrumento está no manual.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0278,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0279,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0280,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0284,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0286,AJUSTAR,nao_usar_pt = cauteloso | exemplo_pt = Seja cuidadoso com as arestas afiadas.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0287,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0292,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0294,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0295,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0307,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0308,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0311,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0312,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0314,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0315,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0323,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0327,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0328,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0330,AJUSTAR,nao_usar_pt = desimpedido,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0332,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0333,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0334,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0337,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0338,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0340,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0347,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0349,AJUSTAR,nao_usar_pt = espiral | exemplo_pt = Revise a bobina.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0353,AJUSTAR,exemplo_pt = Desligue o motor e aguarde até que ele fique frio.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0355,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0356,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0361,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0362,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0367,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0368,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0370,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0373,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0374,AJUSTAR,nao_usar_pt = finalizado,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0379,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0381,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0386,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0387,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0391,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0392,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0400,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0401,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0409,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0410,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0413,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0414,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0415,AJUSTAR,nao_usar_pt = vasilha,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0418,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0419,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0421,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0422,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0423,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0424,AJUSTAR,nao_usar_pt = silhueta,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0425,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0426,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0431,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0434,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0436,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0437,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0438,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0439,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0440,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0446,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0447,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0455,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0457,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0458,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0460,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0462,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0466,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0468,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0469,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0470,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0477,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0480,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0482,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0483,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0484,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0485,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0487,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0491,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0506,AJUSTAR,nao_usar_pt = distender,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0510,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0520,AJUSTAR,nao_usar_pt = degradação | exemplo_pt = Revise a vedação para encontrar deterioração.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0525,AJUSTAR,nao_usar_pt = aparelho,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0528,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0531,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0532,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0533,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0537,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0538,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0541,AJUSTAR,nao_usar_pt = opaco,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0542,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0544,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0547,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0548,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0549,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0551,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0552,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0553,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0555,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0559,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0565,AJUSTAR,nao_usar_pt = display,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0570,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0577,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0578,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0581,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0582,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0583,AJUSTAR,nao_usar_pt =  | exemplo_pt = A luva se move descendo o tubo-guia.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0584,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0585,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0586,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0589,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0593,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0596,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0598,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0599,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0603,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0605,AJUSTAR,nao_usar_pt =  | exemplo_pt = Revise cada um dos parafusos.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0606,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0607,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0613,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0614,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0615,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0616,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0617,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0628,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0631,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0632,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0633,AJUSTAR,exemplo_pt = A válvula funciona eletricamente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0634,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0635,AJUSTAR,exemplo_pt = A trava funciona eletromagneticamente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0636,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0637,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0639,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0642,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0648,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0650,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0652,AJUSTAR,nao_usar_pt = acoplar,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0661,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0662,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0663,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0665,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0667,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0669,AJUSTAR,nao_usar_pt = análogo,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0670,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0671,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0674,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0677,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0693,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0694,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0712,AJUSTAR,nao_usar_pt = exaustão,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0716,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0717,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0720,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0722,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0723,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0725,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0726,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0729,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0730,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0731,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0738,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0742,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0749,AJUSTAR,exemplo_pt = Não permita que a peça caia.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0753,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0755,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0762,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0765,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0770,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0773,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0775,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0779,AJUSTAR,nao_usar_pt =  | exemplo_pt = Revise o acabamento da superfície.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0781,AJUSTAR,"exemplo_pt = Se você vir fogo, vá para uma área segura.",2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0782,AJUSTAR,nao_usar_pt = deflagrar,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0784,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0785,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0788,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0789,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0790,AJUSTAR,nao_usar_pt = rebordo,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0791,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0792,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0797,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0798,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0800,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0801,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0803,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0804,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0805,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0808,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0809,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0811,AJUSTAR,nao_usar_pt = a fim de; a fim de que; com o intuito de; com o objetivo de; de forma a; de modo que; para que; servir; visando,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0812,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0821,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0822,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0823,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0827,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0830,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0831,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0832,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0833,AJUSTAR,exemplo_pt = Revise o filtro frequentemente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0835,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0836,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0837,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0840,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0841,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0842,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0853,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0858,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0866,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0873,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0877,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0880,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0881,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0882,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0888,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0897,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0898,AJUSTAR,nao_usar_pt = chão,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0899,AJUSTAR,exemplo_pt = Aterre o veículo antes de reabastecer o tanque.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0900,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0911,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0913,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0919,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0924,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0926,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0927,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0929,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0930,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0933,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0935,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0937,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0941,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0945,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0948,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0951,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0952,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0953,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0955,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0960,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0961,AJUSTAR,exemplo_pt = O trem funciona hidraulicamente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-0963,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0964,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0966,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0968,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0969,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0971,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0979,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0987,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0988,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0989,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0990,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-0994,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0995,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0996,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0997,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-0999,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1005,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1006,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1008,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1009,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1012,AJUSTAR,exemplo_pt = Os 2 sistemas funcionam independentemente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1014,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1018,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1020,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1025,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1026,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1031,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1032,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1034,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1040,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1041,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1042,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1045,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1046,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1048,AJUSTAR,nao_usar_pt =  | exemplo_pt = Revise o isolamento do cabo.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1052,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1053,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1054,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1056,AJUSTAR,nao_usar_pt =  | exemplo_pt = Revise a interface entre os 2 sistemas.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1061,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1062,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1063,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1064,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1067,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1068,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1070,AJUSTAR,exemplo_pt = A investigação do incidente está em andamento.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1073,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1075,AJUSTAR,exemplo_pt = O motor funciona irregularmente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1076,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1078,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1079,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1080,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1085,AJUSTAR,exemplo_pt = Revise a junta para encontrar trincas.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1087,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1089,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1093,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1096,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1097,AJUSTAR,nao_usar_pt =  | exemplo_pt = Revise a laminação para encontrar separação.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1099,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1100,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1101,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1103,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1106,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1107,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1109,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1111,AJUSTAR,exemplo_pt = Revise a conexão para encontrar vazamentos.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1113,AJUSTAR,nao_usar_pt =  | exemplo_pt = Meça a quantidade vazada em 1 min.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1117,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1120,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1122,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1123,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1125,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1126,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1131,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1132,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1133,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1135,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1136,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1137,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1140,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1141,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1143,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1144,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1146,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1150,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1152,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1153,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1155,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1156,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1158,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1161,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1162,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1163,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1164,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1166,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1167,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1168,AJUSTAR,nao_usar_pt = desapertar,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1171,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1172,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1174,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1176,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1177,AJUSTAR,exemplo_pt = A trava funciona magneticamente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1180,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1182,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1184,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1186,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1187,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1189,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1190,AJUSTAR,nao_usar_pt = apostila,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1191,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1193,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1194,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1197,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1200,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1201,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1202,AJUSTAR,nao_usar_pt = mate,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1204,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1205,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1207,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1208,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1209,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1210,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1211,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1214,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1218,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1220,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1221,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1224,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1225,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1227,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1230,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1232,AJUSTAR,nao_usar_pt = mesclar,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1233,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1234,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1235,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1236,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1237,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1239,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1241,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1243,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1244,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1245,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1246,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1247,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1248,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1252,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1253,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1254,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1255,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1256,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1257,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1258,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1259,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1260,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1261,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1263,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1267,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1270,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1271,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1274,AJUSTAR,exemplo_pt = Não existe nenhum vazamento.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1275,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1276,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1278,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1282,AJUSTAR,exemplo_pt = Revise a ponta da sonda.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1283,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1284,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1288,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1289,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1290,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1296,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1297,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1298,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1299,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1300,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1306,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1307,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1308,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1311,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1312,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1313,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1314,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1316,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1317,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1318,AJUSTAR,nao_usar_pt = vão,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1320,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1321,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1324,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1325,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1327,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1328,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1335,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1336,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1338,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1339,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1340,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1341,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1342,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1343,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1344,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1345,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1347,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1354,AJUSTAR,exemplo_pt = Não descarte material ao mar.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1359,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1361,AJUSTAR,nao_usar_pt = sobrepor,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1364,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1365,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1366,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1367,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1368,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1372,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1379,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1380,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1386,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1387,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1389,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1390,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1393,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1394,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1397,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1398,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1401,AJUSTAR,nao_usar_pt =  | exemplo_pt = Corte um pedaço de cabo.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1406,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1409,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1410,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1411,AJUSTAR,exemplo_pt = A porta funciona pneumaticamente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1412,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1413,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1414,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1415,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1420,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1422,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1423,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1427,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1432,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1440,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1448,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1449,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1450,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1453,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1454,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1456,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1464,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1465,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1484,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1485,AJUSTAR,nao_usar_pt = razão,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1489,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1490,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1491,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1496,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1501,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1502,AJUSTAR,nao_usar_pt = botar; inserir; jogar,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1503,AJUSTAR,nao_usar_pt = calçar,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1505,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1506,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1510,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1513,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1514,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1515,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1517,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1518,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1519,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1522,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1526,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1532,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1533,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1536,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1540,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1541,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1549,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1552,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1556,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1558,AJUSTAR,nao_usar_pt = reportar-se a,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1564,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1565,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1568,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1569,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1576,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1579,AJUSTAR,nao_usar_pt = associado,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1580,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1582,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1586,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1589,AJUSTAR,exemplo_pt = A remoção da bomba está no passo 3.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1590,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1596,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1597,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1602,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1603,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1605,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1616,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1626,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1632,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1634,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1646,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1648,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1653,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1659,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1663,AJUSTAR,exemplo_pt = As arestas são arredondadas.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1667,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1668,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1669,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1672,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1673,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1674,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1675,AJUSTAR,nao_usar_pt = contrapinar,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1678,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1679,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1680,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1682,AJUSTAR,exemplo_pt = Verifique se a unidade funciona satisfatoriamente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1683,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1687,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1694,AJUSTAR,nao_usar_pt = selo,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1695,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1698,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1703,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1707,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1708,AJUSTAR,nao_usar_pt =  | exemplo_pt = A seleção da faixa é obrigatória.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1709,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1710,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1711,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1712,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1717,AJUSTAR,exemplo_pt = Revise a laminação para encontrar separação.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1718,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1721,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1725,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1726,AJUSTAR,nao_usar_pt =  | exemplo_pt = A preparação para operação do veículo tem 5 passos.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1727,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1728,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1734,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1736,AJUSTAR,exemplo_pt = Revise o formato físico da peça.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1738,AJUSTAR,exemplo_pt = Não toque nas arestas afiadas.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1741,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1744,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1745,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1746,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1749,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1751,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1755,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1759,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1762,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1776,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1777,AJUSTAR,nao_usar_pt = rasgo,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1778,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1780,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1782,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1784,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1785,AJUSTAR,"exemplo_pt = Se existir fumaça, desligue a energia.",2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1786,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1787,AJUSTAR,nao_usar_pt = sem aspereza,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1789,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1794,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1796,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1799,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1800,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1802,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1804,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1805,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1806,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1808,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1810,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1811,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1816,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1818,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1819,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1820,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1823,AJUSTAR,nao_usar_pt = previsto,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1826,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1827,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1828,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1837,AJUSTAR,nao_usar_pt = névoa,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1838,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1845,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1850,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1852,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1853,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1858,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1861,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1868,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1870,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1871,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1878,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1880,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1883,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1884,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1885,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1886,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1887,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1890,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1891,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1897,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1899,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1902,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1903,AJUSTAR,"exemplo_pt = Se o motor parar subitamente, revise a entrada.",2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1904,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1905,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1908,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1909,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1910,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1913,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1914,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1921,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1928,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1929,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1930,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1931,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1933,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1934,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1935,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1936,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1940,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1942,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1946,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1947,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1948,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1949,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1952,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1953,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1955,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1956,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1957,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1958,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1959,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1960,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1961,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1962,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1963,AJUSTAR,nao_usar_pt = haver,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1965,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1966,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1967,AJUSTAR,"nao_usar_pt =  | exemplo_pt = Quando as bombas recebem energia, elas funcionam.",2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1968,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1969,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1970,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1972,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1973,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1974,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1977,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-1980,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1981,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1983,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-1984,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1986,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1987,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1988,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1990,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1991,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1995,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1996,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1997,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1998,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-1999,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2000,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2001,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2003,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2004,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2005,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2006,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2007,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2017,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2018,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2021,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2029,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2031,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2032,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2033,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2038,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2039,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2040,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2050,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2058,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2063,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2064,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2066,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2068,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2078,AJUSTAR,"nao_usar_pt =  | exemplo_pt = Se a bomba funcionar insatisfatoriamente, substitua a bomba.",2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-2079,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2081,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2083,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2084,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2086,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2087,AJUSTAR,exemplo_pt = O motor funciona de forma incomum.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-2088,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2089,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2090,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2091,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2092,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2097,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2098,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2099,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2105,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2106,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2107,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2112,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2120,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2121,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2122,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2125,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2127,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2132,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2133,AJUSTAR,exemplo_pt = Revise a peça visualmente.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-2135,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2137,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2138,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2139,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2140,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2141,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2148,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2149,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2151,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2152,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2154,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2155,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2157,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2158,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2160,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2162,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2165,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2167,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2172,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2173,AJUSTAR,exemplo_pt = Meça a largura da fenda.,2026-12-07,claude (correção técnica do linter),nao_usar_pt sem falso positivo e exemplo_pt conforme a própria tabela (o linter roda nos exemplos); aguarda confirmação do marco
+ste-2174,AJUSTAR,nao_usar_pt = ,2026-12-07,claude (correção técnica do linter),retira de nao_usar_pt explicações e palavras comuns que dariam falso positivo no linter; aguarda confirmação do marco
+ste-2175,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2180,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2183,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2185,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2189,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2192,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2195,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
+ste-2196,APROVADA,,2026-12-07,marco gomes,aprovação em bloco no chat; planilha revisão ste-ptbr sem edições (revisão 4)
