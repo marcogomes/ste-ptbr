@@ -72,7 +72,8 @@ jobs:
       - run: npm ci
       - name: conferir configuração do worker
         run: npx wrangler deploy --dry-run
-      # preview por pr: só roda quando o secret existir (fase 6 do plano)
+      # produção: o deploy é feito pelo workers builds do cloudflare a cada push na main.
+      # preview por pr: só roda quando o secret existir
       - name: preview do pr
         if: github.event_name == 'pull_request' && env.CLOUDFLARE_API_TOKEN != ''
         run: npx wrangler versions upload --preview-alias "pr-${{ github.event.number }}"

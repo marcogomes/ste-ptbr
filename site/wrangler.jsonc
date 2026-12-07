@@ -1,16 +1,17 @@
 {
-  // worker só com arquivos estáticos. serve marcogomes.com/ste-ptbr/*
-  // a rota no domínio entra só na fase 6, com aprovação do marco.
-  // até lá o deploy vai para <nome>.<conta>.workers.dev.
+  // worker só com arquivos estáticos. serve marcogomes.com/ste-ptbr e /ste-ptbr/*
+  // rota de produção aprovada pelo marco em 2026-12-07.
   "name": "ste-ptbr",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "preview_urls": true,
+  "routes": [
+    { "pattern": "marcogomes.com/ste-ptbr", "zone_name": "marcogomes.com" },
+    { "pattern": "marcogomes.com/ste-ptbr/*", "zone_name": "marcogomes.com" }
+  ],
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   }
-  // fase 6:
-  // "routes": [{ "pattern": "marcogomes.com/ste-ptbr/*", "zone_name": "marcogomes.com" }]
 }
