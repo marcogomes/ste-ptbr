@@ -30,7 +30,11 @@ o pdf do asd-ste100 não entra neste repositório. a licença da asd proíbe rep
 
 ```
 python3 -I scripts/mapear_pts_br.py     # fase 2: pts-br → ste, glossário intermediário
-python3 -I scripts/aplicar_fase3.py     # fase 3: propostas, significados e dados/glossario.csv
+python3 -I scripts/aplicar_fase3.py     # fase 3: propostas e significados (intermediário)
+python3 -I scripts/aplicar_revisao.py   # fase 4: decisões da revisão → dados/glossario.csv
+python3 -I scripts/gerar_linter.py      # fase 5: regras vale e dicionário do linter
+python3 -I scripts/gerar_publicacao.py  # fase 6: site/public/ste-ptbr/vX.Y.Z/ (csv, json, zip, hashes, página)
+python3 -I scripts/validar.py --publicacao site/public/ste-ptbr/v$(cat dados/VERSAO)
 ```
 
 ## como rodar os testes
