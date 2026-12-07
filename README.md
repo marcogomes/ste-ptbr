@@ -35,6 +35,7 @@ python3 -I scripts/aplicar_revisao.py   # fase 4: decisões da revisão → dado
 python3 -I scripts/gerar_linter.py      # fase 5: regras vale e dicionário do linter
 python3 -I scripts/gerar_publicacao.py  # fase 6: site/public/ste-ptbr/vX.Y.Z/ (csv, json, zip, hashes, página)
 python3 -I scripts/validar.py --publicacao site/public/ste-ptbr/v$(cat dados/VERSAO)
+python3 -I scripts/gerar_skill.py      # skill/ste-ptbr/ e dist/ste-ptbr-VERSAO.skill para o claude
 ```
 
 ## como rodar os testes
