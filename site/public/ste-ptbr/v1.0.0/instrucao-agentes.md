@@ -7,7 +7,7 @@ use esta instrução em todo texto técnico em português que você escrever nes
 - tabela: https://marcogomes.com/ste-ptbr/v1.0.0/glossario.csv
 - sha-256 da tabela: `a1b1fd8a777840e0ac34cb7e28fc158e3eb638405c6cdb373f0d5265ac2c811f`
 - linter: https://marcogomes.com/ste-ptbr/v1.0.0/ste-ptbr-linter-1.0.0.zip
-- sha-256 do linter: `f0363ed1f87706cbec4e75ced171218645ef69f4028339de6e8425e4db88b825`
+- sha-256 do linter: `e53c37f0e4a407d89f4b6a43a2b7c4fe54dabc1d0651c662af0c84d64cb1a080`
 
 use sempre a url com a versão. não use /ste-ptbr/latest/. antes de usar um arquivo, confira o sha-256. se o hash for diferente, pare e avise.
 
