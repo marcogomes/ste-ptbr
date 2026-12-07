@@ -60,12 +60,12 @@ def csv_bytes(linhas, campos):
 
 def zip_linter(versao):
     buf = io.BytesIO()
-    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
         nomes = ARQUIVOS_LINTER + sorted(
             str(p.relative_to(RAIZ)) for p in (RAIZ / "linter" / "vale" / "STEPTBR").glob("*.yml"))
         for nome in nomes:
             info = zipfile.ZipInfo(f"ste-ptbr-linter-{versao}/{nome}", ZIP_DATA)
-            info.compress_type = zipfile.ZIP_DEFLATED
+            info.compress_type = zipfile.ZIP_STORED  # sem compressão: bytes iguais em qualquer zlib
             info.external_attr = 0o644 << 16
             z.writestr(info, (RAIZ / nome).read_bytes())
     return buf.getvalue()
