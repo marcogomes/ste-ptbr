@@ -125,7 +125,7 @@ texto é conferida por um linter, fora do modelo.</p>
 <h2>créditos e licença</h2>
 <p class="nota">{e(CREDITOS)}</p>
 <p class="nota">mudanças: <a href="CHANGELOG.md">CHANGELOG.md</a>. outras versões: <a href="../">/ste-ptbr/</a>.</p>
-<script>
+<script data-cfasync="false">
   const busca = document.getElementById("busca");
   const linhas = [...document.querySelectorAll("#tabela tbody tr")];
   busca.addEventListener("input", () => {{
