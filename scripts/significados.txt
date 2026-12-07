@@ -1,0 +1,883 @@
+# significado_pt de cada linha do glossário
+# formato: id|significado_pt|acepção do wikcionário usada (classe + número) ou "-" quando não há acepção adequada
+# o texto é redação própria, feita a partir da acepção indicada do verbete do termo_pt no wikcionário
+# (pt.wiktionary.org, base de 2025-04-08, cc by-sa 4.0). a acepção escolhida é a que corresponde ao significado aprovado no ste.
+ste-0001|artigo indefinido masculino; indica um item não específico|-
+ste-0009|que tem como assunto; a respeito de|prep4
+ste-0010|em uma posição mais alta que outro item, ou para essa posição|-
+ste-0011|que remove material por atrito, como uma lixa|adj1
+ste-0016|recolher para dentro de si um líquido, um gás ou uma energia; diminuir o efeito de algo|v1
+ste-0021|decidir que um item está satisfatório|v1
+ste-0024|possibilidade de entrar em um lugar ou de chegar perto de algo|n1
+ste-0026|acontecimento repentino que causa ferimento ou dano|n3
+ste-0027|que acontece sem intenção|adj1
+ste-0028|sem intenção; por acaso|adv1
+ste-0036|sem erro; igual ao valor correto|adj1
+ste-0037|de modo exato, sem erro|adv1
+ste-0041|de um lado de algo até o lado oposto|-
+ste-0044|fazer um sistema ou uma função ficar pronto para operar|v1
+ste-0045|que está em ação ou em operação|adj2
+ste-0049|alterar ou ajustar algo para o que é necessário|v2
+ste-0050|aumentar o número, a dimensão ou a quantidade de algo|v1
+ste-0056|que está junto de outro item, sem outro item do mesmo tipo entre os dois|adj1
+ste-0057|junto de um item, sem outro item do mesmo tipo entre os dois|-
+ste-0059|colocar em uma posição ou em um valor especificado|v2
+ste-0060|que você pode ajustar|adj1
+ste-0061|resultado da ação de ajustar|n2
+ste-0070|que está na parte de trás de um veículo aéreo ou marítimo, ou perto dela|adj1
+ste-0071|na direção da parte de trás de um veículo aéreo ou marítimo|-
+ste-0072|em um momento que vem depois de outro momento, outra sequência ou outra operação|-
+ste-0073|em um momento que vem depois de outro momento, outro evento ou outra operação|-
+ste-0074|em uma posição mais perto da parte de trás|-
+ste-0075|mais uma vez|phrase1
+ste-0076|em contato com|-
+ste-0077|material feito para uma tarefa específica, por exemplo um produto de limpeza|n1
+ste-0081|estar de acordo com outro item|v1
+ste-0083|auxílio que uma pessoa ou um item dá|n2
+ste-0086|que está em voo ou que é usado durante o voo|-
+ste-0088|movimento contínuo de ar|-
+ste-0090|colocar ou ficar em uma posição especificada em relação a uma linha|v1
+ste-0092|a quantidade completa; cada um dos itens de um grupo|pron1
+ste-0096|perto do limite ou do valor|adv1
+ste-0097|em uma linha paralela ao comprimento ou à direção de algo|-
+ste-0099|da mesma forma; em adição|adv1
+ste-0105|que dá uma escolha; que pode substituir outro item|adj2
+ste-0106|um de 2 ou mais itens ou processos com as mesmas propriedades ou funções, que você pode escolher|n2
+ste-0108|apesar de que|conj1
+ste-0109|em todos os momentos|adv1
+ste-0114|artigo indefinido feminino; indica um item não específico|-
+ste-0115|que mostra um valor contínuo com ponteiros e mostradores|adj1
+ste-0119|liga palavras, partes de frase ou frases do mesmo tipo|conj1
+ste-0120|que tem 1 ou mais ângulos|adj2
+ste-0128|a uma distância não especificada de outro item|-
+ste-0132|correto ou satisfatório para a tarefa|adj1
+ste-0134|pôr ou espalhar algo sobre uma superfície; usar algo para obter um resultado|v1
+ste-0138|permissão que uma autoridade dá para algo acontecer|n3
+ste-0140|que uma autoridade permite|adj1
+ste-0141|quase correto ou quase exato|-
+ste-0142|com um valor perto do valor correto, mas não exato|adv1
+ste-0143|superfície ou lugar especificado|n2
+ste-0145|instalar armamentos; preparar para a operação automática|v1
+ste-0146|em todos os lados de|phrase1
+ste-0151|marca com uma ponta que mostra uma direção|n1
+ste-0153|da mesma forma que; na função de|prep1
+ste-0155|construção que compara 2 itens com a mesma qualidade ou quantidade|-
+ste-0158|juntar, conectar ou fixar as peças de algo|v1
+ste-0159|itens conectados para uma função especificada|-
+ste-0170|palavra que indica o lugar, a posição ou o momento|prep1
+ste-0171|fazer itens diferentes ficarem juntos|v1
+ste-0181|organização oficial que dá aprovação a algo|n2
+ste-0183|que opera sem a ação de uma pessoa|adj1
+ste-0184|sem a ação de uma pessoa|adv1
+ste-0185|que opera em uma função secundária ou que dá ajuda|adj1
+ste-0186|pronto ou fornecido para uso|adj1
+ste-0190|em uma posição ou direção diferente, a uma distância de|-
+ste-0191|relativo a um eixo|-
+ste-0192|na direção de um eixo|-
+ste-0194|para a condição inicial|-
+ste-0200|que não é satisfatório|adj1
+ste-0202|tornar igual; pôr em equilíbrio|v1
+ste-0204|sem camada de superfície ou sem proteção|-
+ste-0208|que é o mínimo aprovado; que serve de base|adj1
+ste-0209|existir ou acontecer; ter uma propriedade ou um estado|v1
+ste-0210|indica a causa|conj2
+ste-0211|como resultado de|phrase1
+ste-0212|começar a estar em um estado novo|v2
+ste-0213|em um momento anterior a outro momento, outra sequência ou outra operação|-
+ste-0214|em um momento anterior a outro momento, outro evento ou outra operação|phrase1
+ste-0217|em uma posição atrás de|-
+ste-0219|em uma posição mais baixa que outro item, ou para essa posição|-
+ste-0220|área em que algo está curvado|n1
+ste-0221|mudar de reto para curvo, ou fazer algo mudar assim|v2
+ste-0224|no espaço ou no intervalo que separa 2 itens ou 2 momentos|prep1
+ste-0230|deixar um gás sair de um sistema|v4
+ste-0233|algo que impede a operação correta, por exemplo em um tubo|n1
+ste-0234|que tem algo que impede a operação correta|-
+ste-0236|fazer um gás se mover|v3
+ste-0237|que não é afiado|-
+ste-0240|conexão entre componentes para continuidade elétrica, ou união firme entre materiais|n2
+ste-0241|fazer uma ligação elétrica; fixar firmemente com um adesivo|v1
+ste-0243|que está na posição mais baixa|-
+ste-0244|a posição mais baixa; a parte mais baixa de algo|n1
+ste-0251|separar em partes com força, ou ficar separado assim|v1
+ste-0253|levar ar para dentro ou para fora dos pulmões|v2
+ste-0254|que dá muita luz|adj1
+ste-0255|de modo brilhante|-
+ste-0262|pequena quantidade de gás dentro de um líquido ou de um sólido|n2
+ste-0266|sofrer ou causar combustão|v1
+ste-0268|ao contrário; indica uma oposição|conj1
+ste-0270|palavra de operações matemáticas, por exemplo 2 por 3|prep1
+ste-0272|alterar um circuito para ele passar ao lado de um item, não através dele|v1
+ste-0273|obter um resultado com operações matemáticas|v1
+ste-0275|medir e ajustar a precisão de um instrumento|v4
+ste-0276|procedimento que calibra um instrumento|n2
+ste-0278|verbo auxiliar que indica possibilidade, capacidade ou permissão|v1
+ste-0279|fazer os passos necessários para parar um processo; tornar sem efeito|v3
+ste-0280|verbo auxiliar que indica que não é possível ou não é permitido|-
+ste-0284|quantidade máxima que algo pode conter ou produzir|n3
+ste-0286|que age com precaução|adj1
+ste-0287|com cuidado|adv1
+ste-0292|parar ou impedir o movimento de algo que cai ou que se move|v1
+ste-0294|o que provoca um resultado|n1
+ste-0295|ser a causa de; fazer acontecer|v1
+ste-0307|o que acontece quando algo fica diferente|n1
+ste-0308|ficar diferente ou fazer algo ficar diferente|v1
+ste-0311|acumular ou adicionar energia elétrica|v4
+ste-0312|procedimento que mostra se algo opera corretamente ou está correto|n1
+ste-0314|relativo a um produto químico|adj1
+ste-0315|por meio de um produto químico|adv1
+ste-0323|que tem a forma de um círculo|adj1
+ste-0327|sem sujeira e sem material indesejado|adj1
+ste-0328|remover sujeira ou material indesejado|v3
+ste-0330|sem obstrução e sem interferência; fácil de entender e sem ambiguidade|-
+ste-0332|espaço necessário entre 2 itens para eles não se tocarem|n2
+ste-0333|de modo claro e sem ambiguidade|adv1
+ste-0334|som curto e seco|n1
+ste-0337|na direção em que os ponteiros de um relógio giram, vistos de frente|-
+ste-0338|obstruído por material indesejado|-
+ste-0340|mover para uma posição que impede a passagem; juntar 2 partes|v1
+ste-0347|sequência de símbolos, letras ou números que identifica algo|n4
+ste-0349|sequência de voltas de um fio ou de um material|n1
+ste-0353|com temperatura baixa|adj2
+ste-0355|juntar em um lugar, ou ficar junto em um lugar|v1
+ste-0356|propriedade da luz que os olhos percebem, por exemplo vermelho ou verde|n2
+ste-0361|mover-se para o lugar onde você está|v1
+ste-0362|ficar com luz quando uma fonte de energia interna recebe energia|v3
+ste-0367|troca de informações por um sistema comum de símbolos ou sinais|n2
+ste-0368|examinar 2 ou mais itens para encontrar as diferenças|v1
+ste-0370|que pode operar ou ser usado com outro item de modo satisfatório|adj2
+ste-0373|chegar ao fim ou fazer algo chegar ao fim|v1
+ste-0374|que chegou ao fim com sucesso|adj3
+ste-0379|peça, subconjunto ou unidade com uma função especificada|n1
+ste-0381|diminuir a dimensão ou o volume, ou fazer algo diminuir assim|v1
+ste-0386|força de um item que está em uma mistura|-
+ste-0387|que tem o mesmo centro|adj1
+ste-0391|resultado quando um gás muda para líquido|n2
+ste-0392|o que é necessário para algo acontecer; o estado de algo|n2
+ste-0400|juntar 2 itens para eles ficarem 1 só ou funcionarem juntos|v1
+ste-0401|o que conecta ou está conectado|n3
+ste-0409|que continua igual, sem alteração|adj2
+ste-0410|sem parar|adv1
+ste-0413|começar uma comunicação com alguém|v2
+ste-0414|ter algo dentro de si|v3
+ste-0415|algo que contém fluidos, materiais ou objetos|n2
+ste-0418|alteração indesejada da condição original de um material por agentes químicos ou físicos; material que causa essa alteração|n1
+ste-0419|o que está dentro de um recipiente|n1
+ste-0421|ficar na condição ou na operação atual|v2
+ste-0422|que continua sem interrupção|adj1
+ste-0423|sem interrupção|adv1
+ste-0424|linha externa de algo|n1
+ste-0425|item que controla um sistema, por exemplo uma alavanca ou um botão|-
+ste-0426|dar ou enviar sinais que ajustam, operam ou mantêm um sistema em uma condição|v1
+ste-0431|moderadamente frio|adj1
+ste-0434|item feito igual a outro item|n3
+ste-0436|ponto ou ângulo onde linhas, lados ou bordas se encontram|n3
+ste-0437|de acordo com tudo que é necessário|adj4
+ste-0438|tornar correto|v1
+ste-0439|alteração que torna algo correto|n4
+ste-0440|de modo correto|adv1
+ste-0446|obter o número total de itens ou de ocorrências|v1
+ste-0447|na direção oposta à dos ponteiros de um relógio|-
+ste-0455|forma de algo curvado, sem ângulos|n3
+ste-0457|dividir em partes; remover com uma ferramenta afiada|v1
+ste-0458|uma sequência completa de operação|n1
+ste-0460|resultado de um acontecimento que causa deterioração ou perda|n2
+ste-0462|que tem um dano|adj3
+ste-0466|que pode causar ferimento, dano à saúde ou morte|adj2
+ste-0468|fatos conhecidos; números e símbolos que computadores usam|n3
+ste-0469|momento em que um evento acontece|n1
+ste-0470|fazer um sistema ou uma função deixar de estar pronto para operar|v1
+ste-0477|resultado depois que você pensa sobre um problema|n1
+ste-0480|ficar ou fazer ficar menor ou mais baixo|v1
+ste-0482|que é usado apenas para 1 objetivo|adj1
+ste-0483|remover a energia elétrica de um equipamento|v1
+ste-0484|que tem uma profundidade especificada ou grande|adj1
+ste-0485|que não está em condição de operar|adj1
+ste-0487|ficar menor ou fazer ficar menor por perda de pressão|v1
+ste-0491|remover o combustível|-
+ste-0506|mover de uma posição de armazenamento para a posição de uso|-
+ste-0510|distância de cima para baixo ou da superfície para dentro|n2
+ste-0520|condição pior que a condição anterior|n2
+ste-0525|item usado para fazer uma tarefa|n1
+ste-0528|em uma direção diagonal|-
+ste-0531|o que é diferente entre 2 quantidades ou 2 itens|n1
+ste-0532|que não é igual|adj1
+ste-0533|de modo diferente|-
+ste-0537|que mostra um valor com dígitos|adj2
+ste-0538|por meio de dígitos|-
+ste-0541|que não é brilhante; com pouca luz|adj1
+ste-0542|resultado da medida de algo em uma direção|n3
+ste-0544|com pouca luz; sem brilho|-
+ste-0547|linha em que algo se move ou para onde algo aponta|n3
+ste-0548|sem passo intermediário; por efeito direto|adv1
+ste-0549|que não está limpo|adj1
+ste-0551|remover armamentos; impedir a operação automática|v1
+ste-0552|separar as peças de um conjunto montado|v2
+ste-0553|não usar de novo; jogar fora|v2
+ste-0555|separar um item do item a que ele está conectado|v1
+ste-0559|soltar ou ficar solto de um item engatado|v1
+ste-0565|indicação visual, por exemplo em uma tela|n1
+ste-0570|medida entre 2 pontos ou 2 objetos|n1
+ste-0577|separar em partes ou em grupos; fazer a operação de divisão|v1
+ste-0578|completar um procedimento, uma tarefa ou um passo; verbo auxiliar em ordens e frases negativas|v2
+ste-0581|em uma posição mais baixa|adv1
+ste-0582|para uma posição mais baixa|-
+ste-0583|ao longo de algo, para uma posição mais baixa|-
+ste-0584|que está no sentido do fluxo, depois de um ponto de referência|phrase1
+ste-0585|no sentido do fluxo|-
+ste-0586|no sentido do fluxo, depois de um ponto de referência|-
+ste-0589|remover um líquido|v1
+ste-0593|ingerir um líquido|v1
+ste-0596|pequena quantidade de líquido com forma esférica|n1
+ste-0598|sem líquido e sem umidade|adj1
+ste-0599|remover o líquido ou a umidade de algo, ou ficar seco|v1
+ste-0603|no período de|prep1
+ste-0605|cada um de 2 ou mais itens ou pessoas de um grupo, visto em separado|-
+ste-0606|cada um de 2 ou mais itens ou pessoas de um grupo, visto em separado|pron1
+ste-0607|cada um de 2 ou mais itens em uma ação ou relação recíproca|-
+ste-0613|sem dificuldade|adv1
+ste-0614|que não tem dificuldade|adj1
+ste-0615|ingerir um alimento|v1
+ste-0616|linha em que 2 superfícies de um objeto sólido se encontram|n1
+ste-0617|resultado de uma causa|n2
+ste-0628|fazer uma pessoa ou um item sair com força de uma aeronave ou de um equipamento|v1
+ste-0631|que funciona com eletricidade|adj2
+ste-0632|relativo à eletricidade|adj1
+ste-0633|por meio da eletricidade|adv1
+ste-0634|relativo ao eletromagnetismo|adj1
+ste-0635|por meio do eletromagnetismo|-
+ste-0636|relativo à eletrônica ou que funciona com eletrônica|adj1
+ste-0637|por meio da eletrônica|-
+ste-0639|condição perigosa que acontece de repente|n1
+ste-0642|sem conteúdo|adj1
+ste-0648|ponto em que um tempo, uma distância ou uma sequência termina|n1
+ste-0650|fornecer energia elétrica a um equipamento|-
+ste-0652|alinhar corretamente e juntar 2 peças|v1
+ste-0661|abertura para entrar em um espaço|-
+ste-0662|registro escrito de um acontecimento|n1
+ste-0663|com a mesma dimensão, qualidade, quantidade ou número|adj2
+ste-0665|na mesma dimensão, qualidade, quantidade ou número|adv1
+ste-0667|objetos ou ferramentas usados para operação e manutenção|n3
+ste-0669|que tem as mesmas propriedades, funções ou valores|adj1
+ste-0670|item que tem as mesmas propriedades, funções ou valores que outro|adj1
+ste-0671|remover dados de um meio de armazenamento|-
+ste-0674|diferença em relação ao que é correto ou exato|n1
+ste-0677|resultado aproximado de um cálculo|n1
+ste-0693|olhar com cuidado e em detalhe|v4
+ste-0694|item de um grupo que tem as mesmas qualidades que os outros itens do grupo|n1
+ste-0712|gás que sai de um motor|-
+ste-0716|abertura para sair de um espaço|-
+ste-0717|aumentar em dimensão, em volume ou em tempo|v1
+ste-0720|que passou do prazo de uso permitido|-
+ste-0722|efeito quando um material explosivo libera a sua energia muito rapidamente|n1
+ste-0723|que pode causar uma explosão|adj1
+ste-0725|aumentar, ou fazer aumentar, em dimensão ou em alcance|v2
+ste-0726|ação de estender; resultado quando algo se estende|n1
+ste-0729|que está no lado de fora|adj1
+ste-0730|no lado de fora|-
+ste-0731|fazer o fogo parar|v1
+ste-0738|superfície da frente de um objeto|n2
+ste-0742|algo que aconteceu ou que é verdadeiro|-
+ste-0749|mover para baixo pela força da gravidade|v1
+ste-0753|a uma distância relativamente grande|adj1
+ste-0755|com velocidade alta|adj1
+ste-0762|colocar uma hélice na posição de arrasto mínimo|-
+ste-0765|tocar para encontrar algo|v1
+ste-0770|colocar em um recipiente ou em um espaço até o nível máximo ou até um nível especificado|v1
+ste-0773|que passou por um filtro|-
+ste-0775|descobrir; examinar algo para saber|v2
+ste-0779|resultado de um procedimento de acabamento de uma superfície|n2
+ste-0781|luz e calor de um material que queima|n1
+ste-0782|acender ou acionar itens que contêm material explosivo|v4
+ste-0784|antes de outras pessoas ou outros itens|adv1
+ste-0785|relação entre 2 peças que se juntam, dentro de um limite de tolerância|n1
+ste-0788|gás que queima|n1
+ste-0789|que queima facilmente|adj1
+ste-0790|superfície na extremidade de uma peça, em ângulo com ela|n1
+ste-0791|acender e apagar repetidamente|v2
+ste-0792|que tem uma superfície contínua no mesmo plano|adj1
+ste-0797|que pode dobrar com facilidade muitas vezes|adj1
+ste-0798|tempo em que uma aeronave está no ar|n1
+ste-0800|movimento contínuo de um fluido|n1
+ste-0801|mover como um fluido se move|v2
+ste-0803|líquido ou gás|n1
+ste-0804|que está no mesmo nível de outra superfície, sem degrau|-
+ste-0805|remover algo ou operar com um fluxo de líquido|v1
+ste-0808|virar uma parte de algo sobre si mesmo|v4
+ste-0809|vir ou ir depois de|-
+ste-0811|indica objetivo, intenção, tempo, resultado ou destino|prep1
+ste-0812|introduz um item escolhido como caso típico|phrase1
+ste-0821|que está mais perto da frente|adj1
+ste-0822|na direção da frente|-
+ste-0823|em uma posição mais perto da frente|-
+ste-0827|que pode se mover com facilidade|adj4
+ste-0830|com movimento fácil|adv1
+ste-0831|ficar ou fazer ficar abaixo da temperatura em que um líquido fica sólido|v1
+ste-0832|que acontece muitas vezes, em intervalos curtos|adj1
+ste-0833|em intervalos frequentes ou curtos|adv1
+ste-0835|indica o ponto de partida de um movimento, de um tempo ou de uma origem|phrase1
+ste-0836|que está mais perto de quem olha ou de um ponto de referência|adj1
+ste-0837|parte da frente ou superfície da frente|n3
+ste-0840|no máximo de percurso, comprimento ou quantidade|adj1
+ste-0841|no máximo de percurso, comprimento, quantidade ou detalhe|adv1
+ste-0842|ação ou atividade que uma pessoa ou um item faz|n1
+ste-0853|fluido sem forma e sem volume próprio, que pode expandir|n1
+ste-0858|relativo ao todo, sem detalhe|adj2
+ste-0866|obter; começar a ter|v2
+ste-0873|fornecer|v2
+ste-0877|liso e brilhante|adj3
+ste-0880|mover para algo ou de algo|v1
+ste-0881|ficar sem luz quando uma fonte de energia interna fica sem energia|v2
+ste-0882|que é satisfatório|adj1
+ste-0888|devagar e de forma contínua|adv1
+ste-0897|canal comprido e estreito em uma superfície|n1
+ste-0898|superfície da terra|n1
+ste-0899|conectar à terra ou a um objeto grande com potencial zero|v4
+ste-0900|itens que têm relação entre si|n1
+ste-0911|prender ou ficar preso a algo acima, sem apoio embaixo|v2
+ste-0913|que não é fácil de cortar ou de atravessar|adj1
+ste-0919|ter como parte ou como qualidade|v2
+ste-0924|parte de cima de algo|-
+ste-0926|perceber um som com o ouvido|v1
+ste-0927|condição ou qualidade do que está quente|n2
+ste-0929|que tem massa, peso ou força grande|adj1
+ste-0930|distância vertical|n1
+ste-0933|tornar algo mais fácil ou melhor|v1
+ste-0935|nesta posição|adv1
+ste-0937|que tem valor grande|-
+ste-0941|tocar de repente e com muita força|v1
+ste-0945|continuar a ter na mão; continuar a ter em uma posição ou condição|v1
+ste-0948|espaço vazio em um objeto sólido|n2
+ste-0951|paralelo ao horizonte ou a uma linha de base|adj3
+ste-0952|na posição horizontal|adv1
+ste-0953|com temperatura alta|adj1
+ste-0955|de que modo|adv1
+ste-0960|relativo a líquido sob pressão, ou que funciona com ele|adj1
+ste-0961|por meio de energia hidráulica|-
+ste-0963|algo que identifica um objeto|n1
+ste-0964|dar a um item um código ou uma marca que o identifica; saber ou mostrar qual é um item|v1
+ste-0966|na condição de que; no caso de|conj1
+ste-0968|não pensar em algo; não fazer nada sobre algo|v2
+ste-0969|tornar algo visível com uma fonte de luz externa|v1
+ste-0971|sem intervalo de tempo ou de espaço|adv2
+ste-0979|que tem um efeito significativo|adj1
+ste-0987|para dentro de um lugar ou de uma posição|-
+ste-0988|indica lugar, posição, condição ou tempo|prep1
+ste-0989|em uma posição adiante de|-
+ste-0990|que está acontecendo|-
+ste-0994|mais perto do eixo longitudinal|-
+ste-0995|para uma posição mais perto do eixo longitudinal|-
+ste-0996|em uma posição mais perto do eixo longitudinal que outro item|-
+ste-0997|acontecimento importante que pode causar dano ou ter resultado perigoso|n2
+ste-0999|tornar parte de algo, ou ser parte de algo|v2
+ste-1005|que não está correto|adj1
+ste-1006|de modo incorreto|-
+ste-1008|ficar ou fazer ficar maior ou mais alto em valor|v1
+ste-1009|uma de uma sequência de operações regulares, feitas uma depois da outra, para aumentar ou diminuir um valor ajustável|n4
+ste-1012|sem relação com outro item|adv1
+ste-1014|algo que é mostrado|n2
+ste-1018|ficar ou fazer ficar maior por pressão de um gás|v1
+ste-1020|dados coletados e disponíveis para uma função especificada|n2
+ste-1025|relativo ao início|adj1
+ste-1026|no início|adv1
+ste-1031|dano a uma pessoa|n3
+ste-1032|mais perto do centro de um objeto|adj1
+ste-1034|dados, energia ou potência que entram em um equipamento ou sistema|-
+ste-1040|procedimento que compara um objeto com o seu padrão|n2
+ste-1041|fixar um item em outro item ou dentro dele|-
+ste-1042|procedimento que instala um item|n1
+ste-1045|ordem que você precisa obedecer|n3
+ste-1046|item que mede ou mostra um valor|n1
+ste-1048|material que ajuda a impedir a passagem de energia, por exemplo calor ou eletricidade|-
+ste-1052|quantidade de força ou de energia|n3
+ste-1053|colocar ou usar cada um de 2 itens no lugar do outro, sem alterar a função|-
+ste-1054|que você pode intercambiar|-
+ste-1056|conexão entre 2 sistemas ou componentes|n2
+ste-1061|que para e começa de novo; não contínuo|adj1
+ste-1062|de modo intermitente|adv1
+ste-1063|no lado de dentro ou no espaço interno|adj1
+ste-1064|no lado de dentro ou no espaço interno|-
+ste-1067|distância ou intervalo entre 2 pontos no espaço ou no tempo|n1
+ste-1068|movimento para dentro de algo, com acesso a ele; indica uma mudança de condição|-
+ste-1070|pesquisa oficial e exata|n2
+ste-1073|que não é regular|adj1
+ste-1075|de modo irregular|adv1
+ste-1076|impedir o fornecimento ou a conexão a um sistema|v2
+ste-1078|refere-se a um item que o texto mencionou antes|pron1
+ste-1079|algo determinado ou especificado|n1
+ste-1080|que pertence a um item|contraction1
+ste-1085|área em que 2 superfícies ou 2 bordas se tocam ou estão fixadas|n1
+ste-1087|continuar a ter ou a segurar|v2
+ste-1089|causar a morte|v1
+ste-1093|ter certeza de uma informação; ter os dados prontos para usar|v1
+ste-1096|feito de camadas coladas|-
+ste-1097|camadas de 1 ou mais materiais coladas entre si|-
+ste-1099|maior que a média em dimensão, quantidade ou capacidade|adj1
+ste-1100|que vem no fim|adj1
+ste-1101|depois de outras pessoas ou outros itens|-
+ste-1103|prender algo em uma posição com um trinco|v1
+ste-1106|relativo ao lado ou que está no lado|adj1
+ste-1107|em uma direção lateral|-
+ste-1109|material aplicado sobre uma superfície, ou colocado sobre ou embaixo de outro material|n1
+ste-1111|trinca, fresta ou furo que deixa um fluido ou a luz entrar ou sair|n1
+ste-1113|quantidade de material que passa por um vazamento|-
+ste-1117|no lado oeste quando você olha para o norte|adj1
+ste-1120|distância de uma extremidade à outra; a maior dimensão de um objeto|n1
+ste-1122|de dimensão, valor, quantidade, volume ou número menor|adj1
+ste-1123|dar a oportunidade de|v2
+ste-1125|horizontal em relação a uma referência conhecida|adj1
+ste-1126|linha, plano, superfície ou condição horizontal|-
+ste-1131|tempo durante o qual você pode usar um item|n1
+ste-1132|mover algo para cima|v3
+ste-1133|que tem massa, peso ou força pequena|adj1
+ste-1135|o que dá luz a um lugar|n1
+ste-1136|de modo leve|adv2
+ste-1137|quantidade, número, tempo ou valor máximo ou mínimo especificado|n1
+ste-1140|em linha reta|-
+ste-1141|em linha reta|-
+ste-1143|que tem as propriedades de um líquido|adj1
+ste-1144|material que não é gás nem sólido|n1
+ste-1146|usar os ouvidos para ouvir ou para encontrar algo|v1
+ste-1150|que contém material explosivo|-
+ste-1152|aplicável a um lugar ou a uma posição|adj1
+ste-1153|em um lugar ou uma posição específica|adv1
+ste-1155|lugar ou ponto que você pode encontrar|n2
+ste-1156|fixar algo ou prender algo em uma posição com um dispositivo de travamento|v2
+ste-1158|que tem um comprimento ou uma duração especificada ou grande|adj1
+ste-1161|relativo ao eixo longitudinal|adj2
+ste-1162|na direção do eixo longitudinal|adv1
+ste-1163|usar os olhos para ver ou para encontrar algo|-
+ste-1164|forma circular feita em um material flexível|n2
+ste-1166|que está em um lugar sem estar fixado; que não está apertado|adj1
+ste-1167|sem apertar|-
+ste-1168|fazer algo ficar menos apertado|-
+ste-1171|que tem valor pequeno|adj2
+ste-1172|mover algo para baixo|v1
+ste-1174|aplicar lubrificante|v1
+ste-1176|relativo às propriedades de um ímã|adj1
+ste-1177|por meio de um ímã|-
+ste-1180|serviço ou reparo de algo para manter algo em condição de uso|n2
+ste-1182|fabricar; fazer acontecer; fazer ficar|v2
+ste-1184|verificar e fazer os passos necessários|v1
+ste-1186|operação incorreta|n3
+ste-1187|que você precisa fazer, usar ou obedecer|adj1
+ste-1189|operado com as mãos|adj1
+ste-1190|publicação com dados sobre um assunto específico|n2
+ste-1191|com as mãos|adv1
+ste-1193|em número grande|-
+ste-1194|algo feito para mostrar uma identificação, um lugar ou uma condição|n2
+ste-1197|quantidade de matéria de um objeto, relacionada ao seu peso|-
+ste-1200|substância de que um item é feito; item usado para uma tarefa|n1
+ste-1201|feito para tocar outra peça|-
+ste-1202|sem brilho|adj1
+ste-1204|relativo à maior dimensão, quantidade, número ou valor|adj1
+ste-1205|a maior dimensão, quantidade, número ou valor|-
+ste-1207|obter a dimensão, a capacidade ou a quantidade de algo|v2
+ste-1208|relativo a um mecanismo ou operado com ele|adj1
+ste-1209|de modo mecânico|-
+ste-1210|conjunto de peças mecânicas feitas para operar juntas|n1
+ste-1211|relativo à medicina|adj1
+ste-1214|mudar ou fazer mudar de sólido para líquido por causa do calor|v2
+ste-1218|tipo especial de procedimento usado para obter um resultado especificado|n2
+ste-1220|em um ponto entre 2 outros pontos|-
+ste-1221|ponto que está no centro ou perto dele|n2
+ste-1224|relativo à menor dimensão, quantidade, número ou valor|adj1
+ste-1225|a menor dimensão, quantidade, número ou valor|n1
+ste-1227|com a subtração de|prep2
+ste-1230|que não está no lugar|adj1
+ste-1232|juntar 2 ou mais materiais para eles ficarem 1 só; ficar junto assim|v1
+ste-1233|resultado que você obtém quando mistura materiais|n2
+ste-1234|feito para se mover com facilidade|adj2
+ste-1235|condição especial de operação|n2
+ste-1236|entre valores baixos e altos|adj2
+ste-1237|de modo moderado|-
+ste-1239|moderadamente molhado|adj1
+ste-1241|por um tempo curto|adv2
+ste-1243|fazer uma verificação em algo durante um período para saber se há uma alteração|-
+ste-1244|prender algo em uma posição com cordas e cabos|v2
+ste-1245|uma quantidade maior de|adv2
+ste-1246|em um grau maior|adv1
+ste-1247|a quantidade maior de|-
+ste-1248|no grau maior|-
+ste-1252|que pode se mover quando necessário|-
+ste-1253|mudar ou fazer mudar de posição ou de lugar|v2
+ste-1254|mudança de posição ou de lugar|n2
+ste-1255|de dimensão, valor, quantidade ou volume relativamente grande|pron1
+ste-1256|em um grau ou uma extensão grande|adv1
+ste-1257|fazer a operação de multiplicação para obter um resultado|v1
+ste-1258|verbo auxiliar que indica obrigação|v1
+ste-1259|identificação que você dá a uma pessoa ou a um objeto|n1
+ste-1260|a uma distância relativamente curta|adv1
+ste-1261|perto no espaço ou na condição|-
+ste-1263|que precisa existir ou acontecer|adj1
+ste-1267|que não tem efeito; que não é ácido nem alcalino|-
+ste-1270|que não foi usado antes|adj1
+ste-1271|o primeiro que vem imediatamente depois no tempo, no lugar ou na sequência|adj4
+ste-1274|nem um|pron1
+ste-1275|palavra que dá a resposta negativa a uma pergunta|-
+ste-1276|som indesejado|n3
+ste-1278|nem um item; nem uma pessoa|pron1
+ste-1282|extremidade da frente; parte que se projeta|n1
+ste-1283|indica negação|adv1
+ste-1284|área com forma de V|n3
+ste-1288|símbolo ou palavra que indica uma quantidade; número que identifica um item|n2
+ste-1289|fazer o que os procedimentos ou as instruções mandam|v4
+ste-1290|algo que você pode ver ou tocar|n1
+ste-1296|ser encontrado ou acontecer; começar a existir|v1
+ste-1297|indica origem, posse, conteúdo ou parte|prep1
+ste-1298|que não está em operação|adj3
+ste-1299|não em operação; não em contato|-
+ste-1300|sem contato com|-
+ste-1306|em operação|adj2
+ste-1307|em operação; em contato|-
+ste-1308|indica contato, apoio ou direção em uma superfície|-
+ste-1311|refere-se a 1 pessoa ou a 1 objeto|-
+ste-1312|nada mais e nada diferente|adj2
+ste-1313|exclusivamente|adv1
+ste-1314|para uma posição em cima de|-
+ste-1316|que deixa algo entrar ou sair|adj1
+ste-1317|mover ou fazer mover da posição fechada|v1
+ste-1318|abertura ou furo em uma superfície|n2
+ste-1320|pôr, manter ou estar em ação|v2
+ste-1321|o que acontece quando algo opera ou é operado|-
+ste-1324|na outra direção; do outro lado|adj1
+ste-1325|do outro lado de, de frente para|-
+ste-1327|que não é obrigatório|adj1
+ste-1328|indica uma escolha|conj1
+ste-1335|que não é igual ao que o texto indicou antes|pron1
+ste-1336|o que não é igual ao que o texto indicou antes|pron1
+ste-1338|que não está em um lugar ou em uma posição|adv1
+ste-1339|para uma posição longe do lado de dentro|-
+ste-1340|de dentro para fora de; que não está em|-
+ste-1341|mais longe do eixo longitudinal de algo|-
+ste-1342|em uma posição mais longe do eixo longitudinal, ou para essa posição|-
+ste-1343|em uma posição mais longe do eixo longitudinal que outro item|-
+ste-1344|fora de um edifício|phrase1
+ste-1345|que está no lado de fora ou mais longe do centro de um objeto|adj1
+ste-1347|dados, potência ou energia que saem de um equipamento ou de um sistema|-
+ste-1354|para fora de uma embarcação|-
+ste-1359|área em que uma parte de uma superfície fica sobre uma parte de outra superfície|n3
+ste-1361|impedir a operação automática de uma peça ou de um sistema|-
+ste-1364|aplicar tinta em algo|v1
+ste-1365|2 objetos iguais ou quase iguais, ou que você usa juntos|n1
+ste-1366|ao longo de linhas que ficam sempre à mesma distância|adj1
+ste-1367|parar um veículo e deixar o veículo em uma posição no solo|v1
+ste-1368|um dos elementos de um objeto, de uma máquina ou de um conjunto; uma porção de um todo|n1
+ste-1372|pedaço muito pequeno de material|n1
+ste-1379|mistura ou composto úmido e flexível|-
+ste-1380|pedaço de material que você usa para reparar uma superfície ou um furo|n1
+ste-1386|capacidade de uma peça, de um mecanismo ou de um sistema de fazer a sua função, comparada a um padrão|n1
+ste-1387|quantidade de tempo|n1
+ste-1389|sem limite de tempo|adj1
+ste-1390|de modo permanente|adv1
+ste-1393|que tem permissão|adj1
+ste-1394|em um ângulo de 90 graus em relação a uma linha ou a um plano|adj1
+ste-1397|ser humano|n1
+ste-1398|pessoas que trabalham em um grupo ou em uma organização|n1
+ste-1401|parte de um todo que você pode usar sozinha ou que é parte de um conjunto|n1
+ste-1406|movimento livre de uma peça e o tamanho desse movimento|-
+ste-1409|com a adição de|prep1
+ste-1410|relativo à pressão de um gás, ou operado por ela|adj2
+ste-1411|por meio de energia pneumática|-
+ste-1412|extremidade afiada; lugar exato|-
+ste-1413|mostrar a posição ou a direção de algo; virar algo para uma direção|v1
+ste-1414|que contém veneno|adj1
+ste-1415|tornar liso ou brilhante|v1
+ste-1420|atitude ou ajuste de algo que você pode ajustar; lugar onde algo está|n1
+ste-1422|que pode acontecer|adj1
+ste-1423|de modo que pode acontecer|adv2
+ste-1427|o que você faz para impedir ferimento ou dano|n2
+ste-1432|qualidade do que é exato|n1
+ste-1440|fazer ficar pronto, ou ficar pronto|v1
+ste-1448|procedimento que fornece ou aumenta a pressão|n1
+ste-1449|fornecer pressão|v1
+ste-1450|fazer o necessário para algo não acontecer|v2
+ste-1453|que vem antes em um tempo ou uma sequência não especificada|adj1
+ste-1454|em um momento anterior|adv1
+ste-1456|o primeiro em importância|adj1
+ste-1464|algo difícil para o qual você precisa encontrar uma solução|n2
+ste-1465|passos em uma sequência|n3
+ste-1484|característica ou atributo de um objeto|n1
+ste-1485|relação de uma quantidade com outra|n1
+ste-1489|algo que impede ferimento, dano ou falha|n2
+ste-1490|que dá proteção|adj1
+ste-1491|estar mais para a frente ou mais para fora que a superfície adjacente|v1
+ste-1496|usar força em algo para mover esse algo na direção da força|v1
+ste-1501|aplicar força em algo para mover esse algo para longe da força; apertar um botão ou uma tecla|v1
+ste-1502|fazer algo mover para uma posição especificada ou ficar nela|v1
+ste-1503|cobrir a pele ou o rosto com roupa ou com itens de proteção|v1
+ste-1505|condição, propriedade ou tipo|n1
+ste-1506|valor ou número especificado|n1
+ste-1510|de modo rápido|adv1
+ste-1513|ao longo de um raio|n1
+ste-1514|ao longo de um raio|-
+ste-1515|relativo à radioatividade|adj1
+ste-1517|que não é regular; sem ordem|adj1
+ste-1518|de modo não regular|-
+ste-1519|limites dentro dos quais algo opera|-
+ste-1522|medida da frequência ou da velocidade com que algo acontece|n4
+ste-1526|obter uma informação com os olhos ou com um meio eletrônico|v1
+ste-1532|mais longe de quem olha ou de um ponto de referência|-
+ste-1533|parte de trás ou superfície de trás|-
+ste-1536|na direção da parte de trás|-
+ste-1540|obter energia, material ou um sinal de outra fonte|v1
+ste-1541|reentrância em uma superfície|-
+ste-1549|aconselhar o que é melhor|v2
+ste-1552|anotar e guardar dados para usar depois; gravar dados em um meio|v1
+ste-1556|processar um material usado para que seja possível usar o material de novo|-
+ste-1558|dizer a uma pessoa onde encontrar uma informação; dar uma informação|v2
+ste-1564|o que acontece quando a energia encontra uma superfície que a envia de volta|n1
+ste-1565|abastecer de combustível|-
+ste-1568|em intervalos especificados ou iguais|adj1
+ste-1569|de modo regular|adv1
+ste-1576|decidir que algo não é satisfatório|v1
+ste-1579|que tem uma relação|adj4
+ste-1580|conexão entre 2 ou mais itens, causada pelo efeito de um sobre o outro|-
+ste-1582|tornar livre; deixar ir|v1
+ste-1586|que continua no lugar; que resta|adj1
+ste-1589|procedimento que remove um objeto|n1
+ste-1590|tirar ou mover algo da posição inicial|-
+ste-1596|ação de reparar ou resultado quando algo é reparado|n1
+ste-1597|tornar um item de novo em condição de uso|v1
+ste-1602|remover um item e instalar um item novo ou em condição de uso|v1
+ste-1603|item que você instala quando substitui outro item|-
+ste-1605|informação registrada sobre um assunto ou um acontecimento|n1
+ste-1616|que ajuda a impedir algo, por exemplo um dano|adj1
+ste-1626|o que acontece quando você faz algo|n2
+ste-1632|puxar para dentro; mover para dentro|v1
+ste-1634|resultado quando algo recolhe|n1
+ste-1646|no lado leste quando você olha para o norte|-
+ste-1648|que não dobra nem muda de forma com facilidade|adj1
+ste-1653|possibilidade de algo perigoso acontecer|n2
+ste-1659|que não é liso|adj1
+ste-1663|que não tem ângulos|adj1
+ste-1667|caminho especificado de cabos, tubos, fios e outras peças de um sistema|-
+ste-1668|vários objetos em uma linha|-
+ste-1669|mover algo com pressão e atrito ao longo de uma superfície|v1
+ste-1672|que não é perigoso; desarmado|adj1
+ste-1673|de modo seguro|-
+ste-1674|condição em que não há perigo|n1
+ste-1675|impedir a operação acidental; travar com arame ou contrapino para algo não soltar|-
+ste-1678|que é igual em todos os detalhes|adj1
+ste-1679|o que é igual em todos os detalhes|-
+ste-1680|parte ou quantidade de algo usada em uma inspeção ou um teste|n1
+ste-1682|de modo satisfatório|-
+ste-1683|que está de acordo com tudo que é necessário|adj1
+ste-1687|planejar algo em um tempo ou em uma sequência|v1
+ste-1694|item que impede o acesso ou o vazamento|n2
+ste-1695|impedir o acesso ou o vazamento|v2
+ste-1698|o segundo em importância|adj1
+ste-1703|perceber com os olhos|v1
+ste-1707|fazer uma escolha|v2
+ste-1708|ação ou resultado de escolher|n1
+ste-1709|que tem a forma de meio círculo|adj1
+ste-1710|fazer ir|v1
+ste-1711|obter um sinal de entrada de forma automática|v2
+ste-1712|que pode perceber alterações pequenas|adj1
+ste-1717|ação ou resultado de separar|n1
+ste-1718|relação de itens que vêm um depois do outro em uma lista ou no tempo|n4
+ste-1721|1 ou mais entalhes ou dentes, como em uma serra|-
+ste-1725|correto ou satisfatório para uso|-
+ste-1726|passos necessários para preparar algo para operação|-
+ste-1727|grupo de itens relacionados que você usa para a mesma função|n4
+ste-1728|colocar algo em um ajuste, uma condição ou uma posição especificada|v4
+ste-1734|mover ou fazer mover rapidamente para cima e para baixo ou de um lado para outro|v2
+ste-1736|contorno de um objeto|-
+ste-1738|que pode cortar ou furar|adj1
+ste-1741|pedaço de material fino em relação ao comprimento e à largura|n3
+ste-1744|que pode refletir a luz|adj2
+ste-1745|efeito repentino de energia sobre uma pessoa ou um objeto|n3
+ste-1746|que tem comprimento ou duração pequena|adj1
+ste-1749|fazer ser visto; estar visível ou ficar visível|v1
+ste-1751|superfície ou área especificada de um objeto; posição à esquerda ou à direita|n1
+ste-1755|indicação de uma condição possível|n3
+ste-1759|criar uma condição igual a uma que pode acontecer na realidade|-
+ste-1762|de um momento no passado até um momento depois; indica a causa|-
+ste-1776|superfície que não é horizontal|n1
+ste-1777|abertura comprida e estreita|n1
+ste-1778|com velocidade baixa|adj1
+ste-1780|de modo lento|adv1
+ste-1782|menor que a média em dimensão, quantidade, qualidade ou capacidade|adj1
+ste-1784|perceber com o nariz|v2
+ste-1785|gás com partículas de material queimado, que você pode ver|n1
+ste-1786|aspirar a fumaça de um material que queima, em especial o tabaco|v4
+ste-1787|que tem uma superfície contínua e uniforme; que tem uma velocidade constante, sem trancos|adj1
+ste-1789|de modo suave|adv1
+ste-1794|colocar algo em um líquido e manter lá até ficar totalmente molhado|v1
+ste-1796|flexível; que não é duro|-
+ste-1799|que tem as propriedades de um sólido|-
+ste-1800|material que não é gás nem líquido|n1
+ste-1802|líquido que contém um material dissolvido; resposta a um problema|-
+ste-1804|em uma quantidade não especificada|-
+ste-1805|em uma quantidade não especificada|pron1
+ste-1806|um item não determinado ou não especificado|pron1
+ste-1808|algo que você pode ouvir|n1
+ste-1810|algo que fornece energia ou dados; ponto em que algo começa|n1
+ste-1811|distância, área ou volume|n3
+ste-1816|partícula quente e brilhante de um material que queima|n4
+ste-1818|usar a voz para dizer palavras|v1
+ste-1819|para uma função especificada|adj2
+ste-1820|de modo especial|adv1
+ste-1823|indicado em uma especificação, um regulamento ou um documento|-
+ste-1826|razão entre o movimento e o tempo|n1
+ste-1827|que tem a forma de uma esfera|adj1
+ste-1828|correr para fora de um recipiente por acidente, ou fazer algo correr assim|v1
+ste-1837|jato de gotas muito pequenas de líquido|n1
+ste-1838|aplicar como um borrifo|v1
+ste-1845|que não muda nem se move|adj2
+ste-1850|relativo aos equipamentos e procedimentos usados normalmente|n1
+ste-1852|começo de um movimento ou de uma operação|n1
+ste-1853|dar início a um procedimento, um movimento ou uma operação; ter início|v1
+ste-1858|continuar em um lugar ou em uma condição|v2
+ste-1861|parte especificada de um procedimento|-
+ste-1868|fazer um procedimento, um movimento ou uma operação terminar; chegar ao fim|v1
+ste-1870|mover ou fazer mover para uma posição de armazenamento especificada|v1
+ste-1871|sem curvas e sem dobras|adj1
+ste-1878|pedaço de material comprido e fino, mas não largo|n1
+ste-1880|linha de outra cor em uma superfície|n1
+ste-1883|com muita força, potência ou concentração|adj1
+ste-1884|relativo à estrutura|adj1
+ste-1885|em relação à estrutura|-
+ste-1886|construção; organização das partes de algo|n3
+ste-1887|conjunto montado que é parte de um conjunto maior|n1
+ste-1890|que vem depois, em um tempo ou uma sequência não especificada|adj1
+ste-1891|depois de um tempo não especificado|-
+ste-1897|tirar de um número ou de uma quantidade|v3
+ste-1899|do mesmo grupo; semelhante|adj1
+ste-1902|que acontece em um tempo curto|adj1
+ste-1903|de modo súbito|adv3
+ste-1904|nem menos nem mais que o necessário|adj1
+ste-1905|nem menos nem mais que o necessário|-
+ste-1908|resultado quando você soma|n2
+ste-1909|algo que é fornecido|n1
+ste-1910|dar algo que é necessário; fazer algo ficar disponível|v1
+ste-1913|que tem certeza|-
+ste-1914|1 ou mais faces de algo|n1
+ste-1921|levar da boca para o estômago|v1
+ste-1928|sinal escrito que identifica uma quantidade, uma operação ou um item|n2
+ste-1929|que tem simetria|adj1
+ste-1930|de modo simétrico|-
+ste-1931|sinal de uma condição|n1
+ste-1933|que opera ao mesmo tempo; que está de acordo com|adj1
+ste-1934|conjunto de peças relacionadas para fazer uma operação especificada|n3
+ste-1935|que gruda quando você toca|adj1
+ste-1936|colocar uma etiqueta em algo|v1
+ste-1940|bater de leve e rapidamente|-
+ste-1942|trabalho ou procedimento atribuído|n1
+ste-1946|relativo a itens que se recolhem um dentro do outro|adj2
+ste-1947|dar uma ordem ou uma informação|v1
+ste-1948|de modo temporário|adv1
+ste-1949|que dura apenas um tempo curto; que não é permanente|adj1
+ste-1952|o terceiro em importância|adj1
+ste-1953|procedimento em que um objeto ou um sistema é operado para saber se o seu desempenho ou a sua função está correta|n1
+ste-1955|palavra usada com adjetivos e advérbios comparativos|-
+ste-1956|introduz uma oração subordinada|conj1
+ste-1957|indica a pessoa ou o item a que a frase se refere|pron1
+ste-1958|artigo definido; indica um item conhecido|-
+ste-1959|que pertence a pessoas ou a itens|-
+ste-1960|indica as pessoas ou os itens a que a frase se refere, como objeto|pron1
+ste-1961|imediatamente depois no tempo ou na sequência|adv1
+ste-1962|naquela posição|adv1
+ste-1963|indica que algo existe, no início de uma frase ou oração|-
+ste-1965|refere-se a pessoas ou itens especificados|-
+ste-1966|indica as pessoas ou os itens a que a frase se refere|-
+ste-1967|indica as pessoas ou os itens a que a frase se refere, como sujeito|pron1
+ste-1968|que tem uma espessura especificada ou grande|adj2
+ste-1969|a menor das 3 dimensões|n2
+ste-1970|que tem pouca espessura|adj1
+ste-1972|ter uma opinião|v1
+ste-1973|refere-se a uma pessoa ou um item especificado|pron1
+ste-1974|indica a pessoa ou o item a que a frase se refere|pron1
+ste-1977|indica as pessoas ou os itens a que a frase se refere, longe de quem fala|-
+ste-1980|com movimento para dentro por um lado e para fora pelo outro|phrase1
+ste-1981|com movimento para dentro por uma extremidade e para fora pela outra|phrase3
+ste-1983|de um ponto de uma sequência até outro ponto|-
+ste-1984|por esse motivo|conj1
+ste-1986|que não está solto|adj4
+ste-1987|fazer ficar apertado|v1
+ste-1988|de modo apertado|adv1
+ste-1990|mover ou colocar algo em um ângulo entre a vertical e a horizontal|v1
+ste-1991|duração que você pode medir; uma ocorrência|n3
+ste-1995|indica direção, ponto de chegada, tempo, conexão ou resultado; introduz um infinitivo|prep1
+ste-1996|em um grupo ou em uma posição|-
+ste-1997|diferença permitida em relação a um padrão|-
+ste-1998|mais que o necessário ou o correto|adv1
+ste-1999|objeto usado para fazer algo|n2
+ste-2000|que está na posição mais alta|adj1
+ste-2001|a posição mais alta|n1
+ste-2003|apertar até um torque especificado|-
+ste-2004|que inclui todas as partes|adj1
+ste-2005|a quantidade completa|n3
+ste-2006|estar em contato com|v1
+ste-2007|puxar algo com um cabo ou uma barra|v2
+ste-2017|enviar energia ou um sinal|v2
+ste-2018|que é fácil de ver através dele|adj1
+ste-2021|movimento de um item e o seu percurso|n2
+ste-2029|fazer um esforço para conseguir algo|v1
+ste-2031|ajustar um equipamento para o melhor desempenho|v1
+ste-2032|um ciclo completo de movimento em volta de um eixo|n3
+ste-2033|mover ou fazer mover em volta de um eixo ou de um ponto|v1
+ste-2038|usar uma força que gira algo e causa uma deformação; girar uma parte em relação a outra|v1
+ste-2039|grupo especificado|n1
+ste-2040|que tem as qualidades importantes de um grupo|adj2
+ste-2050|que acontece sem uma causa aparente|-
+ste-2058|abrir ou esticar algo que estava dobrado|v1
+ste-2063|equipamento que faz uma função; quantidade padrão de uma medida|n3
+ste-2064|que não é conhecido|adj2
+ste-2066|exceto se|-
+ste-2068|soltar ou ficar solto de uma condição travada|v3
+ste-2078|de modo insatisfatório|-
+ste-2079|que não é satisfatório|-
+ste-2081|que não está em condição de fazer a sua função|-
+ste-2083|até o momento em que|-
+ste-2084|até o momento de|prep1
+ste-2086|que não é comum|adj1
+ste-2087|de modo incomum|-
+ste-2088|que não deve estar no lugar|-
+ste-2089|remover ou ficar removido da volta de um objeto|v1
+ste-2090|em uma posição mais alta|phrase1
+ste-2091|para uma posição mais alta|-
+ste-2092|ao longo de algo, para uma posição mais alta|-
+ste-2097|que está na direção oposta à do fluxo, antes de um ponto de referência|phrase1
+ste-2098|na direção oposta à do fluxo|-
+ste-2099|na direção oposta à do fluxo, antes de um ponto de referência|-
+ste-2105|fazer algo fazer a sua função especificada|v1
+ste-2106|que você usa ou que acontece com mais frequência|-
+ste-2107|de modo usual|adv2
+ste-2112|quantidade calculada ou dada|-
+ste-2120|a 90 graus em relação ao horizonte|adj1
+ste-2121|a 90 graus em relação ao horizonte|adv1
+ste-2122|em um grau alto|adv1
+ste-2125|movimento regular para os 2 lados de uma posição central|n1
+ste-2127|capacidade de ver algo|n1
+ste-2132|que você pode ver|adj1
+ste-2133|com os olhos|adv1
+ste-2135|som que você faz quando fala|n1
+ste-2137|espaço que um objeto ocupa; intensidade de um som|n1
+ste-2138|parar de fazer algo enquanto outro evento acontece|v1
+ste-2139|mover-se a pé de um lugar para outro|v1
+ste-2140|ter a intenção ou o desejo de|v1
+ste-2141|moderadamente quente|adj1
+ste-2148|o fabricante, a empresa ou a organização que publica a documentação|-
+ste-2149|com pouca força, potência ou concentração|adj1
+ste-2151|ficar danificado por atrito|v1
+ste-2152|condições da atmosfera: temperatura, umidade, ventos e nuvens|-
+ste-2154|medir o peso de algo; ter um peso especificado|v2
+ste-2155|força que a gravidade causa na massa de um objeto|n2
+ste-2157|que tem líquido sobre si, dentro de si ou absorvido|adj1
+ste-2158|no momento em que ou durante|conj1
+ste-2160|no lugar em que, para o lugar em que|adv1
+ste-2162|o item ou os itens que|pron1
+ste-2165|ao mesmo tempo que|conj2
+ste-2167|a pessoa ou as pessoas que|pron1
+ste-2172|que tem uma largura especificada ou grande|adj1
+ste-2173|a menor de 2 dimensões; a segunda maior de 3 dimensões|n1
+ste-2174|construção com o verbo auxiliar que indica o futuro|-
+ste-2175|mover em volta de um objeto muitas vezes|v1
+ste-2180|indica associação ou relação, ter algo, ou o meio usado|prep1
+ste-2183|sem a presença de|prep1
+ste-2185|o que você faz quando usa força física ou mental para fazer algo|n1
+ste-2189|registrar dados ou informações como palavras, letras ou símbolos|v3
+ste-2192|palavra que dá a resposta afirmativa a uma pergunta|adv1
+ste-2195|o leitor ou o usuário|pron1
+ste-2196|relativo ao leitor ou ao usuário|-

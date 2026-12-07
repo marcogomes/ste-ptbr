@@ -12,7 +12,8 @@ entradas:
 saídas:
   dados/mapeamento-pts-br.csv               uma linha por entrada do pts-br, com o par no ste
   dados/pts-br-sem-correspondencia.csv      entradas do pts-br sem par no ste (fora da tabela principal)
-  dados/glossario.csv                       uma linha por palavra aprovada do ste (colunas da especificação)
+  dados/intermediario/glossario-fase2.csv   uma linha por palavra aprovada do ste (colunas da especificação);
+                                            a fase 3 (scripts/aplicar_fase3.py) completa e gera dados/glossario.csv
   dados/relatorio-mapeamento.md             números, conflitos e pendências
 """
 import collections
@@ -158,7 +159,8 @@ def main():
     DADOS.mkdir(exist_ok=True)
     escrever(DADOS / "mapeamento-pts-br.csv", linhas_map)
     escrever(DADOS / "pts-br-sem-correspondencia.csv", sem_par)
-    escrever(DADOS / "glossario.csv", glossario, COLUNAS_GLOSSARIO)
+    (DADOS / "intermediario").mkdir(exist_ok=True)
+    escrever(DADOS / "intermediario" / "glossario-fase2.csv", glossario, COLUNAS_GLOSSARIO)
     relatorio(pts, mapa, linhas_map, sem_par, glossario, conflitos, so_parcial)
     print(f"glossário: {len(glossario)} linhas, "
           f"{sum(1 for g in glossario if g['status'] == 'PROPOSTA')} com termo_pt do pts-br, "
