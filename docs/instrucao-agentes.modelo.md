@@ -28,7 +28,8 @@ use sempre a url com a versão. não use /ste-ptbr/latest/. antes de usar um arq
    ```
 
 3. corrija o texto e rode de novo até a última linha mostrar `0 alerta(s) de regra, 0 palavra(s) fora da tabela -> conforme`.
-4. entregue o texto junto com a saída completa da última execução do linter. um texto sem essa saída não está pronto.
+4. depois da última execução do linter, rode `cat TEXTO.md` e entregue exatamente essa saída. não altere o texto depois do linter. se precisar mudar uma palavra, grave o arquivo e rode o linter de novo.
+5. entregue junto a saída completa da última execução do linter. ela traz a linha `texto: TEXTO.md sha-256 ...`: quem recebe confere com `sha256sum TEXTO.md` que o texto é o mesmo que passou. um texto sem essa saída não está pronto.
 
 ## créditos
 
