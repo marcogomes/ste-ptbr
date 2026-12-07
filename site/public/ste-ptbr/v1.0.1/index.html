@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ste-ptbr 1.0.1</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 72rem; padding: 0 1rem; color: #1f1f1f; }
+  h1 { font-size: 1.6rem; margin-bottom: .2rem; }
+  code { font-size: .8rem; word-break: break-all; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid #e3e3e3; padding: .35rem .5rem; text-align: left; vertical-align: top; }
+  th { background: #f3f3f3; position: sticky; top: 0; }
+  #busca { padding: .4rem; width: 20rem; max-width: 100%; margin: .5rem 0 1rem; }
+  .nota { color: #555; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>ste-ptbr 1.0.1</h1>
+<p class="nota">publicada em 2026-12-07. 879 palavras aprovadas.</p>
+<p>tabela que liga cada palavra aprovada do asd-ste100 issue 9 a uma palavra em português do brasil, com um
+significado e um exemplo. regra: uma palavra em inglês, uma classe e um significado levam a um único termo em
+português. serve de fonte única para agentes de ia que escrevem português técnico controlado. a conformidade do
+texto é conferida por um linter, fora do modelo.</p>
+
+<h2>arquivos desta versão</h2>
+<p>use a url com a versão: <code>https://marcogomes.com/ste-ptbr/v1.0.1/</code>. confira o sha-256 antes de usar.</p>
+<table>
+<thead><tr><th>arquivo</th><th>sha-256</th></tr></thead>
+<tbody>
+<tr><td><a href="glossario.csv">glossario.csv</a></td><td><code>a1b1fd8a777840e0ac34cb7e28fc158e3eb638405c6cdb373f0d5265ac2c811f</code></td></tr>
+<tr><td><a href="glossario.json">glossario.json</a></td><td><code>b23fc0cdd4996a9366f2019673be3b6cd18539f656ef918c1ce264f8f2c29f1c</code></td></tr>
+<tr><td><a href="fontes-significado.csv">fontes-significado.csv</a></td><td><code>a1aaf9708751ff0ae3051fe22d7dc68f60758409bcad686ba42689d9bfe71d3e</code></td></tr>
+<tr><td><a href="ste-ptbr-linter-1.0.1.zip">ste-ptbr-linter-1.0.1.zip</a></td><td><code>f06ed5cebc81a8abfd22bae04256889a1dd83d7bad60ff354bfe645dc6975055</code></td></tr>
+<tr><td><a href="CHANGELOG.md">CHANGELOG.md</a></td><td><code>717f34f3d5591ee3d4b9077671993b27536a4424de6174a0e71c271581a91f5a</code></td></tr>
+<tr><td><a href="instrucao-agentes.md">instrucao-agentes.md</a></td><td><code>6f76b44ca48655dc6066cc495318a52111301cd960b54245d6e2585073c241c3</code></td></tr>
+</tbody>
+</table>
+
+<h2>tabela</h2>
+<input id="busca" type="search" placeholder="filtrar por palavra" aria-label="filtrar a tabela">
+<table id="tabela">
+<thead><tr><th>ste</th><th>classe</th><th>termo_pt</th><th>significado</th><th>não usar</th><th>exemplo</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>art</td><td>UM</td><td>artigo indefinido masculino; indica um item não específico</td><td></td><td>Crie um usuário.</td></tr>
+<tr><td>ABOUT</td><td>prep</td><td>SOBRE</td><td>que tem como assunto; a respeito de</td><td>a respeito de; acerca de; com relação a; em relação a; no que diz respeito a; no que tange a; referente a; relativo a</td><td>Este guia tem informações sobre a API de pagamentos.</td></tr>
+<tr><td>ABOVE</td><td>prep</td><td>ACIMA DE</td><td>em uma posição mais alta que outro item, ou para essa posição</td><td>por cima de</td><td>Levante o cilindro acima da posição de instalação.</td></tr>
+<tr><td>ABRASIVE</td><td>adj</td><td>ABRASIVO</td><td>que remove material por atrito, como uma lixa</td><td></td><td>Pula a superfície com uma lixa abrasiva.</td></tr>
+<tr><td>ABSORB</td><td>v</td><td>ABSORVER</td><td>recolher para dentro de si um líquido, um gás ou uma energia; diminuir o efeito de algo</td><td>sugar; amortecer</td><td>O pano absorve o óleo.</td></tr>
+<tr><td>ACCEPT</td><td>v</td><td>ACEITAR</td><td>decidir que um item está satisfatório</td><td>admitir; esperar; suportar</td><td>O servidor aceita apenas conexões TLS 1.3.</td></tr>
+<tr><td>ACCESS</td><td>n</td><td>ACESSO</td><td>possibilidade de entrar em um lugar ou de chegar perto de algo</td><td></td><td>O grupo de suporte tem acesso de leitura ao banco.</td></tr>
+<tr><td>ACCIDENT</td><td>n</td><td>ACIDENTE</td><td>acontecimento repentino que causa ferimento ou dano</td><td>sinistro</td><td>Um acidente pode causar ferimentos.</td></tr>
+<tr><td>ACCIDENTAL</td><td>adj</td><td>ACIDENTAL</td><td>que acontece sem intenção</td><td>involuntário; casual</td><td>Evite a operação acidental do interruptor.</td></tr>
+<tr><td>ACCIDENTALLY</td><td>adv</td><td>ACIDENTALMENTE</td><td>sem intenção; por acaso</td><td>sem querer; por engano</td><td>Se o líquido cair acidentalmente na pele, lave a pele com água.</td></tr>
+<tr><td>ACCURATE</td><td>adj</td><td>EXATO</td><td>sem erro; igual ao valor correto</td><td></td><td>Copie o comando exato.</td></tr>
+<tr><td>ACCURATELY</td><td>adv</td><td>EXATAMENTE</td><td>de modo exato, sem erro</td><td>precisamente</td><td>Meça a folga exatamente.</td></tr>
+<tr><td>ACROSS</td><td>prep</td><td>DE UM LADO AO OUTRO DE</td><td>de um lado de algo até o lado oposto</td><td>de lado a lado de</td><td>Passe a régua de um lado ao outro da superfície.</td></tr>
+<tr><td>ACTIVATE</td><td>v</td><td>ATIVAR</td><td>fazer um sistema ou uma função ficar pronto para operar</td><td>acionar; habilitar</td><td>Ative a MFA na sua conta.</td></tr>
+<tr><td>ACTIVE</td><td>adj</td><td>ATIVO</td><td>que está em ação ou em operação</td><td></td><td>Mostre apenas os usuários ativos.</td></tr>
+<tr><td>ADAPT</td><td>v</td><td>ADAPTAR</td><td>alterar ou ajustar algo para o que é necessário</td><td>adequar</td><td>Adapte o procedimento ao equipamento.</td></tr>
+<tr><td>ADD</td><td>v</td><td>ADICIONAR</td><td>aumentar o número, a dimensão ou a quantidade de algo</td><td>acrescentar; cadastrar; inclusão; inserir</td><td>Adicione o usuário ao grupo `admin`.</td></tr>
+<tr><td>ADJACENT</td><td>adj</td><td>ADJACENTE</td><td>que está junto de outro item, sem outro item do mesmo tipo entre os dois</td><td>contíguo; contíguo a</td><td>Revise a estrutura adjacente.</td></tr>
+<tr><td>ADJACENT TO</td><td>prep</td><td>ADJACENTE A</td><td>junto de um item, sem outro item do mesmo tipo entre os dois</td><td>ao lado de</td><td>O sensor está adjacente à válvula.</td></tr>
+<tr><td>ADJUST</td><td>v</td><td>AJUSTAR</td><td>colocar em uma posição ou em um valor especificado</td><td></td><td>Ajuste o tempo limite para 60 s.</td></tr>
+<tr><td>ADJUSTABLE</td><td>adj</td><td>AJUSTÁVEL</td><td>que você pode ajustar</td><td>regulável</td><td>A haste tem um comprimento ajustável.</td></tr>
+<tr><td>ADJUSTMENT</td><td>n</td><td>AJUSTE</td><td>resultado da ação de ajustar</td><td>regulagem</td><td>Faça um ajuste pequeno no parafuso.</td></tr>
+<tr><td>AFT</td><td>adj</td><td>TRASEIRO</td><td>que está na parte de trás de um veículo aéreo ou marítimo, ou perto dela</td><td>de ré</td><td>Abra a porta traseira.</td></tr>
+<tr><td>AFT</td><td>adv</td><td>PARA TRÁS</td><td>na direção da parte de trás de um veículo aéreo ou marítimo</td><td>à ré</td><td>Mova o assento para trás.</td></tr>
+<tr><td>AFTER</td><td>conj</td><td>DEPOIS QUE</td><td>em um momento que vem depois de outro momento, outra sequência ou outra operação</td><td>após</td><td>Depois que a pressão diminuir, abra a válvula.</td></tr>
+<tr><td>AFTER</td><td>prep</td><td>DEPOIS DE</td><td>em um momento que vem depois de outro momento, outro evento ou outra operação</td><td>após; assim que; mediante; uma vez que</td><td>Teste a aplicação depois do deploy.</td></tr>
+<tr><td>AFT OF</td><td>prep</td><td>ATRÁS DE</td><td>em uma posição mais perto da parte de trás</td><td>à ré de</td><td>O painel está atrás do assento.</td></tr>
+<tr><td>AGAIN</td><td>adv</td><td>DE NOVO</td><td>mais uma vez</td><td>novamente</td><td>Execute o teste de novo.</td></tr>
+<tr><td>AGAINST</td><td>prep</td><td>CONTRA</td><td>em contato com</td><td></td><td>Proteja o servidor contra acesso sem autorização.</td></tr>
+<tr><td>AGENT</td><td>n</td><td>AGENTE</td><td>material feito para uma tarefa específica, por exemplo um produto de limpeza</td><td></td><td>Aplique o agente de limpeza na superfície.</td></tr>
+<tr><td>AGREE</td><td>v</td><td>CORRESPONDER</td><td>estar de acordo com outro item</td><td></td><td>Cada linha do arquivo corresponde a 1 pedido.</td></tr>
+<tr><td>AID</td><td>n</td><td>AJUDA</td><td>auxílio que uma pessoa ou um item dá</td><td></td><td>Para obter ajuda, digite `--help`.</td></tr>
+<tr><td>AIRBORNE</td><td>adj</td><td>EM VOO</td><td>que está em voo ou que é usado durante o voo</td><td>aerotransportado</td><td>Os sistemas em voo recebem energia do gerador.</td></tr>
+<tr><td>AIRFLOW</td><td>n</td><td>FLUXO DE AR</td><td>movimento contínuo de ar</td><td>corrente de ar</td><td>Verifique se o fluxo de ar não tem obstrução.</td></tr>
+<tr><td>ALIGN</td><td>v</td><td>ALINHAR</td><td>colocar ou ficar em uma posição especificada em relação a uma linha</td><td></td><td>Alinhe as marcas das 2 peças.</td></tr>
+<tr><td>ALL</td><td>adj</td><td>TODOS</td><td>a quantidade completa; cada um dos itens de um grupo</td><td>a totalidade de</td><td>Remova todos os parafusos.</td></tr>
+<tr><td>ALMOST</td><td>adv</td><td>QUASE</td><td>perto do limite ou do valor</td><td>praticamente</td><td>O tanque está quase vazio.</td></tr>
+<tr><td>ALONG</td><td>prep</td><td>AO LONGO DE</td><td>em uma linha paralela ao comprimento ou à direção de algo</td><td>por toda a extensão de</td><td>Coloque o cabo ao longo da parede.</td></tr>
+<tr><td>ALSO</td><td>adv</td><td>TAMBÉM</td><td>da mesma forma; em adição</td><td>ademais; adicionalmente; além de; além disso; outrossim</td><td>O pacote também instala a ferramenta de linha de comando.</td></tr>
+<tr><td>ALTERNATIVE</td><td>adj</td><td>ALTERNATIVO</td><td>que dá uma escolha; que pode substituir outro item</td><td></td><td>Use um material alternativo.</td></tr>
+<tr><td>ALTERNATIVE</td><td>n</td><td>ALTERNATIVA</td><td>um de 2 ou mais itens ou processos com as mesmas propriedades ou funções, que você pode escolher</td><td></td><td>Se a porta 8080 não estiver livre, use a alternativa: a porta 8081.</td></tr>
+<tr><td>ALTHOUGH</td><td>conj</td><td>EMBORA</td><td>apesar de que</td><td>apesar de que; ainda que; conquanto</td><td>Embora a pressão diminua, a válvula fica fechada.</td></tr>
+<tr><td>ALWAYS</td><td>adv</td><td>SEMPRE</td><td>em todos os momentos</td><td></td><td>Sempre faça um backup antes de uma migração.</td></tr>
+<tr><td>AN</td><td>art</td><td>UMA</td><td>artigo indefinido feminino; indica um item não específico</td><td></td><td>Instale uma arruela nova.</td></tr>
+<tr><td>ANALOG</td><td>adj</td><td>ANALÓGICO</td><td>que mostra um valor contínuo com ponteiros e mostradores</td><td></td><td>Leia o valor no indicador analógico.</td></tr>
+<tr><td>AND</td><td>conj</td><td>E</td><td>liga palavras, partes de frase ou frases do mesmo tipo</td><td>além de; bem como; e/ou</td><td>Pare e inicie o serviço.</td></tr>
+<tr><td>ANGULAR</td><td>adj</td><td>ANGULAR</td><td>que tem 1 ou mais ângulos</td><td></td><td>A peça tem uma forma angular.</td></tr>
+<tr><td>APART</td><td>adv</td><td>SEPARADO</td><td>a uma distância não especificada de outro item</td><td>à parte</td><td>Mantenha as 2 peças separadas.</td></tr>
+<tr><td>APPLICABLE</td><td>adj</td><td>APLICÁVEL</td><td>correto ou satisfatório para a tarefa</td><td>pertinente; cabível</td><td>Use as ferramentas aplicáveis.</td></tr>
+<tr><td>APPLY</td><td>v</td><td>APLICAR</td><td>pôr ou espalhar algo sobre uma superfície; usar algo para obter um resultado</td><td>efetivar</td><td>Aplique a política de senha a todos os usuários.</td></tr>
+<tr><td>APPROVAL</td><td>n</td><td>APROVAÇÃO</td><td>permissão que uma autoridade dá para algo acontecer</td><td></td><td>A alteração precisa da aprovação de 2 revisores.</td></tr>
+<tr><td>APPROVED</td><td>adj</td><td>APROVADO</td><td>que uma autoridade permite</td><td>homologado</td><td>Use apenas materiais aprovados.</td></tr>
+<tr><td>APPROXIMATE</td><td>adj</td><td>APROXIMADO</td><td>quase correto ou quase exato</td><td></td><td>O valor aproximado é 5 kg.</td></tr>
+<tr><td>APPROXIMATELY</td><td>adv</td><td>APROXIMADAMENTE</td><td>com um valor perto do valor correto, mas não exato</td><td>cerca de; geralmente; praticamente</td><td>A migração demora aproximadamente 20 min.</td></tr>
+<tr><td>AREA</td><td>n</td><td>ÁREA</td><td>superfície ou lugar especificado</td><td></td><td>A área de mensagens está no canto superior direito.</td></tr>
+<tr><td>ARM</td><td>v</td><td>ARMAR</td><td>instalar armamentos; preparar para a operação automática</td><td></td><td>Arme o sistema de ejeção.</td></tr>
+<tr><td>AROUND</td><td>prep</td><td>EM VOLTA DE</td><td>em todos os lados de</td><td>ao redor de; em torno de</td><td>Gire o eixo em volta do seu centro.</td></tr>
+<tr><td>ARROW</td><td>n</td><td>SETA</td><td>marca com uma ponta que mostra uma direção</td><td>flecha</td><td>A seta mostra a direção do fluxo.</td></tr>
+<tr><td>AS</td><td>prep</td><td>COMO</td><td>da mesma forma que; na função de</td><td></td><td>Execute o script como administrador. / Salve o relatório como CSV.</td></tr>
+<tr><td>AS ... AS</td><td>conj</td><td>TÃO ... QUANTO</td><td>construção que compara 2 itens com a mesma qualidade ou quantidade</td><td>tanto ... quanto</td><td>A peça nova é tão forte quanto a peça original.</td></tr>
+<tr><td>ASSEMBLE</td><td>v</td><td>MONTAR</td><td>juntar, conectar ou fixar as peças de algo</td><td></td><td>Monte a bomba.</td></tr>
+<tr><td>ASSEMBLY</td><td>n</td><td>CONJUNTO MONTADO</td><td>itens conectados para uma função especificada</td><td>montagem</td><td>Remova o conjunto montado da bomba.</td></tr>
+<tr><td>AT</td><td>prep</td><td>EM</td><td>palavra que indica o lugar, a posição ou o momento</td><td></td><td>Instale o sensor em A.</td></tr>
+<tr><td>ATTACH</td><td>v</td><td>ANEXAR</td><td>fazer itens diferentes ficarem juntos</td><td></td><td>Anexe o log ao chamado.</td></tr>
+<tr><td>AUTHORITY</td><td>n</td><td>AUTORIDADE</td><td>organização oficial que dá aprovação a algo</td><td></td><td>A autoridade aprova o procedimento.</td></tr>
+<tr><td>AUTOMATIC</td><td>adj</td><td>AUTOMÁTICO</td><td>que opera sem a ação de uma pessoa</td><td></td><td>O backup automático começa às 02:00 UTC-03:00.</td></tr>
+<tr><td>AUTOMATICALLY</td><td>adv</td><td>AUTOMATICAMENTE</td><td>sem a ação de uma pessoa</td><td></td><td>O sistema exclui os arquivos temporários automaticamente.</td></tr>
+<tr><td>AUXILIARY</td><td>adj</td><td>AUXILIAR</td><td>que opera em uma função secundária ou que dá ajuda</td><td></td><td>Ligue a bomba auxiliar.</td></tr>
+<tr><td>AVAILABLE</td><td>adj</td><td>DISPONÍVEL</td><td>pronto ou fornecido para uso</td><td></td><td>A versão 4.1 está disponível na página de versões.</td></tr>
+<tr><td>AWAY FROM</td><td>prep</td><td>LONGE DE</td><td>em uma posição ou direção diferente, a uma distância de</td><td>afastado de</td><td>Mantenha as mãos longe das peças que giram.</td></tr>
+<tr><td>AXIAL</td><td>adj</td><td>AXIAL</td><td>relativo a um eixo</td><td></td><td>Meça a folga axial.</td></tr>
+<tr><td>AXIALLY</td><td>adv</td><td>AXIALMENTE</td><td>na direção de um eixo</td><td></td><td>Mova o eixo axialmente.</td></tr>
+<tr><td>BACK</td><td>adv</td><td>DE VOLTA</td><td>para a condição inicial</td><td></td><td>Coloque o interruptor de volta na posição OFF.</td></tr>
+<tr><td>BAD</td><td>adj</td><td>RUIM</td><td>que não é satisfatório</td><td>mau</td><td>Se o resultado for ruim, faça o teste de novo.</td></tr>
+<tr><td>BALANCE</td><td>v</td><td>EQUILIBRAR</td><td>tornar igual; pôr em equilíbrio</td><td>balancear</td><td>Equilibre a carga nos 2 lados.</td></tr>
+<tr><td>BARE</td><td>adj</td><td>EXPOSTO</td><td>sem camada de superfície ou sem proteção</td><td>desprotegido</td><td>Proteja o metal exposto.</td></tr>
+<tr><td>BASIC</td><td>adj</td><td>BÁSICO</td><td>que é o mínimo aprovado; que serve de base</td><td>elementar; fundamental</td><td>Faça o teste básico.</td></tr>
+<tr><td>BE</td><td>v</td><td>ESTAR</td><td>existir ou acontecer; ter uma propriedade ou um estado</td><td>constar</td><td>O serviço está ativo.</td></tr>
+<tr><td>BECAUSE</td><td>conj</td><td>PORQUE</td><td>indica a causa</td><td>dado que; haja vista; já que; pois; porquanto; tendo em vista; uma vez que; visto que</td><td>O serviço parou porque o disco está cheio.</td></tr>
+<tr><td>BECAUSE OF</td><td>prep</td><td>POR CAUSA DE</td><td>como resultado de</td><td>devido a; em razão de; em virtude de</td><td>A fila parou por causa de um erro de permissão.</td></tr>
+<tr><td>BECOME</td><td>v</td><td>FICAR</td><td>começar a estar em um estado novo</td><td>tornar-se</td><td>O ícone fica verde quando o serviço inicia.</td></tr>
+<tr><td>BEFORE</td><td>conj</td><td>ANTES QUE</td><td>em um momento anterior a outro momento, outra sequência ou outra operação</td><td>previamente a</td><td>Antes que você aplique a fita, limpe a superfície.</td></tr>
+<tr><td>BEFORE</td><td>prep</td><td>ANTES DE</td><td>em um momento anterior a outro momento, outro evento ou outra operação</td><td></td><td>Pare o serviço antes da atualização.</td></tr>
+<tr><td>BEHIND</td><td>prep</td><td>DETRÁS DE</td><td>em uma posição atrás de</td><td>por trás de</td><td>O filtro está detrás do painel.</td></tr>
+<tr><td>BELOW</td><td>prep</td><td>ABAIXO DE</td><td>em uma posição mais baixa que outro item, ou para essa posição</td><td>sob; debaixo de</td><td>Coloque um recipiente abaixo da válvula.</td></tr>
+<tr><td>BEND</td><td>n</td><td>DOBRA</td><td>área em que algo está curvado</td><td>vinco</td><td>Revise a dobra do tubo.</td></tr>
+<tr><td>BEND</td><td>v</td><td>CURVAR</td><td>mudar de reto para curvo, ou fazer algo mudar assim</td><td>entortar</td><td>Não curve o cabo.</td></tr>
+<tr><td>BETWEEN</td><td>prep</td><td>ENTRE</td><td>no espaço ou no intervalo que separa 2 itens ou 2 momentos</td><td>dentre</td><td>Use um valor entre 1 e 100.</td></tr>
+<tr><td>BLEED</td><td>v</td><td>SANGRAR</td><td>deixar um gás sair de um sistema</td><td>purgar</td><td>Sangre o ar do sistema hidráulico.</td></tr>
+<tr><td>BLOCKAGE</td><td>n</td><td>OBSTRUÇÃO</td><td>algo que impede a operação correta, por exemplo em um tubo</td><td>entupimento</td><td>Remova a obstrução do tubo.</td></tr>
+<tr><td>BLOCKED</td><td>adj</td><td>OBSTRUÍDO</td><td>que tem algo que impede a operação correta</td><td>tapado</td><td>Se o tubo estiver obstruído, limpe o tubo.</td></tr>
+<tr><td>BLOW</td><td>v</td><td>SOPRAR</td><td>fazer um gás se mover</td><td>insuflar</td><td>Sopre ar seco no conector.</td></tr>
+<tr><td>BLUNT</td><td>adj</td><td>SEM CORTE</td><td>que não é afiado</td><td>cego; rombudo</td><td>Use uma ferramenta sem corte.</td></tr>
+<tr><td>BOND</td><td>n</td><td>LIGAÇÃO</td><td>conexão entre componentes para continuidade elétrica, ou união firme entre materiais</td><td></td><td>Meça a resistência da ligação.</td></tr>
+<tr><td>BOND</td><td>v</td><td>UNIR</td><td>fazer uma ligação elétrica; fixar firmemente com um adesivo</td><td></td><td>Una o painel à estrutura.</td></tr>
+<tr><td>BOTTOM</td><td>adj</td><td>INFERIOR</td><td>que está na posição mais baixa</td><td></td><td>O botão **Salvar** está no canto inferior direito.</td></tr>
+<tr><td>BOTTOM</td><td>n</td><td>FUNDO</td><td>a posição mais baixa; a parte mais baixa de algo</td><td></td><td>Limpe o fundo do tanque.</td></tr>
+<tr><td>BREAK</td><td>v</td><td>QUEBRAR</td><td>separar em partes com força, ou ficar separado assim</td><td>romper</td><td>Não quebre a vedação.</td></tr>
+<tr><td>BREATHE</td><td>v</td><td>RESPIRAR</td><td>levar ar para dentro ou para fora dos pulmões</td><td>inalar</td><td>Não respire os vapores.</td></tr>
+<tr><td>BRIGHT</td><td>adj</td><td>BRILHANTE</td><td>que dá muita luz</td><td>luminoso</td><td>A luz fica brilhante.</td></tr>
+<tr><td>BRIGHTLY</td><td>adv</td><td>COM BRILHO</td><td>de modo brilhante</td><td></td><td>A lâmpada acende com brilho.</td></tr>
+<tr><td>BUBBLE</td><td>n</td><td>BOLHA</td><td>pequena quantidade de gás dentro de um líquido ou de um sólido</td><td></td><td>Revise o fluido para encontrar bolhas.</td></tr>
+<tr><td>BURN</td><td>v</td><td>QUEIMAR</td><td>sofrer ou causar combustão</td><td>incinerar</td><td>Não queime o material.</td></tr>
+<tr><td>BUT</td><td>conj</td><td>MAS</td><td>ao contrário; indica uma oposição</td><td>ainda que; contudo; entretanto; mesmo que; no entanto; não obstante; porém; todavia</td><td>O serviço inicia, mas não responde na porta 80.</td></tr>
+<tr><td>BY</td><td>prep</td><td>POR</td><td>palavra de operações matemáticas, por exemplo 2 por 3</td><td>por meio de; via</td><td>O limite é de 100 requisições por minuto.</td></tr>
+<tr><td>BYPASS</td><td>v</td><td>DESVIAR</td><td>alterar um circuito para ele passar ao lado de um item, não através dele</td><td>contornar</td><td>Desvie o circuito do relé.</td></tr>
+<tr><td>CALCULATE</td><td>v</td><td>CALCULAR</td><td>obter um resultado com operações matemáticas</td><td></td><td>Calcule o espaço necessário para o backup.</td></tr>
+<tr><td>CALIBRATE</td><td>v</td><td>CALIBRAR</td><td>medir e ajustar a precisão de um instrumento</td><td>aferir</td><td>Calibre o manômetro.</td></tr>
+<tr><td>CALIBRATION</td><td>n</td><td>CALIBRAÇÃO</td><td>procedimento que calibra um instrumento</td><td>aferição</td><td>A calibração do instrumento está no manual.</td></tr>
+<tr><td>CAN</td><td>v</td><td>PODER</td><td>verbo auxiliar que indica possibilidade, capacidade ou permissão</td><td>conseguir</td><td>Você pode cancelar a operação a qualquer momento.</td></tr>
+<tr><td>CANCEL</td><td>v</td><td>CANCELAR</td><td>fazer os passos necessários para parar um processo; tornar sem efeito</td><td>abortar</td><td>Cancele o upload.</td></tr>
+<tr><td>CANNOT</td><td>v</td><td>NÃO PODER</td><td>verbo auxiliar que indica que não é possível ou não é permitido</td><td>ser incapaz de</td><td>Se você não puder abrir a porta, chame a equipe de suporte.</td></tr>
+<tr><td>CAPACITY</td><td>n</td><td>CAPACIDADE</td><td>quantidade máxima que algo pode conter ou produzir</td><td></td><td>A capacidade do disco é de 500 GB.</td></tr>
+<tr><td>CAREFUL</td><td>adj</td><td>CUIDADOSO</td><td>que age com precaução</td><td>cauteloso</td><td>Seja cuidadoso com as arestas afiadas.</td></tr>
+<tr><td>CAREFULLY</td><td>adv</td><td>CUIDADOSAMENTE</td><td>com cuidado</td><td>com cautela</td><td>Remova a tampa cuidadosamente.</td></tr>
+<tr><td>CATCH</td><td>v</td><td>APARAR</td><td>parar ou impedir o movimento de algo que cai ou que se move</td><td></td><td>Apare a peça quando ela cair.</td></tr>
+<tr><td>CAUSE</td><td>n</td><td>CAUSA</td><td>o que provoca um resultado</td><td>motivo; razão</td><td>Encontre a causa da falha.</td></tr>
+<tr><td>CAUSE</td><td>v</td><td>CAUSAR</td><td>ser a causa de; fazer acontecer</td><td>acarretar; fazer com que; ocasionar</td><td>Uma senha incorreta causa o bloqueio da conta.</td></tr>
+<tr><td>CHANGE</td><td>n</td><td>ALTERAÇÃO</td><td>o que acontece quando algo fica diferente</td><td></td><td>Registre cada alteração no changelog.</td></tr>
+<tr><td>CHANGE</td><td>v</td><td>ALTERAR</td><td>ficar diferente ou fazer algo ficar diferente</td><td>adequar; manipular; mexer; modificar; mudar; trocar</td><td>Altere a senha do usuário `root`.</td></tr>
+<tr><td>CHARGE</td><td>v</td><td>CARREGAR</td><td>acumular ou adicionar energia elétrica</td><td>recarregar</td><td>Carregue a bateria.</td></tr>
+<tr><td>CHECK</td><td>n</td><td>VERIFICAÇÃO</td><td>procedimento que mostra se algo opera corretamente ou está correto</td><td></td><td>A verificação de integridade falhou.</td></tr>
+<tr><td>CHEMICAL</td><td>adj</td><td>QUÍMICO</td><td>relativo a um produto químico</td><td></td><td>Use luvas contra produtos químicos.</td></tr>
+<tr><td>CHEMICALLY</td><td>adv</td><td>QUIMICAMENTE</td><td>por meio de um produto químico</td><td></td><td>Limpe a superfície quimicamente.</td></tr>
+<tr><td>CIRCULAR</td><td>adj</td><td>CIRCULAR</td><td>que tem a forma de um círculo</td><td>redondo</td><td>A janela tem uma forma circular.</td></tr>
+<tr><td>CLEAN</td><td>adj</td><td>LIMPO</td><td>sem sujeira e sem material indesejado</td><td>asseado</td><td>Verifique se a superfície está limpa.</td></tr>
+<tr><td>CLEAN</td><td>v</td><td>LIMPAR</td><td>remover sujeira ou material indesejado</td><td>zerar</td><td>Limpe o cache do navegador.</td></tr>
+<tr><td>CLEAR</td><td>adj</td><td>DESOBSTRUÍDO</td><td>sem obstrução e sem interferência; fácil de entender e sem ambiguidade</td><td>desimpedido</td><td>Verifique se a entrada de ar está desobstruída.</td></tr>
+<tr><td>CLEARANCE</td><td>n</td><td>FOLGA</td><td>espaço necessário entre 2 itens para eles não se tocarem</td><td></td><td>Meça a folga entre a alavanca e o rolete.</td></tr>
+<tr><td>CLEARLY</td><td>adv</td><td>CLARAMENTE</td><td>de modo claro e sem ambiguidade</td><td>nitidamente</td><td>Fale claramente.</td></tr>
+<tr><td>CLICK</td><td>n</td><td>ESTALO</td><td>som curto e seco</td><td></td><td>Gire o ajustador 5 estalos.</td></tr>
+<tr><td>CLOCKWISE</td><td>adv</td><td>NO SENTIDO HORÁRIO</td><td>na direção em que os ponteiros de um relógio giram, vistos de frente</td><td></td><td>Gire o bocal 40 graus no sentido horário.</td></tr>
+<tr><td>CLOGGED</td><td>adj</td><td>ENTUPIDO</td><td>obstruído por material indesejado</td><td></td><td>Se o filtro estiver entupido, substitua o filtro.</td></tr>
+<tr><td>CLOSE</td><td>v</td><td>FECHAR</td><td>mover para uma posição que impede a passagem; juntar 2 partes</td><td>encerrar</td><td>Feche a conexão depois da consulta.</td></tr>
+<tr><td>CODE</td><td>n</td><td>CÓDIGO</td><td>sequência de símbolos, letras ou números que identifica algo</td><td></td><td>Escreva o código da peça.</td></tr>
+<tr><td>COIL</td><td>n</td><td>BOBINA</td><td>sequência de voltas de um fio ou de um material</td><td>espiral</td><td>Revise a bobina.</td></tr>
+<tr><td>COLD</td><td>adj</td><td>FRIO</td><td>com temperatura baixa</td><td>gelado</td><td>Desligue o motor e aguarde até que ele fique frio.</td></tr>
+<tr><td>COLLECT</td><td>v</td><td>COLETAR</td><td>juntar em um lugar, ou ficar junto em um lugar</td><td></td><td>Colete os logs dos 3 nós.</td></tr>
+<tr><td>COLOR</td><td>n</td><td>COR</td><td>propriedade da luz que os olhos percebem, por exemplo vermelho ou verde</td><td></td><td>Não use apenas a cor para indicar um estado. Escreva também o nome do estado.</td></tr>
+<tr><td>COME</td><td>v</td><td>VIR</td><td>mover-se para o lugar onde você está</td><td>aproximar-se</td><td>Venha para a cabine.</td></tr>
+<tr><td>COME ON</td><td>v</td><td>ACENDER</td><td>ficar com luz quando uma fonte de energia interna recebe energia</td><td>iluminar-se</td><td>A luz acende.</td></tr>
+<tr><td>COMMUNICATION</td><td>n</td><td>COMUNICAÇÃO</td><td>troca de informações por um sistema comum de símbolos ou sinais</td><td></td><td>A comunicação com a torre continua.</td></tr>
+<tr><td>COMPARE</td><td>v</td><td>COMPARAR</td><td>examinar 2 ou mais itens para encontrar as diferenças</td><td>conferir; em relação a</td><td>Compare os 2 arquivos de configuração.</td></tr>
+<tr><td>COMPATIBLE</td><td>adj</td><td>COMPATÍVEL</td><td>que pode operar ou ser usado com outro item de modo satisfatório</td><td>suportar</td><td>A versão 3.2 é compatível com Python 3.12.</td></tr>
+<tr><td>COMPLETE</td><td>v</td><td>TERMINAR</td><td>chegar ao fim ou fazer algo chegar ao fim</td><td>completar; concluir; encerrar; finalizar</td><td>A cópia termina em 10 min.</td></tr>
+<tr><td>COMPLETED</td><td>adj</td><td>CONCLUÍDO</td><td>que chegou ao fim com sucesso</td><td>finalizado</td><td>O teste está concluído.</td></tr>
+<tr><td>COMPONENT</td><td>n</td><td>COMPONENTE</td><td>peça, subconjunto ou unidade com uma função especificada</td><td></td><td>Atualize cada componente do cluster.</td></tr>
+<tr><td>COMPRESS</td><td>v</td><td>COMPRIMIR</td><td>diminuir a dimensão ou o volume, ou fazer algo diminuir assim</td><td>compactar</td><td>Comprima a mola.</td></tr>
+<tr><td>CONCENTRATION</td><td>n</td><td>CONCENTRAÇÃO</td><td>força de um item que está em uma mistura</td><td>teor; dosagem</td><td>Meça a concentração da solução.</td></tr>
+<tr><td>CONCENTRIC</td><td>adj</td><td>CONCÊNTRICO</td><td>que tem o mesmo centro</td><td>coaxial</td><td>Os anéis são concêntricos.</td></tr>
+<tr><td>CONDENSATION</td><td>n</td><td>CONDENSAÇÃO</td><td>resultado quando um gás muda para líquido</td><td></td><td>Remova a condensação do vidro.</td></tr>
+<tr><td>CONDITION</td><td>n</td><td>CONDIÇÃO</td><td>o que é necessário para algo acontecer; o estado de algo</td><td></td><td>A regra tem 2 condições.</td></tr>
+<tr><td>CONNECT</td><td>v</td><td>CONECTAR</td><td>juntar 2 itens para eles ficarem 1 só ou funcionarem juntos</td><td></td><td>Conecte a aplicação cliente ao banco de dados.</td></tr>
+<tr><td>CONNECTION</td><td>n</td><td>CONEXÃO</td><td>o que conecta ou está conectado</td><td></td><td>A conexão com o banco falhou.</td></tr>
+<tr><td>CONSTANT</td><td>adj</td><td>FIXO</td><td>que continua igual, sem alteração</td><td></td><td>Use um endereço IP fixo para o servidor de banco.</td></tr>
+<tr><td>CONSTANTLY</td><td>adv</td><td>CONSTANTEMENTE</td><td>sem parar</td><td>sem parar; incessantemente</td><td>Monitore a pressão constantemente.</td></tr>
+<tr><td>CONTACT</td><td>v</td><td>CONTATAR</td><td>começar uma comunicação com alguém</td><td>entrar em contato com; contactar</td><td>Contate o fabricante.</td></tr>
+<tr><td>CONTAIN</td><td>v</td><td>CONTER</td><td>ter algo dentro de si</td><td></td><td>O arquivo contém as chaves públicas.</td></tr>
+<tr><td>CONTAINER</td><td>n</td><td>RECIPIENTE</td><td>algo que contém fluidos, materiais ou objetos</td><td>vasilha</td><td>Coloque o recipiente abaixo do bujão de dreno.</td></tr>
+<tr><td>CONTAMINATION</td><td>n</td><td>CONTAMINAÇÃO</td><td>alteração indesejada da condição original de um material por agentes químicos ou físicos; material que causa essa alteração</td><td>poluição; impureza</td><td>A poeira causa contaminação nos filtros.</td></tr>
+<tr><td>CONTENTS</td><td>n</td><td>CONTEÚDO</td><td>o que está dentro de um recipiente</td><td></td><td>Copie o conteúdo do arquivo.</td></tr>
+<tr><td>CONTINUE</td><td>v</td><td>CONTINUAR</td><td>ficar na condição ou na operação atual</td><td>dar continuidade; proceder; prosseguir</td><td>Clique em **Próximo** para continuar.</td></tr>
+<tr><td>CONTINUOUS</td><td>adj</td><td>CONTÍNUO</td><td>que continua sem interrupção</td><td>ininterrupto</td><td>O sinal é contínuo.</td></tr>
+<tr><td>CONTINUOUSLY</td><td>adv</td><td>CONTINUAMENTE</td><td>sem interrupção</td><td>ininterruptamente</td><td>Aplique pressão continuamente.</td></tr>
+<tr><td>CONTOUR</td><td>n</td><td>CONTORNO</td><td>linha externa de algo</td><td>silhueta</td><td>Marque o contorno da peça.</td></tr>
+<tr><td>CONTROL</td><td>n</td><td>COMANDO</td><td>item que controla um sistema, por exemplo uma alavanca ou um botão</td><td></td><td>Mova o comando para a posição 2.</td></tr>
+<tr><td>CONTROL</td><td>v</td><td>CONTROLAR</td><td>dar ou enviar sinais que ajustam, operam ou mantêm um sistema em uma condição</td><td>operar</td><td>O agendador controla a ordem dos jobs.</td></tr>
+<tr><td>COOL</td><td>adj</td><td>FRESCO</td><td>moderadamente frio</td><td></td><td>Guarde o material em um local fresco.</td></tr>
+<tr><td>COPY</td><td>n</td><td>CÓPIA</td><td>item feito igual a outro item</td><td></td><td>Mantenha uma cópia do arquivo original.</td></tr>
+<tr><td>CORNER</td><td>n</td><td>CANTO</td><td>ponto ou ângulo onde linhas, lados ou bordas se encontram</td><td></td><td>O ícone de ajuda está no canto superior direito.</td></tr>
+<tr><td>CORRECT</td><td>adj</td><td>CORRETO</td><td>de acordo com tudo que é necessário</td><td></td><td>Digite a senha correta.</td></tr>
+<tr><td>CORRECT</td><td>v</td><td>CORRIGIR</td><td>tornar correto</td><td>consertar; sanar</td><td>Esta versão corrige o erro de login.</td></tr>
+<tr><td>CORRECTION</td><td>n</td><td>CORREÇÃO</td><td>alteração que torna algo correto</td><td></td><td>A versão 2.4.1 tem a correção do defeito do login.</td></tr>
+<tr><td>CORRECTLY</td><td>adv</td><td>CORRETAMENTE</td><td>de modo correto</td><td>adequadamente; bem; devidamente</td><td>O serviço funciona corretamente.</td></tr>
+<tr><td>COUNT</td><td>v</td><td>CONTAR</td><td>obter o número total de itens ou de ocorrências</td><td>considerar</td><td>Conte as linhas do arquivo com o comando `wc -l`.</td></tr>
+<tr><td>COUNTERCLOCKWISE</td><td>adv</td><td>NO SENTIDO ANTI-HORÁRIO</td><td>na direção oposta à dos ponteiros de um relógio</td><td>anti-horário</td><td>Gire a tampa no sentido anti-horário.</td></tr>
+<tr><td>CURVE</td><td>n</td><td>CURVA</td><td>forma de algo curvado, sem ângulos</td><td></td><td>O raio da curva é 8 mm no mínimo.</td></tr>
+<tr><td>CUT</td><td>v</td><td>CORTAR</td><td>dividir em partes; remover com uma ferramenta afiada</td><td>seccionar</td><td>Corte o cabo em 3 partes iguais.</td></tr>
+<tr><td>CYCLE</td><td>n</td><td>CICLO</td><td>uma sequência completa de operação</td><td></td><td>Cada ciclo de backup tem 1 backup completo e 6 backups incrementais.</td></tr>
+<tr><td>DAMAGE</td><td>n</td><td>DANO</td><td>resultado de um acontecimento que causa deterioração ou perda</td><td></td><td>Uma falha de energia durante uma operação de escrita causa dano ao disco.</td></tr>
+<tr><td>DAMAGED</td><td>adj</td><td>DANIFICADO</td><td>que tem um dano</td><td></td><td>Substitua o disco danificado.</td></tr>
+<tr><td>DANGEROUS</td><td>adj</td><td>PERIGOSO</td><td>que pode causar ferimento, dano à saúde ou morte</td><td></td><td>Não execute comandos perigosos em produção sem aprovação.</td></tr>
+<tr><td>DATA</td><td>n</td><td>DADO</td><td>fatos conhecidos; números e símbolos que computadores usam</td><td></td><td>Faça um backup dos dados antes da migração.</td></tr>
+<tr><td>DATE</td><td>n</td><td>DATA</td><td>momento em que um evento acontece</td><td></td><td>Digite a data no formato AAAA-MM-DD.</td></tr>
+<tr><td>DEACTIVATE</td><td>v</td><td>DESATIVAR</td><td>fazer um sistema ou uma função deixar de estar pronto para operar</td><td>desabilitar</td><td>Desative a conta do usuário `jsilva`.</td></tr>
+<tr><td>DECISION</td><td>n</td><td>DECISÃO</td><td>resultado depois que você pensa sobre um problema</td><td></td><td>Registre a decisão no ADR.</td></tr>
+<tr><td>DECREASE</td><td>v</td><td>DIMINUIR</td><td>ficar ou fazer ficar menor ou mais baixo</td><td>mitigar; reduzir</td><td>Diminua o número de workers para 4.</td></tr>
+<tr><td>DEDICATED</td><td>adj</td><td>ESPECÍFICO</td><td>que é usado apenas para 1 objetivo</td><td>concreto; genérico</td><td>Use uma tag específica para cada versão.</td></tr>
+<tr><td>DE-ENERGIZE</td><td>v</td><td>DESLIGAR</td><td>remover a energia elétrica de um equipamento</td><td></td><td>Desligue o servidor antes de substituir o disco.</td></tr>
+<tr><td>DEEP</td><td>adj</td><td>PROFUNDO</td><td>que tem uma profundidade especificada ou grande</td><td></td><td>O furo é profundo.</td></tr>
+<tr><td>DEFECTIVE</td><td>adj</td><td>DEFEITUOSO</td><td>que não está em condição de operar</td><td>avariado</td><td>Substitua a válvula defeituosa.</td></tr>
+<tr><td>DEFLATE</td><td>v</td><td>ESVAZIAR</td><td>ficar menor ou fazer ficar menor por perda de pressão</td><td>desinflar; murchar</td><td>Esvazie o pneu.</td></tr>
+<tr><td>DEFUEL</td><td>v</td><td>DESABASTECER</td><td>remover o combustível</td><td></td><td>Desabasteça o tanque.</td></tr>
+<tr><td>DEPLOY</td><td>v</td><td>POSICIONAR PARA USO</td><td>mover de uma posição de armazenamento para a posição de uso</td><td>distender</td><td>Posicione o escorregador para uso.</td></tr>
+<tr><td>DEPTH</td><td>n</td><td>PROFUNDIDADE</td><td>distância de cima para baixo ou da superfície para dentro</td><td></td><td>Meça a profundidade do risco.</td></tr>
+<tr><td>DETERIORATION</td><td>n</td><td>DETERIORAÇÃO</td><td>condição pior que a condição anterior</td><td>degradação</td><td>Revise a vedação para encontrar deterioração.</td></tr>
+<tr><td>DEVICE</td><td>n</td><td>DISPOSITIVO</td><td>item usado para fazer uma tarefa</td><td>aparelho</td><td>Instale o dispositivo de travamento.</td></tr>
+<tr><td>DIAGONALLY</td><td>adv</td><td>DIAGONALMENTE</td><td>em uma direção diagonal</td><td>em diagonal</td><td>Corte a placa diagonalmente.</td></tr>
+<tr><td>DIFFERENCE</td><td>n</td><td>DIFERENÇA</td><td>o que é diferente entre 2 quantidades ou 2 itens</td><td></td><td>O comando `diff` mostra a diferença entre os arquivos.</td></tr>
+<tr><td>DIFFERENT</td><td>adj</td><td>DIFERENTE</td><td>que não é igual</td><td>distinto</td><td>Use uma senha diferente para cada conta.</td></tr>
+<tr><td>DIFFERENTLY</td><td>adv</td><td>DE FORMA DIFERENTE</td><td>de modo diferente</td><td>diferentemente</td><td>O sistema reage de forma diferente.</td></tr>
+<tr><td>DIGITAL</td><td>adj</td><td>DIGITAL</td><td>que mostra um valor com dígitos</td><td></td><td>Leia o valor no indicador digital.</td></tr>
+<tr><td>DIGITALLY</td><td>adv</td><td>DIGITALMENTE</td><td>por meio de dígitos</td><td></td><td>O valor aparece digitalmente.</td></tr>
+<tr><td>DIM</td><td>adj</td><td>TÊNUE</td><td>que não é brilhante; com pouca luz</td><td>opaco</td><td>A luz está tênue.</td></tr>
+<tr><td>DIMENSION</td><td>n</td><td>TAMANHO</td><td>resultado da medida de algo em uma direção</td><td></td><td>O tamanho máximo do arquivo é 50 MB.</td></tr>
+<tr><td>DIMLY</td><td>adv</td><td>DE FORMA TÊNUE</td><td>com pouca luz; sem brilho</td><td>fracamente</td><td>A tela acende de forma tênue.</td></tr>
+<tr><td>DIRECTION</td><td>n</td><td>DIREÇÃO</td><td>linha em que algo se move ou para onde algo aponta</td><td></td><td>A seta indica a direção da ordem: do valor menor para o valor maior.</td></tr>
+<tr><td>DIRECTLY</td><td>adv</td><td>DIRETAMENTE</td><td>sem passo intermediário; por efeito direto</td><td></td><td>Conecte o cabo diretamente à bateria.</td></tr>
+<tr><td>DIRTY</td><td>adj</td><td>SUJO</td><td>que não está limpo</td><td>imundo</td><td>Substitua o óleo sujo.</td></tr>
+<tr><td>DISARM</td><td>v</td><td>DESARMAR</td><td>remover armamentos; impedir a operação automática</td><td>neutralizar</td><td>Desarme o sistema de ejeção.</td></tr>
+<tr><td>DISASSEMBLE</td><td>v</td><td>DESMONTAR</td><td>separar as peças de um conjunto montado</td><td></td><td>Desmonte a bomba.</td></tr>
+<tr><td>DISCARD</td><td>v</td><td>DESCARTAR</td><td>não usar de novo; jogar fora</td><td></td><td>Descarte as alterações locais.</td></tr>
+<tr><td>DISCONNECT</td><td>v</td><td>DESCONECTAR</td><td>separar um item do item a que ele está conectado</td><td></td><td>Desconecte o disco externo.</td></tr>
+<tr><td>DISENGAGE</td><td>v</td><td>DESENGATAR</td><td>soltar ou ficar solto de um item engatado</td><td>desacoplar</td><td>Desengate a trava.</td></tr>
+<tr><td>DISPLAY</td><td>n</td><td>VISOR</td><td>indicação visual, por exemplo em uma tela</td><td>display</td><td>O visor mostra a pressão.</td></tr>
+<tr><td>DISTANCE</td><td>n</td><td>DISTÂNCIA</td><td>medida entre 2 pontos ou 2 objetos</td><td>afastamento</td><td>Meça a distância entre os 2 furos.</td></tr>
+<tr><td>DIVIDE</td><td>v</td><td>DIVIDIR</td><td>separar em partes ou em grupos; fazer a operação de divisão</td><td></td><td>Divida o arquivo em partes de 100 MB.</td></tr>
+<tr><td>DO</td><td>v</td><td>FAZER</td><td>completar um procedimento, uma tarefa ou um passo; verbo auxiliar em ordens e frases negativas</td><td>desempenhar; efetuar; operacionalizar; proceder; providenciar; realizar</td><td>Faça um backup do banco.</td></tr>
+<tr><td>DOWN</td><td>adj</td><td>EMBAIXO</td><td>em uma posição mais baixa</td><td>abaixado</td><td>Verifique se a âncora está embaixo.</td></tr>
+<tr><td>DOWN</td><td>adv</td><td>PARA BAIXO</td><td>para uma posição mais baixa</td><td></td><td>O ponteiro se move para baixo.</td></tr>
+<tr><td>DOWN</td><td>prep</td><td>DESCENDO</td><td>ao longo de algo, para uma posição mais baixa</td><td></td><td>A luva se move descendo o tubo-guia.</td></tr>
+<tr><td>DOWNSTREAM</td><td>adj</td><td>A JUSANTE</td><td>que está no sentido do fluxo, depois de um ponto de referência</td><td></td><td>Desconecte a conexão a jusante.</td></tr>
+<tr><td>DOWNSTREAM</td><td>adv</td><td>NO SENTIDO DO FLUXO</td><td>no sentido do fluxo</td><td></td><td>Mova a sonda no sentido do fluxo.</td></tr>
+<tr><td>DOWNSTREAM OF</td><td>prep</td><td>A JUSANTE DE</td><td>no sentido do fluxo, depois de um ponto de referência</td><td></td><td>Desconecte a conexão a jusante da válvula.</td></tr>
+<tr><td>DRAIN</td><td>v</td><td>DRENAR</td><td>remover um líquido</td><td></td><td>Drene o sistema totalmente.</td></tr>
+<tr><td>DRINK</td><td>v</td><td>BEBER</td><td>ingerir um líquido</td><td></td><td>Não beba o fluido.</td></tr>
+<tr><td>DROP</td><td>n</td><td>GOTA</td><td>pequena quantidade de líquido com forma esférica</td><td>pingo</td><td>Aplique uma gota de óleo.</td></tr>
+<tr><td>DRY</td><td>adj</td><td>SECO</td><td>sem líquido e sem umidade</td><td>enxuto</td><td>Verifique se a superfície está seca.</td></tr>
+<tr><td>DRY</td><td>v</td><td>SECAR</td><td>remover o líquido ou a umidade de algo, ou ficar seco</td><td>enxugar</td><td>Seque a peça com ar.</td></tr>
+<tr><td>DURING</td><td>prep</td><td>DURANTE</td><td>no período de</td><td></td><td>Não desligue o equipamento durante a atualização.</td></tr>
+<tr><td>EACH</td><td>adj</td><td>CADA UM DOS</td><td>cada um de 2 ou mais itens ou pessoas de um grupo, visto em separado</td><td></td><td>Revise cada um dos parafusos.</td></tr>
+<tr><td>EACH</td><td>pron</td><td>CADA</td><td>cada um de 2 ou mais itens ou pessoas de um grupo, visto em separado</td><td></td><td>Teste cada endpoint.</td></tr>
+<tr><td>EACH OTHER</td><td>pron</td><td>UM AO OUTRO</td><td>cada um de 2 ou mais itens em uma ação ou relação recíproca</td><td>mutuamente</td><td>As 2 peças tocam uma à outra.</td></tr>
+<tr><td>EASILY</td><td>adv</td><td>FACILMENTE</td><td>sem dificuldade</td><td>sem esforço</td><td>A tampa sai facilmente.</td></tr>
+<tr><td>EASY</td><td>adj</td><td>FÁCIL</td><td>que não tem dificuldade</td><td></td><td>O acesso é fácil.</td></tr>
+<tr><td>EAT</td><td>v</td><td>COMER</td><td>ingerir um alimento</td><td></td><td>Não coma na área de trabalho.</td></tr>
+<tr><td>EDGE</td><td>n</td><td>ARESTA</td><td>linha em que 2 superfícies de um objeto sólido se encontram</td><td>borda; beirada</td><td>Lixe a aresta da placa.</td></tr>
+<tr><td>EFFECT</td><td>n</td><td>EFEITO</td><td>resultado de uma causa</td><td></td><td>A alteração tem efeito depois que você reinicia o serviço.</td></tr>
+<tr><td>EJECT</td><td>v</td><td>EJETAR</td><td>fazer uma pessoa ou um item sair com força de uma aeronave ou de um equipamento</td><td>expelir</td><td>O assento ejeta.</td></tr>
+<tr><td>ELECTRIC</td><td>adj</td><td>ELÉTRICO</td><td>que funciona com eletricidade</td><td></td><td>Desligue a bomba elétrica.</td></tr>
+<tr><td>ELECTRICAL</td><td>adj</td><td>ELÉTRICO</td><td>relativo à eletricidade</td><td></td><td>Faça o teste da conexão elétrica.</td></tr>
+<tr><td>ELECTRICALLY</td><td>adv</td><td>ELETRICAMENTE</td><td>por meio da eletricidade</td><td></td><td>A válvula funciona eletricamente.</td></tr>
+<tr><td>ELECTROMAGNETIC</td><td>adj</td><td>ELETROMAGNÉTICO</td><td>relativo ao eletromagnetismo</td><td></td><td>A interferência eletromagnética causa ruído.</td></tr>
+<tr><td>ELECTROMAGNETICALLY</td><td>adv</td><td>ELETROMAGNETICAMENTE</td><td>por meio do eletromagnetismo</td><td></td><td>A trava funciona eletromagneticamente.</td></tr>
+<tr><td>ELECTRONIC</td><td>adj</td><td>ELETRÔNICO</td><td>relativo à eletrônica ou que funciona com eletrônica</td><td></td><td>Substitua a unidade eletrônica.</td></tr>
+<tr><td>ELECTRONICALLY</td><td>adv</td><td>ELETRONICAMENTE</td><td>por meio da eletrônica</td><td></td><td>O sistema controla a vazão eletronicamente.</td></tr>
+<tr><td>EMERGENCY</td><td>n</td><td>EMERGÊNCIA</td><td>condição perigosa que acontece de repente</td><td></td><td>Em uma emergência, pare o motor.</td></tr>
+<tr><td>EMPTY</td><td>adj</td><td>VAZIO</td><td>sem conteúdo</td><td></td><td>O campo **Nome** está vazio.</td></tr>
+<tr><td>END</td><td>n</td><td>FIM</td><td>ponto em que um tempo, uma distância ou uma sequência termina</td><td></td><td>Leia o resumo no fim da página.</td></tr>
+<tr><td>ENERGIZE</td><td>v</td><td>LIGAR</td><td>fornecer energia elétrica a um equipamento</td><td></td><td>Ligue o servidor.</td></tr>
+<tr><td>ENGAGE</td><td>v</td><td>ENGATAR</td><td>alinhar corretamente e juntar 2 peças</td><td>acoplar</td><td>Engate a trava.</td></tr>
+<tr><td>ENTRANCE</td><td>n</td><td>ENTRADA DE ACESSO</td><td>abertura para entrar em um espaço</td><td></td><td>Mantenha a entrada de acesso livre.</td></tr>
+<tr><td>ENTRY</td><td>n</td><td>REGISTRO</td><td>registro escrito de um acontecimento</td><td>evidência</td><td>Anexe ao chamado o registro da aprovação do gestor.</td></tr>
+<tr><td>EQUAL</td><td>adj</td><td>IGUAL</td><td>com a mesma dimensão, qualidade, quantidade ou número</td><td>idêntico</td><td>Os 2 hashes são iguais.</td></tr>
+<tr><td>EQUALLY</td><td>adv</td><td>IGUALMENTE</td><td>na mesma dimensão, qualidade, quantidade ou número</td><td>na mesma medida</td><td>Distribua a carga igualmente.</td></tr>
+<tr><td>EQUIPMENT</td><td>n</td><td>EQUIPAMENTO</td><td>objetos ou ferramentas usados para operação e manutenção</td><td></td><td>Desligue o equipamento antes da manutenção.</td></tr>
+<tr><td>EQUIVALENT</td><td>adj</td><td>EQUIVALENTE</td><td>que tem as mesmas propriedades, funções ou valores</td><td>análogo</td><td>Use um material equivalente.</td></tr>
+<tr><td>EQUIVALENT</td><td>n</td><td>EQUIVALENTE</td><td>item que tem as mesmas propriedades, funções ou valores que outro</td><td></td><td>Se você não tiver esta ferramenta, use um equivalente.</td></tr>
+<tr><td>ERASE</td><td>v</td><td>EXCLUIR</td><td>remover dados de um meio de armazenamento</td><td>deletar; eliminar</td><td>Exclua os snapshots com mais de 30 dias.</td></tr>
+<tr><td>ERROR</td><td>n</td><td>ERRO</td><td>diferença em relação ao que é correto ou exato</td><td></td><td>O comando retorna o erro 403.</td></tr>
+<tr><td>ESTIMATE</td><td>n</td><td>ESTIMATIVA</td><td>resultado aproximado de um cálculo</td><td></td><td>A estimativa da migração é de 3 dias úteis.</td></tr>
+<tr><td>EXAMINE</td><td>v</td><td>REVISAR</td><td>olhar com cuidado e em detalhe</td><td></td><td>Revise o código antes do merge.</td></tr>
+<tr><td>EXAMPLE</td><td>n</td><td>EXEMPLO</td><td>item de um grupo que tem as mesmas qualidades que os outros itens do grupo</td><td></td><td>O exemplo abaixo mostra uma requisição `GET`.</td></tr>
+<tr><td>EXHAUST</td><td>n</td><td>GÁS DE ESCAPE</td><td>gás que sai de um motor</td><td>exaustão</td><td>Não fique na área do gás de escape.</td></tr>
+<tr><td>EXIT</td><td>n</td><td>PASSAGEM DE SAÍDA</td><td>abertura para sair de um espaço</td><td></td><td>Mantenha a passagem de saída livre.</td></tr>
+<tr><td>EXPAND</td><td>v</td><td>EXPANDIR</td><td>aumentar em dimensão, em volume ou em tempo</td><td>dilatar</td><td>O gás expande quando a temperatura aumenta.</td></tr>
+<tr><td>EXPIRED</td><td>adj</td><td>VENCIDO</td><td>que passou do prazo de uso permitido</td><td>expirado; caducado</td><td>Descarte o material vencido.</td></tr>
+<tr><td>EXPLOSION</td><td>n</td><td>EXPLOSÃO</td><td>efeito quando um material explosivo libera a sua energia muito rapidamente</td><td>detonação</td><td>Uma faísca pode causar uma explosão.</td></tr>
+<tr><td>EXPLOSIVE</td><td>adj</td><td>EXPLOSIVO</td><td>que pode causar uma explosão</td><td>detonante</td><td>Mantenha o material explosivo longe do calor.</td></tr>
+<tr><td>EXTEND</td><td>v</td><td>ESTENDER</td><td>aumentar, ou fazer aumentar, em dimensão ou em alcance</td><td>prolongar; alongar</td><td>Estenda a escada.</td></tr>
+<tr><td>EXTENSION</td><td>n</td><td>EXTENSÃO</td><td>ação de estender; resultado quando algo se estende</td><td>prolongamento</td><td>Meça a extensão da haste.</td></tr>
+<tr><td>EXTERNAL</td><td>adj</td><td>EXTERNO</td><td>que está no lado de fora</td><td></td><td>Não use serviços externos sem aprovação.</td></tr>
+<tr><td>EXTERNALLY</td><td>adv</td><td>EXTERNAMENTE</td><td>no lado de fora</td><td>por fora</td><td>Limpe a unidade externamente.</td></tr>
+<tr><td>EXTINGUISH</td><td>v</td><td>EXTINGUIR</td><td>fazer o fogo parar</td><td></td><td>Extinga o fogo.</td></tr>
+<tr><td>FACE</td><td>n</td><td>FACE</td><td>superfície da frente de um objeto</td><td></td><td>Limpe a face do conector.</td></tr>
+<tr><td>FACT</td><td>n</td><td>FATO</td><td>algo que aconteceu ou que é verdadeiro</td><td></td><td>Escreva o fato: o serviço não respondeu em 30 s.</td></tr>
+<tr><td>FALL</td><td>v</td><td>CAIR</td><td>mover para baixo pela força da gravidade</td><td>despencar</td><td>Não permita que a peça caia.</td></tr>
+<tr><td>FAR</td><td>adj</td><td>DISTANTE</td><td>a uma distância relativamente grande</td><td>afastado; longínquo</td><td>Coloque o recipiente em um local distante.</td></tr>
+<tr><td>FAST</td><td>adj</td><td>RÁPIDO</td><td>com velocidade alta</td><td></td><td>Com o índice, a consulta é mais rápida: 40 ms em vez de 900 ms.</td></tr>
+<tr><td>FEATHER</td><td>v</td><td>EMBANDEIRAR</td><td>colocar uma hélice na posição de arrasto mínimo</td><td></td><td>Embandeire a hélice.</td></tr>
+<tr><td>FEEL</td><td>v</td><td>SENTIR</td><td>tocar para encontrar algo</td><td>apalpar</td><td>Sinta se a superfície tem rebarbas.</td></tr>
+<tr><td>FILL</td><td>v</td><td>PREENCHER</td><td>colocar em um recipiente ou em um espaço até o nível máximo ou até um nível especificado</td><td></td><td>Preencha o formulário de pedido de acesso.</td></tr>
+<tr><td>FILTERED</td><td>adj</td><td>FILTRADO</td><td>que passou por um filtro</td><td></td><td>Use ar filtrado.</td></tr>
+<tr><td>FIND</td><td>v</td><td>ENCONTRAR</td><td>descobrir; examinar algo para saber</td><td>achar; constatar; descobrir; localizar</td><td>Encontre o processo que usa a porta 80.</td></tr>
+<tr><td>FINISH</td><td>n</td><td>ACABAMENTO</td><td>resultado de um procedimento de acabamento de uma superfície</td><td></td><td>Revise o acabamento da superfície.</td></tr>
+<tr><td>FIRE</td><td>n</td><td>FOGO</td><td>luz e calor de um material que queima</td><td>incêndio</td><td>Se você vir fogo, vá para uma área segura.</td></tr>
+<tr><td>FIRE</td><td>v</td><td>DISPARAR</td><td>acender ou acionar itens que contêm material explosivo</td><td>deflagrar</td><td>Não dispare o cartucho.</td></tr>
+<tr><td>FIRST</td><td>adv</td><td>PRIMEIRO</td><td>antes de outras pessoas ou outros itens</td><td>primeiramente</td><td>O primeiro passo é fazer um backup.</td></tr>
+<tr><td>FIT</td><td>n</td><td>ENCAIXE</td><td>relação entre 2 peças que se juntam, dentro de um limite de tolerância</td><td>acoplamento</td><td>Verifique o encaixe entre o eixo e o rolamento.</td></tr>
+<tr><td>FLAME</td><td>n</td><td>CHAMA</td><td>gás que queima</td><td>labareda</td><td>Mantenha as chamas longe do tanque.</td></tr>
+<tr><td>FLAMMABLE</td><td>adj</td><td>INFLAMÁVEL</td><td>que queima facilmente</td><td></td><td>O solvente é inflamável.</td></tr>
+<tr><td>FLANGE</td><td>n</td><td>FLANGE</td><td>superfície na extremidade de uma peça, em ângulo com ela</td><td>rebordo</td><td>Instale o flange no tubo.</td></tr>
+<tr><td>FLASH</td><td>v</td><td>PISCAR</td><td>acender e apagar repetidamente</td><td>cintilar</td><td>A luz pisca.</td></tr>
+<tr><td>FLAT</td><td>adj</td><td>PLANO</td><td>que tem uma superfície contínua no mesmo plano</td><td>chato</td><td>Coloque a peça em uma superfície plana.</td></tr>
+<tr><td>FLEXIBLE</td><td>adj</td><td>FLEXÍVEL</td><td>que pode dobrar com facilidade muitas vezes</td><td>maleável</td><td>Use um tubo flexível.</td></tr>
+<tr><td>FLIGHT</td><td>n</td><td>VOO</td><td>tempo em que uma aeronave está no ar</td><td></td><td>Durante o voo, monitore a temperatura.</td></tr>
+<tr><td>FLOW</td><td>n</td><td>FLUXO</td><td>movimento contínuo de um fluido</td><td></td><td>A seção 3 descreve o fluxo de autenticação.</td></tr>
+<tr><td>FLOW</td><td>v</td><td>ESCOAR</td><td>mover como um fluido se move</td><td>fluir</td><td>O óleo escoa pelo tubo.</td></tr>
+<tr><td>FLUID</td><td>n</td><td>FLUIDO</td><td>líquido ou gás</td><td></td><td>Drene o fluido do sistema.</td></tr>
+<tr><td>FLUSH</td><td>adj</td><td>RENTE</td><td>que está no mesmo nível de outra superfície, sem degrau</td><td>faceado</td><td>O rebite está rente à superfície.</td></tr>
+<tr><td>FLUSH</td><td>v</td><td>ENXAGUAR</td><td>remover algo ou operar com um fluxo de líquido</td><td></td><td>Enxague o tubo com água.</td></tr>
+<tr><td>FOLD</td><td>v</td><td>DOBRAR</td><td>virar uma parte de algo sobre si mesmo</td><td>vincar</td><td>Dobre a capa.</td></tr>
+<tr><td>FOLLOW</td><td>v</td><td>VIR DEPOIS</td><td>vir ou ir depois de</td><td>suceder</td><td>Os passos que vêm depois mostram o teste.</td></tr>
+<tr><td>FOR</td><td>prep</td><td>PARA</td><td>indica objetivo, intenção, tempo, resultado ou destino</td><td>a fim de; a fim de que; com o intuito de; com o objetivo de; de forma a; de modo que; para que; servir; visando</td><td>Envie o log para o suporte.</td></tr>
+<tr><td>FOR EXAMPLE</td><td></td><td>POR EXEMPLO</td><td>introduz um item escolhido como caso típico</td><td>etc.; tais como</td><td>Use um formato de texto, por exemplo JSON ou YAML.</td></tr>
+<tr><td>FORWARD</td><td>adj</td><td>DIANTEIRO</td><td>que está mais perto da frente</td><td></td><td>Abra a porta dianteira.</td></tr>
+<tr><td>FORWARD</td><td>adv</td><td>PARA A FRENTE</td><td>na direção da frente</td><td>adiante</td><td>Mova o assento para a frente.</td></tr>
+<tr><td>FORWARD OF</td><td>prep</td><td>À FRENTE DE</td><td>em uma posição mais perto da frente</td><td>adiante de</td><td>A antena está à frente da porta.</td></tr>
+<tr><td>FREE</td><td>adj</td><td>LIVRE</td><td>que pode se mover com facilidade</td><td></td><td>Verifique o espaço livre em disco.</td></tr>
+<tr><td>FREELY</td><td>adv</td><td>LIVREMENTE</td><td>com movimento fácil</td><td></td><td>Verifique se a alavanca se move livremente.</td></tr>
+<tr><td>FREEZE</td><td>v</td><td>CONGELAR</td><td>ficar ou fazer ficar abaixo da temperatura em que um líquido fica sólido</td><td>gelar</td><td>A água congela abaixo de 0 °C.</td></tr>
+<tr><td>FREQUENT</td><td>adj</td><td>FREQUENTE</td><td>que acontece muitas vezes, em intervalos curtos</td><td></td><td>O erro 503 é frequente: 40 vezes em 1 h.</td></tr>
+<tr><td>FREQUENTLY</td><td>adv</td><td>FREQUENTEMENTE</td><td>em intervalos frequentes ou curtos</td><td>amiúde; muitas vezes</td><td>Revise o filtro frequentemente.</td></tr>
+<tr><td>FROM</td><td>prep</td><td>A PARTIR DE</td><td>indica o ponto de partida de um movimento, de um tempo ou de uma origem</td><td></td><td>A opção `--json` está disponível a partir da versão 2.3.</td></tr>
+<tr><td>FRONT</td><td>adj</td><td>FRONTAL</td><td>que está mais perto de quem olha ou de um ponto de referência</td><td></td><td>Remova o painel frontal.</td></tr>
+<tr><td>FRONT</td><td>n</td><td>FRENTE</td><td>parte da frente ou superfície da frente</td><td></td><td>Limpe a frente da unidade.</td></tr>
+<tr><td>FULL</td><td>adj</td><td>CHEIO</td><td>no máximo de percurso, comprimento ou quantidade</td><td></td><td>O disco está cheio.</td></tr>
+<tr><td>FULLY</td><td>adv</td><td>TOTALMENTE</td><td>no máximo de percurso, comprimento, quantidade ou detalhe</td><td>completamente; inteiramente</td><td>Abra a válvula totalmente.</td></tr>
+<tr><td>FUNCTION</td><td>n</td><td>FUNCIONALIDADE</td><td>ação ou atividade que uma pessoa ou um item faz</td><td></td><td>A versão 2.4 tem uma funcionalidade nova: exportar o relatório em PDF.</td></tr>
+<tr><td>GAS</td><td>n</td><td>GÁS</td><td>fluido sem forma e sem volume próprio, que pode expandir</td><td></td><td>Não respire o gás.</td></tr>
+<tr><td>GENERAL</td><td>adj</td><td>GERAL</td><td>relativo ao todo, sem detalhe</td><td></td><td>A seção 2 tem as regras gerais.</td></tr>
+<tr><td>GET</td><td>v</td><td>OBTER</td><td>obter; começar a ter</td><td>adquirir; buscar; conseguir; pegar; providenciar</td><td>Obtenha o token na página de configurações.</td></tr>
+<tr><td>GIVE</td><td>v</td><td>DAR</td><td>fornecer</td><td>conceder; disponibilizar</td><td>Dê permissão de escrita ao grupo `deploy`.</td></tr>
+<tr><td>GLOSSY</td><td>adj</td><td>LUSTROSO</td><td>liso e brilhante</td><td></td><td>A tinta tem um acabamento lustroso.</td></tr>
+<tr><td>GO</td><td>v</td><td>IR</td><td>mover para algo ou de algo</td><td></td><td>Vá para a pasta `/var/log`.</td></tr>
+<tr><td>GO OFF</td><td>v</td><td>APAGAR</td><td>ficar sem luz quando uma fonte de energia interna fica sem energia</td><td></td><td>A luz apaga.</td></tr>
+<tr><td>GOOD</td><td>adj</td><td>BOM</td><td>que é satisfatório</td><td></td><td>A vedação está em bom estado.</td></tr>
+<tr><td>GRADUALLY</td><td>adv</td><td>GRADUALMENTE</td><td>devagar e de forma contínua</td><td>aos poucos; paulatinamente</td><td>Aumente a pressão gradualmente.</td></tr>
+<tr><td>GROOVE</td><td>n</td><td>RANHURA</td><td>canal comprido e estreito em uma superfície</td><td>sulco; canaleta</td><td>Instale o anel na ranhura.</td></tr>
+<tr><td>GROUND</td><td>n</td><td>SOLO</td><td>superfície da terra</td><td>chão</td><td>Coloque o equipamento no solo.</td></tr>
+<tr><td>GROUND</td><td>v</td><td>ATERRAR</td><td>conectar à terra ou a um objeto grande com potencial zero</td><td>fazer terra</td><td>Aterre o veículo antes de reabastecer o tanque.</td></tr>
+<tr><td>GROUP</td><td>n</td><td>GRUPO</td><td>itens que têm relação entre si</td><td></td><td>Adicione o usuário ao grupo `devops`.</td></tr>
+<tr><td>HANG</td><td>v</td><td>PENDURAR</td><td>prender ou ficar preso a algo acima, sem apoio embaixo</td><td>suspender</td><td>Pendure a etiqueta na alavanca.</td></tr>
+<tr><td>HARD</td><td>adj</td><td>DURO</td><td>que não é fácil de cortar ou de atravessar</td><td></td><td>O material é duro.</td></tr>
+<tr><td>HAVE</td><td>v</td><td>TER</td><td>ter como parte ou como qualidade</td><td>dispor de; haver; possuir</td><td>O cluster tem 3 nós.</td></tr>
+<tr><td>HEAD</td><td>n</td><td>CABEÇA</td><td>parte de cima de algo</td><td></td><td>Marque a cabeça do parafuso.</td></tr>
+<tr><td>HEAR</td><td>v</td><td>OUVIR</td><td>perceber um som com o ouvido</td><td></td><td>Se você ouvir um ruído, pare o motor.</td></tr>
+<tr><td>HEAT</td><td>n</td><td>CALOR</td><td>condição ou qualidade do que está quente</td><td></td><td>O calor pode danificar a vedação.</td></tr>
+<tr><td>HEAVY</td><td>adj</td><td>PESADO</td><td>que tem massa, peso ou força grande</td><td></td><td>A unidade é pesada.</td></tr>
+<tr><td>HEIGHT</td><td>n</td><td>ALTURA</td><td>distância vertical</td><td></td><td>Meça a altura da pilha.</td></tr>
+<tr><td>HELP</td><td>v</td><td>AJUDAR</td><td>tornar algo mais fácil ou melhor</td><td></td><td>A mensagem de erro ajuda o usuário a corrigir o campo.</td></tr>
+<tr><td>HERE</td><td>adv</td><td>AQUI</td><td>nesta posição</td><td></td><td>Instale o sensor aqui.</td></tr>
+<tr><td>HIGH</td><td>adj</td><td>ALTO</td><td>que tem valor grande</td><td></td><td>A latência está alta: 2 s, com o limite de 500 ms.</td></tr>
+<tr><td>HIT</td><td>v</td><td>BATER</td><td>tocar de repente e com muita força</td><td>golpear</td><td>Não bata na peça.</td></tr>
+<tr><td>HOLD</td><td>v</td><td>SEGURAR</td><td>continuar a ter na mão; continuar a ter em uma posição ou condição</td><td>manter preso</td><td>Segure o cabo.</td></tr>
+<tr><td>HOLE</td><td>n</td><td>FURO</td><td>espaço vazio em um objeto sólido</td><td>orifício; buraco</td><td>Limpe o furo.</td></tr>
+<tr><td>HORIZONTAL</td><td>adj</td><td>HORIZONTAL</td><td>paralelo ao horizonte ou a uma linha de base</td><td></td><td>Role a tabela na direção horizontal para ver as outras colunas.</td></tr>
+<tr><td>HORIZONTALLY</td><td>adv</td><td>HORIZONTALMENTE</td><td>na posição horizontal</td><td>na horizontal</td><td>Coloque a unidade horizontalmente.</td></tr>
+<tr><td>HOT</td><td>adj</td><td>QUENTE</td><td>com temperatura alta</td><td>aquecido</td><td>Não toque no tubo quente.</td></tr>
+<tr><td>HOW</td><td>adv</td><td>COMO</td><td>de que modo</td><td>de que modo</td><td>Este capítulo mostra como remover a bomba.</td></tr>
+<tr><td>HYDRAULIC</td><td>adj</td><td>HIDRÁULICO</td><td>relativo a líquido sob pressão, ou que funciona com ele</td><td></td><td>Desligue a bomba hidráulica.</td></tr>
+<tr><td>HYDRAULICALLY</td><td>adv</td><td>HIDRAULICAMENTE</td><td>por meio de energia hidráulica</td><td></td><td>O trem funciona hidraulicamente.</td></tr>
+<tr><td>IDENTIFICATION</td><td>n</td><td>IDENTIFICAÇÃO</td><td>algo que identifica um objeto</td><td></td><td>Leia a identificação na placa.</td></tr>
+<tr><td>IDENTIFY</td><td>v</td><td>IDENTIFICAR</td><td>dar a um item um código ou uma marca que o identifica; saber ou mostrar qual é um item</td><td>reconhecer</td><td>Identifique o processo que usa mais memória.</td></tr>
+<tr><td>IF</td><td>conj</td><td>SE</td><td>na condição de que; no caso de</td><td>caso; mesmo que</td><td>Se o teste falhar, não execute o deploy.</td></tr>
+<tr><td>IGNORE</td><td>v</td><td>IGNORAR</td><td>não pensar em algo; não fazer nada sobre algo</td><td></td><td>O linter ignora o texto dentro de um bloco de código.</td></tr>
+<tr><td>ILLUMINATE</td><td>v</td><td>ILUMINAR</td><td>tornar algo visível com uma fonte de luz externa</td><td>clarear</td><td>Ilumine a área com uma lanterna.</td></tr>
+<tr><td>IMMEDIATELY</td><td>adv</td><td>IMEDIATAMENTE</td><td>sem intervalo de tempo ou de espaço</td><td></td><td>Revogue a chave imediatamente.</td></tr>
+<tr><td>IMPORTANT</td><td>adj</td><td>IMPORTANTE</td><td>que tem um efeito significativo</td><td>crucial; fundamental; pertinente; relevante</td><td>Leia as informações importantes antes de começar.</td></tr>
+<tr><td>IN</td><td>adv</td><td>PARA DENTRO</td><td>para dentro de um lugar ou de uma posição</td><td>adentro</td><td>Empurre o pino para dentro.</td></tr>
+<tr><td>IN</td><td>prep</td><td>EM</td><td>indica lugar, posição, condição ou tempo</td><td>a nível de; em nível de</td><td>Salve o arquivo em `/etc/app`.</td></tr>
+<tr><td>IN FRONT OF</td><td>prep</td><td>NA FRENTE DE</td><td>em uma posição adiante de</td><td>diante de</td><td>Não fique na frente da entrada de ar.</td></tr>
+<tr><td>IN PROGRESS</td><td>adv</td><td>EM ANDAMENTO</td><td>que está acontecendo</td><td></td><td>O deploy está em andamento. Aguarde o fim do deploy.</td></tr>
+<tr><td>INBOARD</td><td>adj</td><td>INTERNO AO EIXO</td><td>mais perto do eixo longitudinal</td><td></td><td>Remova o painel interno ao eixo.</td></tr>
+<tr><td>INBOARD</td><td>adv</td><td>EM DIREÇÃO AO EIXO</td><td>para uma posição mais perto do eixo longitudinal</td><td></td><td>Mova o carrinho em direção ao eixo.</td></tr>
+<tr><td>INBOARD OF</td><td>prep</td><td>MAIS PRÓXIMO DO EIXO QUE</td><td>em uma posição mais perto do eixo longitudinal que outro item</td><td></td><td>A antena está mais próxima do eixo que o motor.</td></tr>
+<tr><td>INCIDENT</td><td>n</td><td>INCIDENTE</td><td>acontecimento importante que pode causar dano ou ter resultado perigoso</td><td></td><td>Registre o incidente.</td></tr>
+<tr><td>INCLUDE</td><td>v</td><td>INCLUIR</td><td>tornar parte de algo, ou ser parte de algo</td><td>abranger; englobar</td><td>O kit inclui 2 juntas.</td></tr>
+<tr><td>INCORRECT</td><td>adj</td><td>INCORRETO</td><td>que não está correto</td><td>errado</td><td>A senha está incorreta.</td></tr>
+<tr><td>INCORRECTLY</td><td>adv</td><td>INCORRETAMENTE</td><td>de modo incorreto</td><td>erradamente</td><td>Se você instalar a peça incorretamente, ela pode falhar.</td></tr>
+<tr><td>INCREASE</td><td>v</td><td>AUMENTAR</td><td>ficar ou fazer ficar maior ou mais alto em valor</td><td></td><td>Aumente o limite de memória para 2 GB.</td></tr>
+<tr><td>INCREMENT</td><td>n</td><td>INCREMENTO</td><td>uma de uma sequência de operações regulares, feitas uma depois da outra, para aumentar ou diminuir um valor ajustável</td><td></td><td>Gire o ajustador em incrementos de 1 estalo.</td></tr>
+<tr><td>INDEPENDENTLY</td><td>adv</td><td>INDEPENDENTEMENTE</td><td>sem relação com outro item</td><td>separadamente</td><td>Os 2 sistemas funcionam independentemente.</td></tr>
+<tr><td>INDICATION</td><td>n</td><td>INDICAÇÃO</td><td>algo que é mostrado</td><td></td><td>Leia a indicação no instrumento.</td></tr>
+<tr><td>INFLATE</td><td>v</td><td>INFLAR</td><td>ficar ou fazer ficar maior por pressão de um gás</td><td>encher de ar</td><td>Infle o pneu até 8 bar.</td></tr>
+<tr><td>INFORMATION</td><td>n</td><td>INFORMAÇÃO</td><td>dados coletados e disponíveis para uma função especificada</td><td></td><td>Esta seção tem informações sobre limites de uso.</td></tr>
+<tr><td>INITIAL</td><td>adj</td><td>INICIAL</td><td>relativo ao início</td><td></td><td>Altere a senha inicial no primeiro login.</td></tr>
+<tr><td>INITIALLY</td><td>adv</td><td>INICIALMENTE</td><td>no início</td><td></td><td>Inicialmente, aperte os parafusos com a mão.</td></tr>
+<tr><td>INJURY</td><td>n</td><td>FERIMENTO</td><td>dano a uma pessoa</td><td>lesão</td><td>O material pode causar ferimentos.</td></tr>
+<tr><td>INNER</td><td>adj</td><td>INTERIOR</td><td>mais perto do centro de um objeto</td><td></td><td>Remova o anel interior.</td></tr>
+<tr><td>INPUT</td><td>n</td><td>ENTRADA</td><td>dados, energia ou potência que entram em um equipamento ou sistema</td><td></td><td>O script valida cada entrada. / A entrada da etapa 2 é o pedido aprovado.</td></tr>
+<tr><td>INSPECTION</td><td>n</td><td>REVISÃO</td><td>procedimento que compara um objeto com o seu padrão</td><td></td><td>A revisão do código é obrigatória.</td></tr>
+<tr><td>INSTALL</td><td>v</td><td>INSTALAR</td><td>fixar um item em outro item ou dentro dele</td><td></td><td>Instale o agente de monitoramento.</td></tr>
+<tr><td>INSTALLATION</td><td>n</td><td>INSTALAÇÃO</td><td>procedimento que instala um item</td><td></td><td>A instalação precisa de acesso à internet.</td></tr>
+<tr><td>INSTRUCTION</td><td>n</td><td>INSTRUÇÃO</td><td>ordem que você precisa obedecer</td><td></td><td>Siga as instruções do arquivo `README.md`.</td></tr>
+<tr><td>INSTRUMENT</td><td>n</td><td>INSTRUMENTO</td><td>item que mede ou mostra um valor</td><td></td><td>Leia o valor no instrumento.</td></tr>
+<tr><td>INSULATION</td><td>n</td><td>ISOLAMENTO</td><td>material que ajuda a impedir a passagem de energia, por exemplo calor ou eletricidade</td><td></td><td>Revise o isolamento do cabo.</td></tr>
+<tr><td>INTENSITY</td><td>n</td><td>INTENSIDADE</td><td>quantidade de força ou de energia</td><td></td><td>Ajuste a intensidade da luz.</td></tr>
+<tr><td>INTERCHANGE</td><td>v</td><td>INTERCAMBIAR</td><td>colocar ou usar cada um de 2 itens no lugar do outro, sem alterar a função</td><td>permutar</td><td>Não intercambie as 2 válvulas.</td></tr>
+<tr><td>INTERCHANGEABLE</td><td>adj</td><td>INTERCAMBIÁVEL</td><td>que você pode intercambiar</td><td>permutável</td><td>As 2 bombas são intercambiáveis.</td></tr>
+<tr><td>INTERFACE</td><td>n</td><td>INTERFACE</td><td>conexão entre 2 sistemas ou componentes</td><td></td><td>Revise a interface entre os 2 sistemas.</td></tr>
+<tr><td>INTERMITTENT</td><td>adj</td><td>INTERMITENTE</td><td>que para e começa de novo; não contínuo</td><td>descontínuo</td><td>O sinal é intermitente.</td></tr>
+<tr><td>INTERMITTENTLY</td><td>adv</td><td>INTERMITENTEMENTE</td><td>de modo intermitente</td><td>de forma descontínua</td><td>A luz acende intermitentemente.</td></tr>
+<tr><td>INTERNAL</td><td>adj</td><td>INTERNO</td><td>no lado de dentro ou no espaço interno</td><td></td><td>Use o servidor DNS interno.</td></tr>
+<tr><td>INTERNALLY</td><td>adv</td><td>INTERNAMENTE</td><td>no lado de dentro ou no espaço interno</td><td>por dentro</td><td>Limpe o tubo internamente.</td></tr>
+<tr><td>INTERVAL</td><td>n</td><td>INTERVALO</td><td>distância ou intervalo entre 2 pontos no espaço ou no tempo</td><td></td><td>Defina um intervalo de 30 s entre as tentativas.</td></tr>
+<tr><td>INTO</td><td>prep</td><td>PARA DENTRO DE</td><td>movimento para dentro de algo, com acesso a ele; indica uma mudança de condição</td><td>adentro de</td><td>Coloque a peça para dentro da caixa.</td></tr>
+<tr><td>INVESTIGATION</td><td>n</td><td>INVESTIGAÇÃO</td><td>pesquisa oficial e exata</td><td>apuração; inquérito</td><td>A investigação do incidente está em andamento.</td></tr>
+<tr><td>IRREGULAR</td><td>adj</td><td>IRREGULAR</td><td>que não é regular</td><td>desigual</td><td>A superfície é irregular.</td></tr>
+<tr><td>IRREGULARLY</td><td>adv</td><td>IRREGULARMENTE</td><td>de modo irregular</td><td>de forma desigual</td><td>O motor funciona irregularmente.</td></tr>
+<tr><td>ISOLATE</td><td>v</td><td>ISOLAR</td><td>impedir o fornecimento ou a conexão a um sistema</td><td></td><td>Isole o circuito antes do trabalho.</td></tr>
+<tr><td>IT</td><td>pron</td><td>ELE</td><td>refere-se a um item que o texto mencionou antes</td><td></td><td>Remova o filtro e limpe ele.</td></tr>
+<tr><td>ITEM</td><td>n</td><td>ITEM</td><td>algo determinado ou especificado</td><td>coisa</td><td>Escolha um item da lista.</td></tr>
+<tr><td>ITS</td><td>adj</td><td>DELE</td><td>que pertence a um item</td><td></td><td>Remova a bomba e a tampa dela.</td></tr>
+<tr><td>JOINT</td><td>n</td><td>JUNTA</td><td>área em que 2 superfícies ou 2 bordas se tocam ou estão fixadas</td><td>junção; emenda</td><td>Revise a junta para encontrar trincas.</td></tr>
+<tr><td>KEEP</td><td>v</td><td>MANTER</td><td>continuar a ter ou a segurar</td><td>deixar</td><td>Mantenha o servidor ligado durante a cópia.</td></tr>
+<tr><td>KILL</td><td>v</td><td>MATAR</td><td>causar a morte</td><td></td><td>Esta tensão pode matar.</td></tr>
+<tr><td>KNOW</td><td>v</td><td>SABER</td><td>ter certeza de uma informação; ter os dados prontos para usar</td><td>descobrir</td><td>Para saber a versão, execute `app --version`.</td></tr>
+<tr><td>LAMINATED</td><td>adj</td><td>LAMINADO</td><td>feito de camadas coladas</td><td></td><td>O vidro é laminado.</td></tr>
+<tr><td>LAMINATION</td><td>n</td><td>LAMINAÇÃO</td><td>camadas de 1 ou mais materiais coladas entre si</td><td></td><td>Revise a laminação para encontrar separação.</td></tr>
+<tr><td>LARGE</td><td>adj</td><td>GRANDE</td><td>maior que a média em dimensão, quantidade ou capacidade</td><td></td><td>Um arquivo grande, com mais de 10 GB, demora mais de 1 h para copiar.</td></tr>
+<tr><td>LAST</td><td>adj</td><td>ÚLTIMO</td><td>que vem no fim</td><td></td><td>Desfaça a última alteração.</td></tr>
+<tr><td>LAST</td><td>adv</td><td>POR ÚLTIMO</td><td>depois de outras pessoas ou outros itens</td><td>finalmente; enfim</td><td>Por último, feche a tampa.</td></tr>
+<tr><td>LATCH</td><td>v</td><td>TRANCAR</td><td>prender algo em uma posição com um trinco</td><td></td><td>Tranque a porta com o trinco.</td></tr>
+<tr><td>LATERAL</td><td>adj</td><td>LATERAL</td><td>relativo ao lado ou que está no lado</td><td></td><td>Remova o painel lateral.</td></tr>
+<tr><td>LATERALLY</td><td>adv</td><td>LATERALMENTE</td><td>em uma direção lateral</td><td></td><td>Mova a peça lateralmente.</td></tr>
+<tr><td>LAYER</td><td>n</td><td>CAMADA</td><td>material aplicado sobre uma superfície, ou colocado sobre ou embaixo de outro material</td><td></td><td>A camada de cache responde a 80% das requisições.</td></tr>
+<tr><td>LEAK</td><td>n</td><td>VAZAMENTO</td><td>trinca, fresta ou furo que deixa um fluido ou a luz entrar ou sair</td><td>fuga</td><td>Revise a conexão para encontrar vazamentos.</td></tr>
+<tr><td>LEAKAGE</td><td>n</td><td>QUANTIDADE VAZADA</td><td>quantidade de material que passa por um vazamento</td><td></td><td>Meça a quantidade vazada em 1 min.</td></tr>
+<tr><td>LEFT</td><td>adj</td><td>ESQUERDO</td><td>no lado oeste quando você olha para o norte</td><td></td><td>O menu está no lado esquerdo da tela.</td></tr>
+<tr><td>LENGTH</td><td>n</td><td>COMPRIMENTO</td><td>distância de uma extremidade à outra; a maior dimensão de um objeto</td><td></td><td>Meça o comprimento do cabo.</td></tr>
+<tr><td>LESS</td><td>adj</td><td>MENOR</td><td>de dimensão, valor, quantidade, volume ou número menor</td><td></td><td>Use um valor menor que 1000.</td></tr>
+<tr><td>LET</td><td>v</td><td>PERMITIR</td><td>dar a oportunidade de</td><td>deixar; possibilitar; propiciar; viabilizar</td><td>A regra permite tráfego na porta 443.</td></tr>
+<tr><td>LEVEL</td><td>adj</td><td>NIVELADO</td><td>horizontal em relação a uma referência conhecida</td><td>aprumado</td><td>Verifique se a plataforma está nivelada.</td></tr>
+<tr><td>LEVEL</td><td>n</td><td>NÍVEL</td><td>linha, plano, superfície ou condição horizontal</td><td></td><td>Defina o nível de log como `INFO`.</td></tr>
+<tr><td>LIFE</td><td>n</td><td>VALIDADE</td><td>tempo durante o qual você pode usar um item</td><td></td><td>A validade do certificado é de 90 dias.</td></tr>
+<tr><td>LIFT</td><td>v</td><td>LEVANTAR</td><td>mover algo para cima</td><td>erguer; içar</td><td>Levante a tampa.</td></tr>
+<tr><td>LIGHT</td><td>adj</td><td>LEVE</td><td>que tem massa, peso ou força pequena</td><td></td><td>Use uma ferramenta leve.</td></tr>
+<tr><td>LIGHTING</td><td>n</td><td>ILUMINAÇÃO</td><td>o que dá luz a um lugar</td><td></td><td>Ligue a iluminação da cabine.</td></tr>
+<tr><td>LIGHTLY</td><td>adv</td><td>LEVEMENTE</td><td>de modo leve</td><td>ligeiramente</td><td>Bata levemente na peça.</td></tr>
+<tr><td>LIMIT</td><td>n</td><td>LIMITE</td><td>quantidade, número, tempo ou valor máximo ou mínimo especificado</td><td></td><td>O limite é de 100 requisições por minuto.</td></tr>
+<tr><td>LINEAR</td><td>adj</td><td>LINEAR</td><td>em linha reta</td><td>retilíneo</td><td>O movimento é linear.</td></tr>
+<tr><td>LINEARLY</td><td>adv</td><td>LINEARMENTE</td><td>em linha reta</td><td></td><td>A haste move linearmente.</td></tr>
+<tr><td>LIQUID</td><td>adj</td><td>LÍQUIDO</td><td>que tem as propriedades de um líquido</td><td></td><td>Use sabão líquido.</td></tr>
+<tr><td>LIQUID</td><td>n</td><td>LÍQUIDO</td><td>material que não é gás nem sólido</td><td></td><td>Não derrame o líquido.</td></tr>
+<tr><td>LISTEN</td><td>v</td><td>ESCUTAR</td><td>usar os ouvidos para ouvir ou para encontrar algo</td><td></td><td>Escute para encontrar vazamentos de ar.</td></tr>
+<tr><td>LIVE</td><td>adj</td><td>CARREGADO COM EXPLOSIVO</td><td>que contém material explosivo</td><td></td><td>Não toque no cartucho carregado com explosivo.</td></tr>
+<tr><td>LOCAL</td><td>adj</td><td>LOCAL</td><td>aplicável a um lugar ou a uma posição</td><td></td><td>Faça o teste no ambiente local.</td></tr>
+<tr><td>LOCALLY</td><td>adv</td><td>LOCALMENTE</td><td>em um lugar ou uma posição específica</td><td></td><td>A peça foi fabricada localmente.</td></tr>
+<tr><td>LOCATION</td><td>n</td><td>LUGAR</td><td>lugar ou ponto que você pode encontrar</td><td></td><td>Mantenha o backup em um lugar seguro.</td></tr>
+<tr><td>LOCK</td><td>v</td><td>TRAVAR</td><td>fixar algo ou prender algo em uma posição com um dispositivo de travamento</td><td></td><td>Trave o pino com o contrapino.</td></tr>
+<tr><td>LONG</td><td>adj</td><td>LONGO</td><td>que tem um comprimento ou uma duração especificada ou grande</td><td></td><td>Divida as frases longas.</td></tr>
+<tr><td>LONGITUDINAL</td><td>adj</td><td>LONGITUDINAL</td><td>relativo ao eixo longitudinal</td><td></td><td>Meça o movimento longitudinal.</td></tr>
+<tr><td>LONGITUDINALLY</td><td>adv</td><td>LONGITUDINALMENTE</td><td>na direção do eixo longitudinal</td><td></td><td>Mova a peça longitudinalmente.</td></tr>
+<tr><td>LOOK</td><td>v</td><td>PROCURAR</td><td>usar os olhos para ver ou para encontrar algo</td><td>buscar; pesquisar</td><td>Procure a mensagem &quot;timeout&quot; no log.</td></tr>
+<tr><td>LOOP</td><td>n</td><td>LAÇO</td><td>forma circular feita em um material flexível</td><td>alça</td><td>Faça um laço no cabo.</td></tr>
+<tr><td>LOOSE</td><td>adj</td><td>SOLTO</td><td>que está em um lugar sem estar fixado; que não está apertado</td><td>frouxo; folgado</td><td>Aperte os parafusos soltos.</td></tr>
+<tr><td>LOOSELY</td><td>adv</td><td>FROUXAMENTE</td><td>sem apertar</td><td></td><td>Instale os parafusos frouxamente.</td></tr>
+<tr><td>LOOSEN</td><td>v</td><td>AFROUXAR</td><td>fazer algo ficar menos apertado</td><td>desapertar</td><td>Afrouxe a porca.</td></tr>
+<tr><td>LOW</td><td>adj</td><td>BAIXO</td><td>que tem valor pequeno</td><td></td><td>O espaço livre em disco está baixo: 5%.</td></tr>
+<tr><td>LOWER</td><td>v</td><td>ABAIXAR</td><td>mover algo para baixo</td><td></td><td>Abaixe o trem de pouso.</td></tr>
+<tr><td>LUBRICATE</td><td>v</td><td>LUBRIFICAR</td><td>aplicar lubrificante</td><td>engraxar; untar</td><td>Lubrifique o rolamento.</td></tr>
+<tr><td>MAGNETIC</td><td>adj</td><td>MAGNÉTICO</td><td>relativo às propriedades de um ímã</td><td></td><td>Use uma ferramenta não magnética.</td></tr>
+<tr><td>MAGNETICALLY</td><td>adv</td><td>MAGNETICAMENTE</td><td>por meio de um ímã</td><td></td><td>A trava funciona magneticamente.</td></tr>
+<tr><td>MAINTENANCE</td><td>n</td><td>MANUTENÇÃO</td><td>serviço ou reparo de algo para manter algo em condição de uso</td><td></td><td>Ative o modo de manutenção antes da migração.</td></tr>
+<tr><td>MAKE</td><td>v</td><td>CRIAR</td><td>fabricar; fazer acontecer; fazer ficar</td><td>elaborar; estabelecer</td><td>Crie um usuário para o serviço.</td></tr>
+<tr><td>MAKE SURE</td><td>v</td><td>VERIFICAR</td><td>verificar e fazer os passos necessários</td><td>assegurar; atentar; averiguar; certificar-se; checar; conferir; constatar; examinar; garantir; inspecionar</td><td>Verifique se a porta 443 está aberta.</td></tr>
+<tr><td>MALFUNCTION</td><td>n</td><td>FALHA</td><td>operação incorreta</td><td>pane</td><td>Uma falha no disco parou o banco de dados.</td></tr>
+<tr><td>MANDATORY</td><td>adj</td><td>OBRIGATÓRIO</td><td>que você precisa fazer, usar ou obedecer</td><td>obrigatoriamente</td><td>O campo **E-mail** é obrigatório.</td></tr>
+<tr><td>MANUAL</td><td>adj</td><td>MANUAL</td><td>operado com as mãos</td><td>à mão</td><td>A aprovação é manual.</td></tr>
+<tr><td>MANUAL</td><td>n</td><td>MANUAL</td><td>publicação com dados sobre um assunto específico</td><td>apostila</td><td>Consulte o manual de manutenção.</td></tr>
+<tr><td>MANUALLY</td><td>adv</td><td>MANUALMENTE</td><td>com as mãos</td><td>à mão</td><td>Execute o script manualmente.</td></tr>
+<tr><td>MANY</td><td>adj</td><td>MUITOS</td><td>em número grande</td><td>numerosos; diversos</td><td>Muitos parafusos estão soltos.</td></tr>
+<tr><td>MARK</td><td>n</td><td>MARCA</td><td>algo feito para mostrar uma identificação, um lugar ou uma condição</td><td></td><td>Alinhe as marcas.</td></tr>
+<tr><td>MASS</td><td>n</td><td>MASSA</td><td>quantidade de matéria de um objeto, relacionada ao seu peso</td><td></td><td>Calcule a massa da carga.</td></tr>
+<tr><td>MATERIAL</td><td>n</td><td>MATERIAL</td><td>substância de que um item é feito; item usado para uma tarefa</td><td></td><td>Envie o material do treinamento aos participantes.</td></tr>
+<tr><td>MATING</td><td>adj</td><td>DE ENCAIXE</td><td>feito para tocar outra peça</td><td></td><td>Limpe a superfície de encaixe.</td></tr>
+<tr><td>MATT (or MATTE)</td><td>adj</td><td>FOSCO</td><td>sem brilho</td><td>mate</td><td>Aplique uma tinta fosca.</td></tr>
+<tr><td>MAXIMUM</td><td>adj</td><td>MÁXIMO</td><td>relativo à maior dimensão, quantidade, número ou valor</td><td></td><td>O tamanho máximo do arquivo é 10 MB.</td></tr>
+<tr><td>MAXIMUM</td><td>n</td><td>PICO</td><td>a maior dimensão, quantidade, número ou valor</td><td></td><td>O pico de tráfego é de 3 000 requisições por segundo, às 20:00 UTC-03:00.</td></tr>
+<tr><td>MEASURE</td><td>v</td><td>MEDIR</td><td>obter a dimensão, a capacidade ou a quantidade de algo</td><td></td><td>Meça o tempo de resposta da API.</td></tr>
+<tr><td>MECHANICAL</td><td>adj</td><td>MECÂNICO</td><td>relativo a um mecanismo ou operado com ele</td><td></td><td>Faça um teste mecânico.</td></tr>
+<tr><td>MECHANICALLY</td><td>adv</td><td>MECANICAMENTE</td><td>de modo mecânico</td><td></td><td>Trave a porta mecanicamente.</td></tr>
+<tr><td>MECHANISM</td><td>n</td><td>MECANISMO</td><td>conjunto de peças mecânicas feitas para operar juntas</td><td></td><td>Lubrifique o mecanismo.</td></tr>
+<tr><td>MEDICAL</td><td>adj</td><td>MÉDICO</td><td>relativo à medicina</td><td>clínico</td><td>Se a pele queimar, obtenha ajuda médica.</td></tr>
+<tr><td>MELT</td><td>v</td><td>DERRETER</td><td>mudar ou fazer mudar de sólido para líquido por causa do calor</td><td></td><td>O calor derrete a vedação.</td></tr>
+<tr><td>METHOD</td><td>n</td><td>MÉTODO</td><td>tipo especial de procedimento usado para obter um resultado especificado</td><td></td><td>Use o método aprovado.</td></tr>
+<tr><td>MIDDLE</td><td>adj</td><td>DO MEIO</td><td>em um ponto entre 2 outros pontos</td><td>intermediário</td><td>Remova o parafuso do meio.</td></tr>
+<tr><td>MIDDLE</td><td>n</td><td>MEIO</td><td>ponto que está no centro ou perto dele</td><td></td><td>Não escreva uma nota no meio de um passo.</td></tr>
+<tr><td>MINIMUM</td><td>adj</td><td>MÍNIMO</td><td>relativo à menor dimensão, quantidade, número ou valor</td><td></td><td>O valor mínimo é 1.</td></tr>
+<tr><td>MINIMUM</td><td>n</td><td>MÍNIMO</td><td>a menor dimensão, quantidade, número ou valor</td><td></td><td>Mantenha a pressão no mínimo.</td></tr>
+<tr><td>MINUS</td><td>prep</td><td>MENOS</td><td>com a subtração de</td><td>subtraído de</td><td>10 menos 2 é 8.</td></tr>
+<tr><td>MISSING</td><td>adj</td><td>AUSENTE</td><td>que não está no lugar</td><td></td><td>O campo `email` está ausente na resposta da API.</td></tr>
+<tr><td>MIX</td><td>v</td><td>MISTURAR</td><td>juntar 2 ou mais materiais para eles ficarem 1 só; ficar junto assim</td><td>mesclar</td><td>Misture os 2 componentes.</td></tr>
+<tr><td>MIXTURE</td><td>n</td><td>MISTURA</td><td>resultado que você obtém quando mistura materiais</td><td></td><td>Aplique a mistura na superfície.</td></tr>
+<tr><td>MOBILE</td><td>adj</td><td>MÓVEL</td><td>feito para se mover com facilidade</td><td>portátil</td><td>Conecte a unidade móvel de energia.</td></tr>
+<tr><td>MODE</td><td>n</td><td>MODO</td><td>condição especial de operação</td><td></td><td>O agente tem 2 modos: local e remoto.</td></tr>
+<tr><td>MODERATE</td><td>adj</td><td>MODERADO</td><td>entre valores baixos e altos</td><td></td><td>Aplique uma carga moderada.</td></tr>
+<tr><td>MODERATELY</td><td>adv</td><td>MODERADAMENTE</td><td>de modo moderado</td><td>com moderação</td><td>A superfície está moderadamente seca.</td></tr>
+<tr><td>MOIST</td><td>adj</td><td>ÚMIDO</td><td>moderadamente molhado</td><td></td><td>Limpe o painel com um pano úmido.</td></tr>
+<tr><td>MOMENTARILY</td><td>adv</td><td>MOMENTANEAMENTE</td><td>por um tempo curto</td><td>por um instante</td><td>Pare a bomba momentaneamente.</td></tr>
+<tr><td>MONITOR</td><td>v</td><td>MONITORAR</td><td>fazer uma verificação em algo durante um período para saber se há uma alteração</td><td>acompanhar</td><td>Monitore o consumo de CPU por 10 min.</td></tr>
+<tr><td>MOOR</td><td>v</td><td>AMARRAR</td><td>prender algo em uma posição com cordas e cabos</td><td>atracar</td><td>Amarre o barco ao cais.</td></tr>
+<tr><td>MORE</td><td>adj</td><td>MAIS</td><td>uma quantidade maior de</td><td></td><td>Adicione mais óleo.</td></tr>
+<tr><td>MORE</td><td>adv</td><td>MAIS</td><td>em um grau maior</td><td></td><td>Adicione mais memória ao nó.</td></tr>
+<tr><td>MOST</td><td>adj</td><td>A MAIOR PARTE DE</td><td>a quantidade maior de</td><td>a maioria de</td><td>A maior parte dos parafusos está solta.</td></tr>
+<tr><td>MOST</td><td>adv</td><td>O MAIS</td><td>no grau maior</td><td>maximamente</td><td>Este é o ponto mais quente.</td></tr>
+<tr><td>MOVABLE</td><td>adj</td><td>DESLOCÁVEL</td><td>que pode se mover quando necessário</td><td></td><td>O painel é deslocável.</td></tr>
+<tr><td>MOVE</td><td>v</td><td>MOVER</td><td>mudar ou fazer mudar de posição ou de lugar</td><td>jogar; levar; mudar</td><td>Mova o log para `/var/archive`.</td></tr>
+<tr><td>MOVEMENT</td><td>n</td><td>MOVIMENTO</td><td>mudança de posição ou de lugar</td><td>deslocamento</td><td>Monitore o movimento da alavanca.</td></tr>
+<tr><td>MUCH</td><td>adj</td><td>MUITO</td><td>de dimensão, valor, quantidade ou volume relativamente grande</td><td></td><td>Não aplique muita força.</td></tr>
+<tr><td>MUCH</td><td>adv</td><td>BASTANTE</td><td>em um grau ou uma extensão grande</td><td>demasiadamente</td><td>A pressão aumenta bastante.</td></tr>
+<tr><td>MULTIPLY</td><td>v</td><td>MULTIPLICAR</td><td>fazer a operação de multiplicação para obter um resultado</td><td></td><td>Para obter a memória total, multiplique por 8 GiB o número dos nós do cluster.</td></tr>
+<tr><td>MUST</td><td>v</td><td>DEVER</td><td>verbo auxiliar que indica obrigação</td><td>exigir; necessariamente; obrigar; obrigatoriamente</td><td>A senha deve ter 12 caracteres ou mais.</td></tr>
+<tr><td>NAME</td><td>n</td><td>NOME</td><td>identificação que você dá a uma pessoa ou a um objeto</td><td></td><td>Digite o nome do bucket.</td></tr>
+<tr><td>NEAR</td><td>adj</td><td>PERTO</td><td>a uma distância relativamente curta</td><td></td><td>Use a saída mais perto.</td></tr>
+<tr><td>NEAR</td><td>prep</td><td>PERTO DE</td><td>perto no espaço ou na condição</td><td></td><td>O consumo de disco está perto do limite: 88%, com o limite de 90%.</td></tr>
+<tr><td>NECESSARY</td><td>adj</td><td>NECESSÁRIO</td><td>que precisa existir ou acontecer</td><td>crucial; essencial; fundamental; imprescindível</td><td>Instale as dependências necessárias.</td></tr>
+<tr><td>NEUTRAL</td><td>adj</td><td>NEUTRO</td><td>que não tem efeito; que não é ácido nem alcalino</td><td></td><td>Coloque a alavanca na posição neutra.</td></tr>
+<tr><td>NEW</td><td>adj</td><td>NOVO</td><td>que não foi usado antes</td><td></td><td>Crie um token novo. / O Python 3.12 é mais novo que o Python 3.9.</td></tr>
+<tr><td>NEXT</td><td>adj</td><td>PRÓXIMO</td><td>o primeiro que vem imediatamente depois no tempo, no lugar ou na sequência</td><td>posterior; seguinte</td><td>Vá para o próximo passo.</td></tr>
+<tr><td>NO</td><td>adj</td><td>NENHUM</td><td>nem um</td><td>nem um</td><td>Não existe nenhum vazamento.</td></tr>
+<tr><td>NO</td><td>adv</td><td>NÃO</td><td>palavra que dá a resposta negativa a uma pergunta</td><td></td><td>A luz acende? Não.</td></tr>
+<tr><td>NOISE</td><td>n</td><td>RUÍDO</td><td>som indesejado</td><td>barulho</td><td>Se você ouvir um ruído, pare o motor.</td></tr>
+<tr><td>NONE</td><td>pron</td><td>NENHUM</td><td>nem um item; nem uma pessoa</td><td></td><td>Nenhum teste falhou.</td></tr>
+<tr><td>NOSE</td><td>n</td><td>PONTA</td><td>extremidade da frente; parte que se projeta</td><td>bico; nariz</td><td>Revise a ponta da sonda.</td></tr>
+<tr><td>NOT</td><td>adv</td><td>NÃO</td><td>indica negação</td><td>genérico; invisível; omitir</td><td>Não desligue o servidor.</td></tr>
+<tr><td>NOTCH</td><td>n</td><td>ENTALHE</td><td>área com forma de V</td><td></td><td>Alinhe o entalhe com o pino.</td></tr>
+<tr><td>NUMBER</td><td>n</td><td>NÚMERO</td><td>símbolo ou palavra que indica uma quantidade; número que identifica um item</td><td></td><td>Informe o número da versão.</td></tr>
+<tr><td>OBEY</td><td>v</td><td>SEGUIR</td><td>fazer o que os procedimentos ou as instruções mandam</td><td>atender</td><td>Siga as instruções na tela.</td></tr>
+<tr><td>OBJECT</td><td>n</td><td>OBJETO</td><td>algo que você pode ver ou tocar</td><td>coisa</td><td>Remova os objetos soltos.</td></tr>
+<tr><td>OCCUR</td><td>v</td><td>ACONTECER</td><td>ser encontrado ou acontecer; começar a existir</td><td>ocorrer</td><td>O erro acontece apenas no ambiente de produção.</td></tr>
+<tr><td>OF</td><td>prep</td><td>DE</td><td>indica origem, posse, conteúdo ou parte</td><td></td><td>Copie o arquivo do servidor de origem.</td></tr>
+<tr><td>OFF</td><td>adj</td><td>DESLIGADO</td><td>que não está em operação</td><td>inoperante</td><td>Verifique se a bomba está desligada.</td></tr>
+<tr><td>OFF</td><td>adv</td><td>FORA DE OPERAÇÃO</td><td>não em operação; não em contato</td><td></td><td>Coloque o interruptor fora de operação.</td></tr>
+<tr><td>OFF</td><td>prep</td><td>FORA DO CONTATO COM</td><td>sem contato com</td><td>afastado de</td><td>Mantenha a ferramenta fora do contato com o painel.</td></tr>
+<tr><td>ON</td><td>adj</td><td>LIGADO</td><td>em operação</td><td>em funcionamento</td><td>Verifique se as baterias estão ligadas.</td></tr>
+<tr><td>ON</td><td>adv</td><td>EM OPERAÇÃO</td><td>em operação; em contato</td><td></td><td>Verifique se a luz de aviso fica em operação.</td></tr>
+<tr><td>ON</td><td>prep</td><td>EM CIMA DE</td><td>indica contato, apoio ou direção em uma superfície</td><td>por cima de</td><td>Coloque as peças em cima do suporte.</td></tr>
+<tr><td>ONE</td><td>pron</td><td>UM</td><td>refere-se a 1 pessoa ou a 1 objeto</td><td></td><td>Se a etiqueta não estiver lá, cole uma nova.</td></tr>
+<tr><td>ONLY</td><td>adj</td><td>ÚNICO</td><td>nada mais e nada diferente</td><td></td><td>Cada pedido tem um ID único.</td></tr>
+<tr><td>ONLY</td><td>adv</td><td>APENAS</td><td>exclusivamente</td><td>exclusivamente; somente; só; unicamente</td><td>Apenas administradores podem excluir projetos.</td></tr>
+<tr><td>ONTO</td><td>prep</td><td>PARA CIMA DE</td><td>para uma posição em cima de</td><td>para sobre</td><td>Mova a bomba para cima dos suportes.</td></tr>
+<tr><td>OPEN</td><td>adj</td><td>ABERTO</td><td>que deixa algo entrar ou sair</td><td></td><td>Verifique se a porta 443 está aberta.</td></tr>
+<tr><td>OPEN</td><td>v</td><td>ABRIR</td><td>mover ou fazer mover da posição fechada</td><td></td><td>Abra o arquivo `config.yaml`.</td></tr>
+<tr><td>OPENING</td><td>n</td><td>ABERTURA</td><td>abertura ou furo em uma superfície</td><td>vão</td><td>Cubra a abertura.</td></tr>
+<tr><td>OPERATE</td><td>v</td><td>FUNCIONAR</td><td>pôr, manter ou estar em ação</td><td></td><td>O backup funciona corretamente.</td></tr>
+<tr><td>OPERATION</td><td>n</td><td>OPERAÇÃO</td><td>o que acontece quando algo opera ou é operado</td><td></td><td>A operação de cópia demora 10 min.</td></tr>
+<tr><td>OPPOSITE</td><td>adj</td><td>OPOSTO</td><td>na outra direção; do outro lado</td><td>contrário</td><td>Gire o eixo na direção oposta.</td></tr>
+<tr><td>OPPOSITE</td><td>prep</td><td>EM FRENTE A</td><td>do outro lado de, de frente para</td><td>defronte de</td><td>A válvula fica em frente ao filtro.</td></tr>
+<tr><td>OPTIONAL</td><td>adj</td><td>OPCIONAL</td><td>que não é obrigatório</td><td></td><td>Este passo é opcional.</td></tr>
+<tr><td>OR</td><td>conj</td><td>OU</td><td>indica uma escolha</td><td>e/ou</td><td>Use o arquivo `.yaml` ou o arquivo `.json`.</td></tr>
+<tr><td>OTHER</td><td>adj</td><td>OUTRO</td><td>que não é igual ao que o texto indicou antes</td><td>diverso</td><td>Use o outro lado.</td></tr>
+<tr><td>OTHER</td><td>pron</td><td>OUTRO</td><td>o que não é igual ao que o texto indicou antes</td><td>resto</td><td>Use outro nome de usuário.</td></tr>
+<tr><td>OUT</td><td>adj</td><td>FORA</td><td>que não está em um lugar ou em uma posição</td><td></td><td>Verifique se o pino está fora.</td></tr>
+<tr><td>OUT</td><td>adv</td><td>PARA FORA</td><td>para uma posição longe do lado de dentro</td><td></td><td>Puxe a alavanca para fora.</td></tr>
+<tr><td>OUT OF</td><td>prep</td><td>FORA DE</td><td>de dentro para fora de; que não está em</td><td></td><td>Não armazene senhas fora do cofre de segredos.</td></tr>
+<tr><td>OUTBOARD</td><td>adj</td><td>EXTERNO AO EIXO</td><td>mais longe do eixo longitudinal de algo</td><td></td><td>Remova o painel externo ao eixo.</td></tr>
+<tr><td>OUTBOARD</td><td>adv</td><td>EM DIREÇÃO À PONTA</td><td>em uma posição mais longe do eixo longitudinal, ou para essa posição</td><td></td><td>Mova o carrinho em direção à ponta.</td></tr>
+<tr><td>OUTBOARD OF</td><td>prep</td><td>MAIS LONGE DO EIXO QUE</td><td>em uma posição mais longe do eixo longitudinal que outro item</td><td></td><td>A luz está mais longe do eixo que o motor.</td></tr>
+<tr><td>OUTDOORS</td><td>adv</td><td>AO AR LIVRE</td><td>fora de um edifício</td><td></td><td>Guarde o equipamento ao ar livre.</td></tr>
+<tr><td>OUTER</td><td>adj</td><td>EXTERIOR</td><td>que está no lado de fora ou mais longe do centro de um objeto</td><td></td><td>Remova o anel exterior.</td></tr>
+<tr><td>OUTPUT</td><td>n</td><td>SAÍDA</td><td>dados, potência ou energia que saem de um equipamento ou de um sistema</td><td></td><td>Redirecione a saída para um arquivo. / A saída da etapa 2 é o relatório aprovado.</td></tr>
+<tr><td>OVERBOARD</td><td>adv</td><td>AO MAR</td><td>para fora de uma embarcação</td><td>borda fora</td><td>Não descarte material ao mar.</td></tr>
+<tr><td>OVERLAP</td><td>n</td><td>SOBREPOSIÇÃO</td><td>área em que uma parte de uma superfície fica sobre uma parte de outra superfície</td><td>recobrimento</td><td>Meça a sobreposição das 2 placas.</td></tr>
+<tr><td>OVERRIDE</td><td>v</td><td>ANULAR A OPERAÇÃO AUTOMÁTICA</td><td>impedir a operação automática de uma peça ou de um sistema</td><td>sobrepor</td><td>Anule a operação automática do alarme.</td></tr>
+<tr><td>PAINT</td><td>v</td><td>PINTAR</td><td>aplicar tinta em algo</td><td></td><td>Pinte a superfície.</td></tr>
+<tr><td>PAIR</td><td>n</td><td>PAR</td><td>2 objetos iguais ou quase iguais, ou que você usa juntos</td><td>dupla</td><td>Instale um par de juntas.</td></tr>
+<tr><td>PARALLEL</td><td>adj</td><td>PARALELO</td><td>ao longo de linhas que ficam sempre à mesma distância</td><td></td><td>As linhas são paralelas.</td></tr>
+<tr><td>PARK</td><td>v</td><td>ESTACIONAR</td><td>parar um veículo e deixar o veículo em uma posição no solo</td><td>parquear</td><td>Estacione o veículo.</td></tr>
+<tr><td>PART</td><td>n</td><td>PARTE</td><td>um dos elementos de um objeto, de uma máquina ou de um conjunto; uma porção de um todo</td><td></td><td>A primeira parte do guia descreve a instalação.</td></tr>
+<tr><td>PARTICLE</td><td>n</td><td>PARTÍCULA</td><td>pedaço muito pequeno de material</td><td>grão; fragmento</td><td>Remova as partículas do filtro.</td></tr>
+<tr><td>PASTE</td><td>n</td><td>PASTA</td><td>mistura ou composto úmido e flexível</td><td></td><td>Aplique a pasta na rosca.</td></tr>
+<tr><td>PATCH</td><td>n</td><td>REMENDO</td><td>pedaço de material que você usa para reparar uma superfície ou um furo</td><td></td><td>Aplique um remendo no furo.</td></tr>
+<tr><td>PERFORMANCE</td><td>n</td><td>DESEMPENHO</td><td>capacidade de uma peça, de um mecanismo ou de um sistema de fazer a sua função, comparada a um padrão</td><td></td><td>Esta versão melhora o desempenho do login.</td></tr>
+<tr><td>PERIOD</td><td>n</td><td>PERÍODO</td><td>quantidade de tempo</td><td></td><td>Escolha o período do relatório.</td></tr>
+<tr><td>PERMANENT</td><td>adj</td><td>PERMANENTE</td><td>sem limite de tempo</td><td></td><td>A exclusão é permanente.</td></tr>
+<tr><td>PERMANENTLY</td><td>adv</td><td>PERMANENTEMENTE</td><td>de modo permanente</td><td>definitivamente</td><td>Marque a peça permanentemente.</td></tr>
+<tr><td>PERMITTED</td><td>adj</td><td>PERMITIDO</td><td>que tem permissão</td><td>autorizado</td><td>A pressão máxima permitida é 8 bar.</td></tr>
+<tr><td>PERPENDICULAR</td><td>adj</td><td>PERPENDICULAR</td><td>em um ângulo de 90 graus em relação a uma linha ou a um plano</td><td></td><td>O furo é perpendicular à superfície.</td></tr>
+<tr><td>PERSON</td><td>n</td><td>PESSOA</td><td>ser humano</td><td></td><td>Uma pessoa precisa aprovar a alteração.</td></tr>
+<tr><td>PERSONNEL</td><td>n</td><td>EQUIPE</td><td>pessoas que trabalham em um grupo ou em uma organização</td><td>time</td><td>A equipe de plantão recebe o alerta.</td></tr>
+<tr><td>PIECE</td><td>n</td><td>PEDAÇO</td><td>parte de um todo que você pode usar sozinha ou que é parte de um conjunto</td><td></td><td>Corte um pedaço de cabo.</td></tr>
+<tr><td>PLAY</td><td>n</td><td>JOGO</td><td>movimento livre de uma peça e o tamanho desse movimento</td><td></td><td>Meça o jogo da alavanca.</td></tr>
+<tr><td>PLUS</td><td>prep</td><td>MAIS</td><td>com a adição de</td><td>somado a</td><td>10 mais 2 é 12.</td></tr>
+<tr><td>PNEUMATIC</td><td>adj</td><td>PNEUMÁTICO</td><td>relativo à pressão de um gás, ou operado por ela</td><td></td><td>Conecte a linha pneumática.</td></tr>
+<tr><td>PNEUMATICALLY</td><td>adv</td><td>PNEUMATICAMENTE</td><td>por meio de energia pneumática</td><td></td><td>A porta funciona pneumaticamente.</td></tr>
+<tr><td>POINT</td><td>n</td><td>PONTO</td><td>extremidade afiada; lugar exato</td><td></td><td>Marque o ponto central.</td></tr>
+<tr><td>POINT</td><td>v</td><td>APONTAR</td><td>mostrar a posição ou a direção de algo; virar algo para uma direção</td><td>direcionar</td><td>Aponte a lanterna para o furo.</td></tr>
+<tr><td>POISONOUS</td><td>adj</td><td>VENENOSO</td><td>que contém veneno</td><td>tóxico</td><td>O fluido é venenoso.</td></tr>
+<tr><td>POLISH</td><td>v</td><td>POLIR</td><td>tornar liso ou brilhante</td><td>lustrar</td><td>Pula a superfície.</td></tr>
+<tr><td>POSITION</td><td>n</td><td>POSIÇÃO</td><td>atitude ou ajuste de algo que você pode ajustar; lugar onde algo está</td><td></td><td>Altere a posição da coluna na tabela.</td></tr>
+<tr><td>POSSIBLE</td><td>adj</td><td>POSSÍVEL</td><td>que pode acontecer</td><td>viável</td><td>Teste todas as entradas possíveis.</td></tr>
+<tr><td>POSSIBLY</td><td>adv</td><td>POSSIVELMENTE</td><td>de modo que pode acontecer</td><td>talvez; provavelmente</td><td>O comprimento da haste possivelmente está incorreto.</td></tr>
+<tr><td>PRECAUTION</td><td>n</td><td>PRECAUÇÃO</td><td>o que você faz para impedir ferimento ou dano</td><td>cautela</td><td>Obedeça estas precauções.</td></tr>
+<tr><td>PRECISION</td><td>n</td><td>EXATIDÃO</td><td>qualidade do que é exato</td><td></td><td>Verifique a exatidão do valor total do pedido.</td></tr>
+<tr><td>PREPARE</td><td>v</td><td>PREPARAR</td><td>fazer ficar pronto, ou ficar pronto</td><td>providenciar</td><td>Prepare o ambiente de teste.</td></tr>
+<tr><td>PRESSURIZATION</td><td>n</td><td>PRESSURIZAÇÃO</td><td>procedimento que fornece ou aumenta a pressão</td><td></td><td>Monitore a pressurização da cabine.</td></tr>
+<tr><td>PRESSURIZE</td><td>v</td><td>PRESSURIZAR</td><td>fornecer pressão</td><td></td><td>Pressurize o sistema hidráulico.</td></tr>
+<tr><td>PREVENT</td><td>v</td><td>IMPEDIR</td><td>fazer o necessário para algo não acontecer</td><td></td><td>O bloqueio impede o acesso ao banco.</td></tr>
+<tr><td>PREVIOUS</td><td>adj</td><td>ANTERIOR</td><td>que vem antes em um tempo ou uma sequência não especificada</td><td>prévio</td><td>Volte para a versão anterior.</td></tr>
+<tr><td>PREVIOUSLY</td><td>adv</td><td>ANTES</td><td>em um momento anterior</td><td>anteriormente; previamente</td><td>Faça um backup antes.</td></tr>
+<tr><td>PRIMARY</td><td>adj</td><td>PRINCIPAL</td><td>o primeiro em importância</td><td></td><td>O arquivo principal da configuração é `config.yaml`.</td></tr>
+<tr><td>PROBLEM</td><td>n</td><td>PROBLEMA</td><td>algo difícil para o qual você precisa encontrar uma solução</td><td>questão</td><td>Descreva o problema no chamado.</td></tr>
+<tr><td>PROCEDURE</td><td>n</td><td>PROCEDIMENTO</td><td>passos em uma sequência</td><td></td><td>Siga este procedimento para restaurar o banco.</td></tr>
+<tr><td>PROPERTY</td><td>n</td><td>CARACTERÍSTICA</td><td>característica ou atributo de um objeto</td><td></td><td>O tipo de disco é uma característica da instância.</td></tr>
+<tr><td>PROPORTION</td><td>n</td><td>PROPORÇÃO</td><td>relação de uma quantidade com outra</td><td>razão</td><td>Misture na proporção de 2 para 1.</td></tr>
+<tr><td>PROTECTION</td><td>n</td><td>PROTEÇÃO</td><td>algo que impede ferimento, dano ou falha</td><td></td><td>A proteção do bucket bloqueia o acesso público.</td></tr>
+<tr><td>PROTECTIVE</td><td>adj</td><td>PROTETOR</td><td>que dá proteção</td><td></td><td>Use óculos protetores.</td></tr>
+<tr><td>PROTRUDE</td><td>v</td><td>SOBRESSAIR</td><td>estar mais para a frente ou mais para fora que a superfície adjacente</td><td>saliente; projetar-se</td><td>O rebite não pode sobressair da superfície.</td></tr>
+<tr><td>PULL</td><td>v</td><td>PUXAR</td><td>usar força em algo para mover esse algo na direção da força</td><td>tracionar</td><td>Puxe a alavanca.</td></tr>
+<tr><td>PUSH</td><td>v</td><td>PRESSIONAR</td><td>aplicar força em algo para mover esse algo para longe da força; apertar um botão ou uma tecla</td><td>acionar</td><td>Pressione **Enter**.</td></tr>
+<tr><td>PUT</td><td>v</td><td>COLOCAR</td><td>fazer algo mover para uma posição especificada ou ficar nela</td><td>botar; inserir; jogar</td><td>Coloque o arquivo `.env` na pasta principal do projeto.</td></tr>
+<tr><td>PUT ON</td><td>v</td><td>VESTIR</td><td>cobrir a pele ou o rosto com roupa ou com itens de proteção</td><td>calçar</td><td>Vista a máscara.</td></tr>
+<tr><td>QUALITY</td><td>n</td><td>QUALIDADE</td><td>condição, propriedade ou tipo</td><td></td><td>A revisão melhora a qualidade do código.</td></tr>
+<tr><td>QUANTITY</td><td>n</td><td>QUANTIDADE</td><td>valor ou número especificado</td><td></td><td>Informe a quantidade de réplicas.</td></tr>
+<tr><td>QUICKLY</td><td>adv</td><td>RAPIDAMENTE</td><td>de modo rápido</td><td>depressa</td><td>Feche a válvula rapidamente.</td></tr>
+<tr><td>RADIAL</td><td>adj</td><td>RADIAL</td><td>ao longo de um raio</td><td></td><td>Meça a folga radial.</td></tr>
+<tr><td>RADIALLY</td><td>adv</td><td>RADIALMENTE</td><td>ao longo de um raio</td><td></td><td>Mova a peça radialmente.</td></tr>
+<tr><td>RADIOACTIVE</td><td>adj</td><td>RADIOATIVO</td><td>relativo à radioatividade</td><td></td><td>Não toque no material radioativo.</td></tr>
+<tr><td>RANDOM</td><td>adj</td><td>ALEATÓRIO</td><td>que não é regular; sem ordem</td><td>ao acaso</td><td>Escolha uma amostra aleatória de 10 chamados do mês.</td></tr>
+<tr><td>RANDOMLY</td><td>adv</td><td>ALEATORIAMENTE</td><td>de modo não regular</td><td>ao acaso</td><td>Escolha 3 peças aleatoriamente.</td></tr>
+<tr><td>RANGE</td><td>n</td><td>FAIXA</td><td>limites dentro dos quais algo opera</td><td></td><td>Use uma porta da faixa 8000 a 8999.</td></tr>
+<tr><td>RATE</td><td>n</td><td>FREQUÊNCIA</td><td>medida da frequência ou da velocidade com que algo acontece</td><td></td><td>Defina a frequência do backup: 1 vez por dia.</td></tr>
+<tr><td>READ</td><td>v</td><td>LER</td><td>obter uma informação com os olhos ou com um meio eletrônico</td><td>atentar</td><td>Leia o arquivo `README`. / O serviço lê a configuração no início.</td></tr>
+<tr><td>REAR</td><td>adj</td><td>DE TRÁS</td><td>mais longe de quem olha ou de um ponto de referência</td><td></td><td>Remova o painel de trás.</td></tr>
+<tr><td>REAR</td><td>n</td><td>PARTE TRASEIRA</td><td>parte de trás ou superfície de trás</td><td></td><td>Limpe a parte traseira da unidade.</td></tr>
+<tr><td>REARWARD</td><td>adv</td><td>NO SENTIDO DA TRASEIRA</td><td>na direção da parte de trás</td><td>para a ré</td><td>Mova a carga no sentido da traseira.</td></tr>
+<tr><td>RECEIVE</td><td>v</td><td>RECEBER</td><td>obter energia, material ou um sinal de outra fonte</td><td></td><td>O servidor recebe a requisição na porta 443.</td></tr>
+<tr><td>RECESS</td><td>n</td><td>REBAIXO</td><td>reentrância em uma superfície</td><td>recesso; cavidade</td><td>Faça um rebaixo para os prisioneiros.</td></tr>
+<tr><td>RECOMMEND</td><td>v</td><td>RECOMENDAR</td><td>aconselhar o que é melhor</td><td>sugerir</td><td>A equipe de segurança recomenda chaves SSH do tipo Ed25519.</td></tr>
+<tr><td>RECORD</td><td>v</td><td>REGISTRAR</td><td>anotar e guardar dados para usar depois; gravar dados em um meio</td><td>cadastrar</td><td>O sistema registra cada tentativa de login.</td></tr>
+<tr><td>RECYCLE</td><td>v</td><td>RECICLAR</td><td>processar um material usado para que seja possível usar o material de novo</td><td>reaproveitar</td><td>Recicle o material usado.</td></tr>
+<tr><td>REFER</td><td>v</td><td>CONSULTAR</td><td>dizer a uma pessoa onde encontrar uma informação; dar uma informação</td><td>reportar-se a</td><td>Consulte a seção 3.</td></tr>
+<tr><td>REFLECTION</td><td>n</td><td>REFLEXO</td><td>o que acontece quando a energia encontra uma superfície que a envia de volta</td><td>reflexão</td><td>Evite o reflexo da luz na tela.</td></tr>
+<tr><td>REFUEL</td><td>v</td><td>REABASTECER</td><td>abastecer de combustível</td><td>abastecer</td><td>Reabasteça o tanque.</td></tr>
+<tr><td>REGULAR</td><td>adj</td><td>REGULAR</td><td>em intervalos especificados ou iguais</td><td></td><td>O comportamento regular do job é: o job termina em 5 min.</td></tr>
+<tr><td>REGULARLY</td><td>adv</td><td>REGULARMENTE</td><td>de modo regular</td><td>periodicamente</td><td>Limpe o filtro regularmente.</td></tr>
+<tr><td>REJECT</td><td>v</td><td>RECUSAR</td><td>decidir que algo não é satisfatório</td><td>rejeitar</td><td>O servidor recusa a conexão.</td></tr>
+<tr><td>RELATED</td><td>adj</td><td>RELACIONADO</td><td>que tem uma relação</td><td>associado</td><td>Faça os testes relacionados.</td></tr>
+<tr><td>RELATION</td><td>n</td><td>RELAÇÃO</td><td>conexão entre 2 ou mais itens, causada pelo efeito de um sobre o outro</td><td></td><td>Descreva a relação entre o alerta e o incidente.</td></tr>
+<tr><td>RELEASE</td><td>v</td><td>LIBERAR</td><td>tornar livre; deixar ir</td><td></td><td>Libere espaço em disco.</td></tr>
+<tr><td>REMAINING</td><td>adj</td><td>RESTANTE</td><td>que continua no lugar; que resta</td><td>remanescente</td><td>Remova o fluido restante.</td></tr>
+<tr><td>REMOVAL</td><td>n</td><td>REMOÇÃO</td><td>procedimento que remove um objeto</td><td>retirada</td><td>A remoção da bomba está no passo 3.</td></tr>
+<tr><td>REMOVE</td><td>v</td><td>REMOVER</td><td>tirar ou mover algo da posição inicial</td><td>eliminar; retirar; suprimir; tirar</td><td>Remova o usuário do grupo `admin`.</td></tr>
+<tr><td>REPAIR</td><td>n</td><td>REPARO</td><td>ação de reparar ou resultado quando algo é reparado</td><td>conserto</td><td>O reparo está concluído.</td></tr>
+<tr><td>REPAIR</td><td>v</td><td>REPARAR</td><td>tornar um item de novo em condição de uso</td><td>consertar</td><td>O fornecedor repara o disco danificado.</td></tr>
+<tr><td>REPLACE</td><td>v</td><td>SUBSTITUIR</td><td>remover um item e instalar um item novo ou em condição de uso</td><td>trocar</td><td>Substitua o certificado antigo.</td></tr>
+<tr><td>REPLACEMENT</td><td>n</td><td>PEÇA DE SUBSTITUIÇÃO</td><td>item que você instala quando substitui outro item</td><td>reposição</td><td>Instale a peça de substituição.</td></tr>
+<tr><td>REPORT</td><td>n</td><td>RELATÓRIO</td><td>informação registrada sobre um assunto ou um acontecimento</td><td></td><td>Envie o relatório do incidente em até 48 h.</td></tr>
+<tr><td>RESISTANT</td><td>adj</td><td>RESISTENTE</td><td>que ajuda a impedir algo, por exemplo um dano</td><td>à prova de</td><td>Use luvas resistentes a produtos químicos.</td></tr>
+<tr><td>RESULT</td><td>n</td><td>RESULTADO</td><td>o que acontece quando você faz algo</td><td></td><td>Compare o resultado com a tabela 3.</td></tr>
+<tr><td>RETRACT</td><td>v</td><td>RECOLHER</td><td>puxar para dentro; mover para dentro</td><td>retrair</td><td>Recolha o trem de pouso.</td></tr>
+<tr><td>RETRACTION</td><td>n</td><td>RECOLHIMENTO</td><td>resultado quando algo recolhe</td><td>retração</td><td>Monitore o recolhimento da haste.</td></tr>
+<tr><td>RIGHT</td><td>adj</td><td>DIREITO</td><td>no lado leste quando você olha para o norte</td><td></td><td>Clique no ícone no canto superior direito.</td></tr>
+<tr><td>RIGID</td><td>adj</td><td>RÍGIDO</td><td>que não dobra nem muda de forma com facilidade</td><td></td><td>Use um tubo rígido.</td></tr>
+<tr><td>RISK</td><td>n</td><td>RISCO</td><td>possibilidade de algo perigoso acontecer</td><td></td><td>Este comando tem risco de perda de dados.</td></tr>
+<tr><td>ROUGH</td><td>adj</td><td>ÁSPERO</td><td>que não é liso</td><td>rugoso</td><td>A superfície está áspera.</td></tr>
+<tr><td>ROUNDED</td><td>adj</td><td>ARREDONDADO</td><td>que não tem ângulos</td><td>boleado</td><td>As arestas são arredondadas.</td></tr>
+<tr><td>ROUTING</td><td>n</td><td>ROTEAMENTO</td><td>caminho especificado de cabos, tubos, fios e outras peças de um sistema</td><td></td><td>Verifique o roteamento dos cabos.</td></tr>
+<tr><td>ROW</td><td>n</td><td>LINHA</td><td>vários objetos em uma linha</td><td></td><td>Adicione uma linha ao arquivo `hosts`.</td></tr>
+<tr><td>RUB</td><td>v</td><td>ESFREGAR</td><td>mover algo com pressão e atrito ao longo de uma superfície</td><td>friccionar</td><td>Esfregue a superfície com um pano.</td></tr>
+<tr><td>SAFE</td><td>adj</td><td>SEGURO</td><td>que não é perigoso; desarmado</td><td></td><td>Armazene a senha em um lugar seguro.</td></tr>
+<tr><td>SAFELY</td><td>adv</td><td>COM SEGURANÇA</td><td>de modo seguro</td><td>seguramente</td><td>Trabalhe com segurança.</td></tr>
+<tr><td>SAFETY</td><td>n</td><td>SEGURANÇA</td><td>condição em que não há perigo</td><td></td><td>Leia as instruções de segurança.</td></tr>
+<tr><td>SAFETY</td><td>v</td><td>FRENAR</td><td>impedir a operação acidental; travar com arame ou contrapino para algo não soltar</td><td>contrapinar</td><td>Frene a porca com arame.</td></tr>
+<tr><td>SAME</td><td>adj</td><td>MESMO</td><td>que é igual em todos os detalhes</td><td></td><td>Use a mesma versão em todos os nós.</td></tr>
+<tr><td>SAME</td><td>pron</td><td>O MESMO</td><td>o que é igual em todos os detalhes</td><td>idem</td><td>Faça o mesmo no outro lado.</td></tr>
+<tr><td>SAMPLE</td><td>n</td><td>AMOSTRA</td><td>parte ou quantidade de algo usada em uma inspeção ou um teste</td><td></td><td>Analise uma amostra de 100 requisições do log.</td></tr>
+<tr><td>SATISFACTORILY</td><td>adv</td><td>SATISFATORIAMENTE</td><td>de modo satisfatório</td><td>a contento</td><td>Verifique se a unidade funciona satisfatoriamente.</td></tr>
+<tr><td>SATISFACTORY</td><td>adj</td><td>SATISFATÓRIO</td><td>que está de acordo com tudo que é necessário</td><td>adequado; aceitável</td><td>O resultado é satisfatório.</td></tr>
+<tr><td>SCHEDULE</td><td>v</td><td>AGENDAR</td><td>planejar algo em um tempo ou em uma sequência</td><td></td><td>Agende o backup para as 02:00 UTC-03:00.</td></tr>
+<tr><td>SEAL</td><td>n</td><td>VEDAÇÃO</td><td>item que impede o acesso ou o vazamento</td><td>selo</td><td>Substitua a vedação.</td></tr>
+<tr><td>SEAL</td><td>v</td><td>VEDAR</td><td>impedir o acesso ou o vazamento</td><td>selar</td><td>Vede a junta.</td></tr>
+<tr><td>SECONDARY</td><td>adj</td><td>SECUNDÁRIO</td><td>o segundo em importância</td><td></td><td>Ligue o sistema secundário.</td></tr>
+<tr><td>SEE</td><td>v</td><td>VER</td><td>perceber com os olhos</td><td>observar; visualizar</td><td>Veja a tabela 2.</td></tr>
+<tr><td>SELECT</td><td>v</td><td>ESCOLHER</td><td>fazer uma escolha</td><td></td><td>Escolha a região `sa-east-1`.</td></tr>
+<tr><td>SELECTION</td><td>n</td><td>SELEÇÃO</td><td>ação ou resultado de escolher</td><td></td><td>A seleção da faixa é obrigatória.</td></tr>
+<tr><td>SEMICIRCULAR</td><td>adj</td><td>SEMICIRCULAR</td><td>que tem a forma de meio círculo</td><td></td><td>A peça tem uma forma semicircular.</td></tr>
+<tr><td>SEND</td><td>v</td><td>ENVIAR</td><td>fazer ir</td><td>acionar; mandar; notificar; subir</td><td>Envie o relatório para o e-mail da equipe.</td></tr>
+<tr><td>SENSE</td><td>v</td><td>DETECTAR</td><td>obter um sinal de entrada de forma automática</td><td></td><td>O agente de segurança detecta a vulnerabilidade na imagem.</td></tr>
+<tr><td>SENSITIVE</td><td>adj</td><td>SENSÍVEL</td><td>que pode perceber alterações pequenas</td><td></td><td>O instrumento é sensível à umidade.</td></tr>
+<tr><td>SEPARATION</td><td>n</td><td>SEPARAÇÃO</td><td>ação ou resultado de separar</td><td>desprendimento</td><td>Revise a laminação para encontrar separação.</td></tr>
+<tr><td>SEQUENCE</td><td>n</td><td>SEQUÊNCIA</td><td>relação de itens que vêm um depois do outro em uma lista ou no tempo</td><td></td><td>Execute os comandos nesta sequência.</td></tr>
+<tr><td>SERRATION</td><td>n</td><td>SERRILHADO</td><td>1 ou mais entalhes ou dentes, como em uma serra</td><td>dentado</td><td>Limpe o serrilhado.</td></tr>
+<tr><td>SERVICEABLE</td><td>adj</td><td>EM CONDIÇÃO DE USO</td><td>correto ou satisfatório para uso</td><td>operacional; utilizável</td><td>Verifique se a unidade está em condição de uso.</td></tr>
+<tr><td>SERVICING</td><td>n</td><td>PREPARAÇÃO PARA OPERAÇÃO</td><td>passos necessários para preparar algo para operação</td><td></td><td>A preparação para operação do veículo tem 5 passos.</td></tr>
+<tr><td>SET</td><td>n</td><td>CONJUNTO</td><td>grupo de itens relacionados que você usa para a mesma função</td><td></td><td>O conjunto de testes tem 120 testes.</td></tr>
+<tr><td>SET</td><td>v</td><td>CONFIGURAR</td><td>colocar algo em um ajuste, uma condição ou uma posição especificada</td><td>parametrizar; setar</td><td>Configure o proxy no arquivo `.npmrc`.</td></tr>
+<tr><td>SHAKE</td><td>v</td><td>SACUDIR</td><td>mover ou fazer mover rapidamente para cima e para baixo ou de um lado para outro</td><td>agitar</td><td>Sacuda a lata antes do uso.</td></tr>
+<tr><td>SHAPE</td><td>n</td><td>FORMATO FÍSICO</td><td>contorno de um objeto</td><td>feitio</td><td>Revise o formato físico da peça.</td></tr>
+<tr><td>SHARP</td><td>adj</td><td>AFIADO</td><td>que pode cortar ou furar</td><td>cortante; pontiagudo</td><td>Não toque nas arestas afiadas.</td></tr>
+<tr><td>SHEET</td><td>n</td><td>FOLHA</td><td>pedaço de material fino em relação ao comprimento e à largura</td><td></td><td>Coloque uma folha de papel embaixo.</td></tr>
+<tr><td>SHINY</td><td>adj</td><td>BRILHOSO</td><td>que pode refletir a luz</td><td>refletor</td><td>Polir até a superfície ficar brilhosa.</td></tr>
+<tr><td>SHOCK</td><td>n</td><td>CHOQUE</td><td>efeito repentino de energia sobre uma pessoa ou um objeto</td><td>impacto</td><td>Um choque elétrico pode matar.</td></tr>
+<tr><td>SHORT</td><td>adj</td><td>CURTO</td><td>que tem comprimento ou duração pequena</td><td></td><td>Use nomes curtos para as variáveis.</td></tr>
+<tr><td>SHOW</td><td>v</td><td>MOSTRAR</td><td>fazer ser visto; estar visível ou ficar visível</td><td>apresentar; demonstrar; evidenciar; exibir; visualizar</td><td>A tela mostra o estado da cópia.</td></tr>
+<tr><td>SIDE</td><td>n</td><td>LADO</td><td>superfície ou área especificada de um objeto; posição à esquerda ou à direita</td><td></td><td>O menu está no lado esquerdo da tela.</td></tr>
+<tr><td>SIGN</td><td>n</td><td>SINAL</td><td>indicação de uma condição possível</td><td></td><td>O sinal verde indica que o nó está pronto.</td></tr>
+<tr><td>SIMULATE</td><td>v</td><td>SIMULAR</td><td>criar uma condição igual a uma que pode acontecer na realidade</td><td></td><td>Simule uma falha de rede no ambiente de teste.</td></tr>
+<tr><td>SINCE</td><td>conj</td><td>DESDE QUE</td><td>de um momento no passado até um momento depois; indica a causa</td><td>a partir do momento em que</td><td>Desde que você instalou a peça, ela não vaza.</td></tr>
+<tr><td>SLOPE</td><td>n</td><td>INCLINAÇÃO</td><td>superfície que não é horizontal</td><td>declive; rampa</td><td>Não estacione em uma inclinação.</td></tr>
+<tr><td>SLOT</td><td>n</td><td>FENDA</td><td>abertura comprida e estreita</td><td>rasgo</td><td>Instale a lingueta na fenda.</td></tr>
+<tr><td>SLOW</td><td>adj</td><td>LENTO</td><td>com velocidade baixa</td><td></td><td>A consulta está lenta: 8 s, em vez de 200 ms.</td></tr>
+<tr><td>SLOWLY</td><td>adv</td><td>LENTAMENTE</td><td>de modo lento</td><td>devagar</td><td>Abra a válvula lentamente.</td></tr>
+<tr><td>SMALL</td><td>adj</td><td>PEQUENO</td><td>menor que a média em dimensão, quantidade, qualidade ou capacidade</td><td></td><td>Use um disco pequeno, de 20 GB, no ambiente de teste.</td></tr>
+<tr><td>SMELL</td><td>v</td><td>CHEIRAR</td><td>perceber com o nariz</td><td>farejar</td><td>Se você cheirar fumaça, pare o motor.</td></tr>
+<tr><td>SMOKE</td><td>n</td><td>FUMAÇA</td><td>gás com partículas de material queimado, que você pode ver</td><td>fumo</td><td>Se existir fumaça, desligue a energia.</td></tr>
+<tr><td>SMOKE</td><td>v</td><td>FUMAR</td><td>aspirar a fumaça de um material que queima, em especial o tabaco</td><td></td><td>Não fume na área.</td></tr>
+<tr><td>SMOOTH</td><td>adj</td><td>LISO</td><td>que tem uma superfície contínua e uniforme; que tem uma velocidade constante, sem trancos</td><td>sem aspereza</td><td>Verifique se a superfície está lisa.</td></tr>
+<tr><td>SMOOTHLY</td><td>adv</td><td>SUAVEMENTE</td><td>de modo suave</td><td>sem trancos</td><td>Mova a alavanca suavemente.</td></tr>
+<tr><td>SOAK</td><td>v</td><td>EMBEBER</td><td>colocar algo em um líquido e manter lá até ficar totalmente molhado</td><td>encharcar; mergulhar</td><td>Embeba o pano no solvente.</td></tr>
+<tr><td>SOFT</td><td>adj</td><td>MACIO</td><td>flexível; que não é duro</td><td>mole</td><td>Use um pano macio.</td></tr>
+<tr><td>SOLID</td><td>adj</td><td>SÓLIDO</td><td>que tem as propriedades de um sólido</td><td></td><td>O material é sólido.</td></tr>
+<tr><td>SOLID</td><td>n</td><td>SÓLIDO</td><td>material que não é gás nem líquido</td><td></td><td>Remova os sólidos do tanque.</td></tr>
+<tr><td>SOLUTION</td><td>n</td><td>SOLUÇÃO LÍQUIDA</td><td>líquido que contém um material dissolvido; resposta a um problema</td><td></td><td>Prepare uma solução de sabão.</td></tr>
+<tr><td>SOME</td><td>adj</td><td>ALGUNS</td><td>em uma quantidade não especificada</td><td>certos; uns</td><td>Alguns parafusos estão soltos.</td></tr>
+<tr><td>SOME</td><td>pron</td><td>ALGUM</td><td>em uma quantidade não especificada</td><td></td><td>Se algum teste falhar, pare o deploy.</td></tr>
+<tr><td>SOMETHING</td><td>pron</td><td>ALGO</td><td>um item não determinado ou não especificado</td><td></td><td>Se algo falhar, veja o log.</td></tr>
+<tr><td>SOUND</td><td>n</td><td>SOM</td><td>algo que você pode ouvir</td><td></td><td>Escute o som do motor.</td></tr>
+<tr><td>SOURCE</td><td>n</td><td>ORIGEM</td><td>algo que fornece energia ou dados; ponto em que algo começa</td><td></td><td>Verifique o endereço IP de origem.</td></tr>
+<tr><td>SPACE</td><td>n</td><td>ESPAÇO</td><td>distância, área ou volume</td><td></td><td>Libere espaço em disco.</td></tr>
+<tr><td>SPARK</td><td>n</td><td>FAÍSCA</td><td>partícula quente e brilhante de um material que queima</td><td>centelha</td><td>Evite faíscas perto do combustível.</td></tr>
+<tr><td>SPEAK</td><td>v</td><td>FALAR</td><td>usar a voz para dizer palavras</td><td></td><td>Fale com a torre.</td></tr>
+<tr><td>SPECIAL</td><td>adj</td><td>ESPECIAL</td><td>para uma função especificada</td><td>particular</td><td>Use a ferramenta especial.</td></tr>
+<tr><td>SPECIALLY</td><td>adv</td><td>ESPECIALMENTE</td><td>de modo especial</td><td>particularmente</td><td>A peça foi feita especialmente para este sistema.</td></tr>
+<tr><td>SPECIFIED</td><td>adj</td><td>ESPECIFICADO</td><td>indicado em uma especificação, um regulamento ou um documento</td><td>previsto</td><td>Aperte com o torque especificado.</td></tr>
+<tr><td>SPEED</td><td>n</td><td>VELOCIDADE</td><td>razão entre o movimento e o tempo</td><td></td><td>A velocidade de cópia é de 100 MB/s.</td></tr>
+<tr><td>SPHERICAL</td><td>adj</td><td>ESFÉRICO</td><td>que tem a forma de uma esfera</td><td></td><td>O rolamento é esférico.</td></tr>
+<tr><td>SPILL</td><td>v</td><td>DERRAMAR</td><td>correr para fora de um recipiente por acidente, ou fazer algo correr assim</td><td>entornar</td><td>Não derrame o combustível.</td></tr>
+<tr><td>SPRAY</td><td>n</td><td>BORRIFO</td><td>jato de gotas muito pequenas de líquido</td><td>névoa</td><td>O borrifo pode causar ferimentos nos olhos.</td></tr>
+<tr><td>SPRAY</td><td>v</td><td>PULVERIZAR</td><td>aplicar como um borrifo</td><td>borrifar</td><td>Pulverize o produto na superfície.</td></tr>
+<tr><td>STABLE</td><td>adj</td><td>ESTÁVEL</td><td>que não muda nem se move</td><td></td><td>Use a versão estável do pacote.</td></tr>
+<tr><td>STANDARD</td><td>adj</td><td>PADRONIZADO</td><td>relativo aos equipamentos e procedimentos usados normalmente</td><td></td><td>Use as ferramentas padronizadas.</td></tr>
+<tr><td>START</td><td>n</td><td>INÍCIO</td><td>começo de um movimento ou de uma operação</td><td>começo</td><td>Volte ao início do procedimento.</td></tr>
+<tr><td>START</td><td>v</td><td>COMEÇAR</td><td>dar início a um procedimento, um movimento ou uma operação; ter início</td><td>dar início a</td><td>A janela de deploy começa às 22:00 UTC-03:00.</td></tr>
+<tr><td>STAY</td><td>v</td><td>PERMANECER</td><td>continuar em um lugar ou em uma condição</td><td></td><td>Permaneça na cabine.</td></tr>
+<tr><td>STEP</td><td>n</td><td>PASSO</td><td>parte especificada de um procedimento</td><td></td><td>Repita o passo 3.</td></tr>
+<tr><td>STOP</td><td>v</td><td>PARAR</td><td>fazer um procedimento, um movimento ou uma operação terminar; chegar ao fim</td><td>abortar; cessar; derrubar; encerrar; finalizar; interromper; interrupção</td><td>Pare o serviço antes do backup.</td></tr>
+<tr><td>STOW</td><td>v</td><td>GUARDAR</td><td>mover ou fazer mover para uma posição de armazenamento especificada</td><td>acondicionar; arrumar</td><td>Guarde a escada.</td></tr>
+<tr><td>STRAIGHT</td><td>adj</td><td>RETO</td><td>sem curvas e sem dobras</td><td></td><td>Verifique se a haste está reta.</td></tr>
+<tr><td>STRIP</td><td>n</td><td>TIRA</td><td>pedaço de material comprido e fino, mas não largo</td><td></td><td>Corte uma tira de 10 cm.</td></tr>
+<tr><td>STRIPE</td><td>n</td><td>LISTRA</td><td>linha de outra cor em uma superfície</td><td>risca</td><td>Pinte uma listra vermelha.</td></tr>
+<tr><td>STRONG</td><td>adj</td><td>FORTE</td><td>com muita força, potência ou concentração</td><td></td><td>Use uma corda forte.</td></tr>
+<tr><td>STRUCTURAL</td><td>adj</td><td>ESTRUTURAL</td><td>relativo à estrutura</td><td></td><td>Faça um reparo estrutural.</td></tr>
+<tr><td>STRUCTURALLY</td><td>adv</td><td>ESTRUTURALMENTE</td><td>em relação à estrutura</td><td></td><td>A peça está estruturalmente danificada.</td></tr>
+<tr><td>STRUCTURE</td><td>n</td><td>ESTRUTURA</td><td>construção; organização das partes de algo</td><td></td><td>O documento mostra a estrutura do repositório.</td></tr>
+<tr><td>SUBASSEMBLY</td><td>n</td><td>SUBCONJUNTO</td><td>conjunto montado que é parte de um conjunto maior</td><td>submontagem</td><td>Remova o subconjunto.</td></tr>
+<tr><td>SUBSEQUENT</td><td>adj</td><td>SUBSEQUENTE</td><td>que vem depois, em um tempo ou uma sequência não especificada</td><td>seguinte; posterior</td><td>Faça os passos subsequentes.</td></tr>
+<tr><td>SUBSEQUENTLY</td><td>adv</td><td>SUBSEQUENTEMENTE</td><td>depois de um tempo não especificado</td><td>em seguida; posteriormente</td><td>Subsequentemente, faça o teste.</td></tr>
+<tr><td>SUBTRACT</td><td>v</td><td>SUBTRAIR</td><td>tirar de um número ou de uma quantidade</td><td>deduzir</td><td>Subtraia o valor da tara.</td></tr>
+<tr><td>SUCH</td><td>adj</td><td>TAL</td><td>do mesmo grupo; semelhante</td><td>semelhante</td><td>Em tal condição, pare o motor.</td></tr>
+<tr><td>SUDDEN</td><td>adj</td><td>SÚBITO</td><td>que acontece em um tempo curto</td><td>repentino; brusco</td><td>Uma queda súbita da pressão indica um vazamento.</td></tr>
+<tr><td>SUDDENLY</td><td>adv</td><td>SUBITAMENTE</td><td>de modo súbito</td><td>de repente; bruscamente</td><td>Se o motor parar subitamente, revise a entrada.</td></tr>
+<tr><td>SUFFICIENT</td><td>adj</td><td>SUFICIENTE</td><td>nem menos nem mais que o necessário</td><td></td><td>Verifique se o disco tem espaço suficiente.</td></tr>
+<tr><td>SUFFICIENTLY</td><td>adv</td><td>SUFICIENTEMENTE</td><td>nem menos nem mais que o necessário</td><td>o bastante</td><td>Aperte o parafuso suficientemente.</td></tr>
+<tr><td>SUM</td><td>n</td><td>SOMA</td><td>resultado quando você soma</td><td>adição</td><td>Calcule a soma dos valores.</td></tr>
+<tr><td>SUPPLY</td><td>n</td><td>SUPRIMENTO</td><td>algo que é fornecido</td><td>abastecimento</td><td>Desligue o suprimento de ar.</td></tr>
+<tr><td>SUPPLY</td><td>v</td><td>FORNECER</td><td>dar algo que é necessário; fazer algo ficar disponível</td><td>prover</td><td>O provedor de nuvem fornece um certificado para o domínio.</td></tr>
+<tr><td>SURE</td><td>adj</td><td>CERTO</td><td>que tem certeza</td><td></td><td>Se você não tiver certeza, faça o teste de novo.</td></tr>
+<tr><td>SURFACE</td><td>n</td><td>SUPERFÍCIE</td><td>1 ou mais faces de algo</td><td></td><td>Limpe a superfície.</td></tr>
+<tr><td>SWALLOW</td><td>v</td><td>ENGOLIR</td><td>levar da boca para o estômago</td><td>deglutir</td><td>Não engula o fluido.</td></tr>
+<tr><td>SYMBOL</td><td>n</td><td>SÍMBOLO</td><td>sinal escrito que identifica uma quantidade, uma operação ou um item</td><td></td><td>O símbolo # indica um comentário.</td></tr>
+<tr><td>SYMMETRICAL</td><td>adj</td><td>SIMÉTRICO</td><td>que tem simetria</td><td></td><td>As 2 metades são simétricas.</td></tr>
+<tr><td>SYMMETRICALLY</td><td>adv</td><td>SIMETRICAMENTE</td><td>de modo simétrico</td><td></td><td>Instale as peças simetricamente.</td></tr>
+<tr><td>SYMPTOM</td><td>n</td><td>SINTOMA</td><td>sinal de uma condição</td><td>indício</td><td>Registre os sintomas da falha.</td></tr>
+<tr><td>SYNCHRONIZED</td><td>adj</td><td>SINCRONIZADO</td><td>que opera ao mesmo tempo; que está de acordo com</td><td>em sincronia</td><td>Os 2 motores estão sincronizados.</td></tr>
+<tr><td>SYSTEM</td><td>n</td><td>SISTEMA</td><td>conjunto de peças relacionadas para fazer uma operação especificada</td><td></td><td>O sistema de pagamento tem 3 serviços.</td></tr>
+<tr><td>TACKY</td><td>adj</td><td>PEGAJOSO</td><td>que gruda quando você toca</td><td>grudento</td><td>Aguarde até a tinta ficar pegajosa.</td></tr>
+<tr><td>TAG</td><td>v</td><td>ETIQUETAR</td><td>colocar uma etiqueta em algo</td><td>rotular</td><td>Etiquete o cabo.</td></tr>
+<tr><td>TAP</td><td>v</td><td>DAR BATIDAS LEVES</td><td>bater de leve e rapidamente</td><td></td><td>Dê batidas leves na peça com um martelo de plástico.</td></tr>
+<tr><td>TASK</td><td>n</td><td>TAREFA</td><td>trabalho ou procedimento atribuído</td><td></td><td>Atribua a tarefa ao analista de plantão.</td></tr>
+<tr><td>TELESCOPIC</td><td>adj</td><td>TELESCÓPICO</td><td>relativo a itens que se recolhem um dentro do outro</td><td></td><td>Estenda a haste telescópica.</td></tr>
+<tr><td>TELL</td><td>v</td><td>INFORMAR</td><td>dar uma ordem ou uma informação</td><td>alertar; avisar; comunicar; mencionar; notificar; reportar</td><td>Informe o número do pedido ao suporte.</td></tr>
+<tr><td>TEMPORARILY</td><td>adv</td><td>TEMPORARIAMENTE</td><td>de modo temporário</td><td>provisoriamente</td><td>Instale a tampa temporariamente.</td></tr>
+<tr><td>TEMPORARY</td><td>adj</td><td>TEMPORÁRIO</td><td>que dura apenas um tempo curto; que não é permanente</td><td>provisório</td><td>Exclua os arquivos temporários.</td></tr>
+<tr><td>TERTIARY</td><td>adj</td><td>TERCIÁRIO</td><td>o terceiro em importância</td><td></td><td>Ligue o sistema terciário.</td></tr>
+<tr><td>TEST</td><td>n</td><td>TESTE</td><td>procedimento em que um objeto ou um sistema é operado para saber se o seu desempenho ou a sua função está correta</td><td></td><td>Execute os testes antes do merge.</td></tr>
+<tr><td>THAN</td><td>conj</td><td>DO QUE</td><td>palavra usada com adjetivos e advérbios comparativos</td><td></td><td>A pressão é maior do que 5 bar.</td></tr>
+<tr><td>THAT</td><td>conj</td><td>QUE</td><td>introduz uma oração subordinada</td><td></td><td>O log mostra que a conexão falhou.</td></tr>
+<tr><td>THAT</td><td>pron</td><td>QUE</td><td>indica a pessoa ou o item a que a frase se refere</td><td>o qual</td><td>Remova o arquivo que o script criou.</td></tr>
+<tr><td>THE</td><td>art</td><td>O</td><td>artigo definido; indica um item conhecido</td><td></td><td>Abra o terminal.</td></tr>
+<tr><td>THEIR</td><td>adj</td><td>DELES</td><td>que pertence a pessoas ou a itens</td><td></td><td>Remova os parafusos e as arruelas deles.</td></tr>
+<tr><td>THEM</td><td>pron</td><td>OS</td><td>indica as pessoas ou os itens a que a frase se refere, como objeto</td><td></td><td>Remova os parafusos e descarte os parafusos.</td></tr>
+<tr><td>THEN</td><td>adv</td><td>DEPOIS</td><td>imediatamente depois no tempo ou na sequência</td><td>então; finalmente; posterior; posteriormente</td><td>Salve o arquivo. Depois, feche o editor.</td></tr>
+<tr><td>THERE</td><td>adv</td><td>LÁ</td><td>naquela posição</td><td>ali; acolá</td><td>Coloque a ferramenta lá.</td></tr>
+<tr><td>THERE</td><td>pron</td><td>EXISTIR</td><td>indica que algo existe, no início de uma frase ou oração</td><td>haver</td><td>Se existir fumaça, pare o motor.</td></tr>
+<tr><td>THESE</td><td>adj</td><td>ESTES</td><td>refere-se a pessoas ou itens especificados</td><td>esses</td><td>Use estes materiais.</td></tr>
+<tr><td>THESE</td><td>pron</td><td>ESTES</td><td>indica as pessoas ou os itens a que a frase se refere</td><td>esses</td><td>Obedeça estes.</td></tr>
+<tr><td>THEY</td><td>pron</td><td>ELES</td><td>indica as pessoas ou os itens a que a frase se refere, como sujeito</td><td></td><td>Quando as bombas recebem energia, elas funcionam.</td></tr>
+<tr><td>THICK</td><td>adj</td><td>ESPESSO</td><td>que tem uma espessura especificada ou grande</td><td>grosso</td><td>Aplique uma camada espessa.</td></tr>
+<tr><td>THICKNESS</td><td>n</td><td>ESPESSURA</td><td>a menor das 3 dimensões</td><td>grossura</td><td>Meça a espessura da placa.</td></tr>
+<tr><td>THIN</td><td>adj</td><td>FINO</td><td>que tem pouca espessura</td><td>delgado</td><td>Aplique uma camada fina.</td></tr>
+<tr><td>THINK</td><td>v</td><td>PENSAR</td><td>ter uma opinião</td><td>julgar; supor; achar</td><td>Se você pensar que o resultado está incorreto, faça o teste de novo.</td></tr>
+<tr><td>THIS</td><td>adj</td><td>ESTE</td><td>refere-se a uma pessoa ou um item especificado</td><td>esse</td><td>Este procedimento tem 5 passos.</td></tr>
+<tr><td>THIS</td><td>pron</td><td>ESTE</td><td>indica a pessoa ou o item a que a frase se refere</td><td>aquele; aquilo; esse; isso; mencionado; referido; supracitado</td><td>Este comando exclui todos os registros.</td></tr>
+<tr><td>THOSE</td><td>pron</td><td>AQUELES</td><td>indica as pessoas ou os itens a que a frase se refere, longe de quem fala</td><td></td><td>Use estes parafusos, não aqueles.</td></tr>
+<tr><td>THROUGH</td><td>adv</td><td>DE LADO A LADO</td><td>com movimento para dentro por um lado e para fora pelo outro</td><td>atravessando</td><td>Empurre o pino de lado a lado.</td></tr>
+<tr><td>THROUGH</td><td>prep</td><td>ATRAVÉS DE</td><td>com movimento para dentro por uma extremidade e para fora pela outra</td><td>por dentro de</td><td>Passe os cabos através do conduíte.</td></tr>
+<tr><td>THRU</td><td>prep</td><td>DE ... A</td><td>de um ponto de uma sequência até outro ponto</td><td></td><td>Faça os passos de 3 a 5.</td></tr>
+<tr><td>THUS</td><td>adv</td><td>PORTANTO</td><td>por esse motivo</td><td>assim sendo; com isso; consequentemente; de modo que; dessa forma; destarte; então; logo; por conseguinte; por isso; sendo assim</td><td>O disco está cheio. Portanto, o serviço parou.</td></tr>
+<tr><td>TIGHT</td><td>adj</td><td>APERTADO</td><td>que não está solto</td><td>justo</td><td>Verifique se a porca está apertada.</td></tr>
+<tr><td>TIGHTEN</td><td>v</td><td>APERTAR</td><td>fazer ficar apertado</td><td></td><td>Aperte os parafusos.</td></tr>
+<tr><td>TIGHTLY</td><td>adv</td><td>FIRMEMENTE</td><td>de modo apertado</td><td>com força</td><td>Feche a tampa firmemente.</td></tr>
+<tr><td>TILT</td><td>v</td><td>INCLINAR</td><td>mover ou colocar algo em um ângulo entre a vertical e a horizontal</td><td>tombar</td><td>Incline a unidade.</td></tr>
+<tr><td>TIME</td><td>n</td><td>TEMPO</td><td>duração que você pode medir; uma ocorrência</td><td></td><td>O tempo de resposta é 200 ms.</td></tr>
+<tr><td>TO</td><td>prep</td><td>A</td><td>indica direção, ponto de chegada, tempo, conexão ou resultado; introduz um infinitivo</td><td></td><td>Envie o relatório à equipe de suporte.</td></tr>
+<tr><td>TOGETHER</td><td>adv</td><td>JUNTOS</td><td>em um grupo ou em uma posição</td><td>em conjunto</td><td>Mantenha os cabos juntos.</td></tr>
+<tr><td>TOLERANCE</td><td>n</td><td>TOLERÂNCIA</td><td>diferença permitida em relação a um padrão</td><td>margem</td><td>O valor está dentro da tolerância.</td></tr>
+<tr><td>TOO</td><td>adv</td><td>DEMAIS</td><td>mais que o necessário ou o correto</td><td>excessivamente</td><td>Não aperte demais.</td></tr>
+<tr><td>TOOL</td><td>n</td><td>FERRAMENTA</td><td>objeto usado para fazer algo</td><td></td><td>Use a ferramenta de migração do fornecedor.</td></tr>
+<tr><td>TOP</td><td>adj</td><td>SUPERIOR</td><td>que está na posição mais alta</td><td></td><td>O menu está na parte superior da tela.</td></tr>
+<tr><td>TOP</td><td>n</td><td>TOPO</td><td>a posição mais alta</td><td></td><td>Limpe o topo do tanque.</td></tr>
+<tr><td>TORQUE</td><td>v</td><td>APLICAR TORQUE</td><td>apertar até um torque especificado</td><td>torquear</td><td>Aplique torque de 10 N·m na porca.</td></tr>
+<tr><td>TOTAL</td><td>adj</td><td>TOTAL</td><td>que inclui todas as partes</td><td></td><td>O uso total de disco é 80%.</td></tr>
+<tr><td>TOTAL</td><td>n</td><td>TOTAL</td><td>a quantidade completa</td><td></td><td>Calcule o total.</td></tr>
+<tr><td>TOUCH</td><td>v</td><td>TOCAR</td><td>estar em contato com</td><td>encostar</td><td>Não toque no tubo quente.</td></tr>
+<tr><td>TOW</td><td>v</td><td>REBOCAR</td><td>puxar algo com um cabo ou uma barra</td><td></td><td>Reboque a aeronave.</td></tr>
+<tr><td>TRANSMIT</td><td>v</td><td>TRANSMITIR</td><td>enviar energia ou um sinal</td><td>emitir</td><td>O transmissor transmite o sinal.</td></tr>
+<tr><td>TRANSPARENT</td><td>adj</td><td>TRANSPARENTE</td><td>que é fácil de ver através dele</td><td>translúcido</td><td>Use um saco plástico transparente.</td></tr>
+<tr><td>TRAVEL</td><td>n</td><td>CURSO</td><td>movimento de um item e o seu percurso</td><td></td><td>Meça o curso da haste.</td></tr>
+<tr><td>TRY</td><td>v</td><td>TENTAR</td><td>fazer um esforço para conseguir algo</td><td></td><td>Tente a conexão de novo.</td></tr>
+<tr><td>TUNE</td><td>v</td><td>SINTONIZAR</td><td>ajustar um equipamento para o melhor desempenho</td><td>afinar</td><td>Sintonize o rádio.</td></tr>
+<tr><td>TURN</td><td>n</td><td>VOLTA</td><td>um ciclo completo de movimento em volta de um eixo</td><td></td><td>Gire o parafuso 2 voltas.</td></tr>
+<tr><td>TURN</td><td>v</td><td>GIRAR</td><td>mover ou fazer mover em volta de um eixo ou de um ponto</td><td>rodar; rotacionar</td><td>Gire o eixo em volta do seu centro.</td></tr>
+<tr><td>TWIST</td><td>v</td><td>TORCER</td><td>usar uma força que gira algo e causa uma deformação; girar uma parte em relação a outra</td><td>retorcer</td><td>Não torça o cabo.</td></tr>
+<tr><td>TYPE</td><td>n</td><td>TIPO</td><td>grupo especificado</td><td></td><td>Escolha o tipo de instância.</td></tr>
+<tr><td>TYPICAL</td><td>adj</td><td>TÍPICO</td><td>que tem as qualidades importantes de um grupo</td><td>característico</td><td>A figura mostra uma instalação típica.</td></tr>
+<tr><td>UNDEMANDED</td><td>adj</td><td>NÃO COMANDADO</td><td>que acontece sem uma causa aparente</td><td>espontâneo; inesperado</td><td>Registre a operação não comandada.</td></tr>
+<tr><td>UNFOLD</td><td>v</td><td>DESDOBRAR</td><td>abrir ou esticar algo que estava dobrado</td><td></td><td>Desdobre a capa.</td></tr>
+<tr><td>UNIT</td><td>n</td><td>UNIDADE</td><td>equipamento que faz uma função; quantidade padrão de uma medida</td><td></td><td>Informe o tamanho com a unidade, por exemplo 512 MB.</td></tr>
+<tr><td>UNKNOWN</td><td>adj</td><td>DESCONHECIDO</td><td>que não é conhecido</td><td></td><td>A causa do erro é desconhecida.</td></tr>
+<tr><td>UNLESS</td><td>conj</td><td>A MENOS QUE</td><td>exceto se</td><td>exceto se</td><td>Não abra a válvula a menos que a pressão seja zero.</td></tr>
+<tr><td>UNLOCK</td><td>v</td><td>DESBLOQUEAR</td><td>soltar ou ficar solto de uma condição travada</td><td></td><td>Desbloqueie a conta do usuário.</td></tr>
+<tr><td>UNSATISFACTORILY</td><td>adv</td><td>INSATISFATORIAMENTE</td><td>de modo insatisfatório</td><td></td><td>Se a bomba funcionar insatisfatoriamente, substitua a bomba.</td></tr>
+<tr><td>UNSATISFACTORY</td><td>adj</td><td>INSATISFATÓRIO</td><td>que não é satisfatório</td><td>inadequado</td><td>Se o resultado for insatisfatório, substitua a unidade.</td></tr>
+<tr><td>UNSERVICEABLE</td><td>adj</td><td>SEM CONDIÇÃO DE USO</td><td>que não está em condição de fazer a sua função</td><td>inoperante; inservível</td><td>Descarte as peças sem condição de uso.</td></tr>
+<tr><td>UNTIL</td><td>conj</td><td>ATÉ QUE</td><td>até o momento em que</td><td>até o momento em que</td><td>Aguarde até que a luz apague.</td></tr>
+<tr><td>UNTIL</td><td>prep</td><td>ATÉ</td><td>até o momento de</td><td></td><td>Aguarde até o fim da sincronização.</td></tr>
+<tr><td>UNUSUAL</td><td>adj</td><td>INCOMUM</td><td>que não é comum</td><td>anormal; estranho</td><td>Escute para encontrar ruídos incomuns.</td></tr>
+<tr><td>UNUSUALLY</td><td>adv</td><td>DE FORMA INCOMUM</td><td>de modo incomum</td><td>anormalmente</td><td>O motor funciona de forma incomum.</td></tr>
+<tr><td>UNWANTED</td><td>adj</td><td>INDESEJADO</td><td>que não deve estar no lugar</td><td>indevido</td><td>Remova o material indesejado.</td></tr>
+<tr><td>UNWIND</td><td>v</td><td>DESENROLAR</td><td>remover ou ficar removido da volta de um objeto</td><td>desbobinar</td><td>Desenrole o cabo.</td></tr>
+<tr><td>UP</td><td>adj</td><td>EM CIMA</td><td>em uma posição mais alta</td><td></td><td>Verifique se a alavanca está em cima.</td></tr>
+<tr><td>UP</td><td>adv</td><td>PARA CIMA</td><td>para uma posição mais alta</td><td>ao alto</td><td>Mova a alavanca para cima.</td></tr>
+<tr><td>UP</td><td>prep</td><td>SUBINDO</td><td>ao longo de algo, para uma posição mais alta</td><td></td><td>Mova a luva subindo o tubo.</td></tr>
+<tr><td>UPSTREAM</td><td>adj</td><td>A MONTANTE</td><td>que está na direção oposta à do fluxo, antes de um ponto de referência</td><td></td><td>Desconecte a conexão a montante.</td></tr>
+<tr><td>UPSTREAM</td><td>adv</td><td>CONTRA O FLUXO</td><td>na direção oposta à do fluxo</td><td></td><td>Mova a sonda contra o fluxo.</td></tr>
+<tr><td>UPSTREAM OF</td><td>prep</td><td>A MONTANTE DE</td><td>na direção oposta à do fluxo, antes de um ponto de referência</td><td></td><td>A válvula está a montante do filtro.</td></tr>
+<tr><td>USE</td><td>v</td><td>USAR</td><td>fazer algo fazer a sua função especificada</td><td>adotar; alavancar; considerar; empregar; fazer uso de; manipular; operar; servir; utilizar</td><td>Use a opção `--dry-run` para testar.</td></tr>
+<tr><td>USUAL</td><td>adj</td><td>COMUM</td><td>que você usa ou que acontece com mais frequência</td><td></td><td>A seção 5 descreve os erros comuns.</td></tr>
+<tr><td>USUALLY</td><td>adv</td><td>NORMALMENTE</td><td>de modo usual</td><td>geralmente; costumeiramente</td><td>A válvula normalmente fica fechada.</td></tr>
+<tr><td>VALUE</td><td>n</td><td>VALOR</td><td>quantidade calculada ou dada</td><td></td><td>Defina o valor da variável `TIMEOUT`.</td></tr>
+<tr><td>VERTICAL</td><td>adj</td><td>VERTICAL</td><td>a 90 graus em relação ao horizonte</td><td></td><td>Role a página na direção vertical até a seção **Pagamentos**.</td></tr>
+<tr><td>VERTICALLY</td><td>adv</td><td>VERTICALMENTE</td><td>a 90 graus em relação ao horizonte</td><td>na vertical</td><td>Coloque a unidade verticalmente.</td></tr>
+<tr><td>VERY</td><td>adv</td><td>MUITO</td><td>em um grau alto</td><td>extremamente</td><td>A superfície está muito quente.</td></tr>
+<tr><td>VIBRATION</td><td>n</td><td>VIBRAÇÃO</td><td>movimento regular para os 2 lados de uma posição central</td><td>trepidação</td><td>Monitore a vibração do motor.</td></tr>
+<tr><td>VIEW</td><td>n</td><td>VISÃO</td><td>capacidade de ver algo</td><td></td><td>Mantenha a visão livre.</td></tr>
+<tr><td>VISUAL</td><td>adj</td><td>VISÍVEL</td><td>que você pode ver</td><td>invisível</td><td>O botão **Excluir** está visível apenas para administradores.</td></tr>
+<tr><td>VISUALLY</td><td>adv</td><td>VISUALMENTE</td><td>com os olhos</td><td>a olho</td><td>Revise a peça visualmente.</td></tr>
+<tr><td>VOICE</td><td>n</td><td>VOZ</td><td>som que você faz quando fala</td><td></td><td>Fale em voz clara.</td></tr>
+<tr><td>VOLUME</td><td>n</td><td>VOLUME</td><td>espaço que um objeto ocupa; intensidade de um som</td><td></td><td>Meça o volume do tanque.</td></tr>
+<tr><td>WAIT</td><td>v</td><td>AGUARDAR</td><td>parar de fazer algo enquanto outro evento acontece</td><td>esperar</td><td>Aguarde 30 s.</td></tr>
+<tr><td>WALK</td><td>v</td><td>CAMINHAR</td><td>mover-se a pé de um lugar para outro</td><td>andar</td><td>Não caminhe na asa.</td></tr>
+<tr><td>WANT</td><td>v</td><td>QUERER</td><td>ter a intenção ou o desejo de</td><td>desejar</td><td>Se você quiser parar o teste, pressione o botão.</td></tr>
+<tr><td>WARM</td><td>adj</td><td>MORNO</td><td>moderadamente quente</td><td>tépido</td><td>Lave com água morna.</td></tr>
+<tr><td>WE</td><td>pron</td><td>NÓS</td><td>o fabricante, a empresa ou a organização que publica a documentação</td><td></td><td>Nós recomendamos este procedimento.</td></tr>
+<tr><td>WEAK</td><td>adj</td><td>FRACO</td><td>com pouca força, potência ou concentração</td><td>débil</td><td>O sinal está fraco.</td></tr>
+<tr><td>WEAR</td><td>v</td><td>DESGASTAR</td><td>ficar danificado por atrito</td><td></td><td>O cabo desgasta no ponto de contato.</td></tr>
+<tr><td>WEATHER</td><td>n</td><td>CLIMA</td><td>condições da atmosfera: temperatura, umidade, ventos e nuvens</td><td>tempo atmosférico</td><td>Não pinte em clima úmido.</td></tr>
+<tr><td>WEIGH</td><td>v</td><td>PESAR</td><td>medir o peso de algo; ter um peso especificado</td><td></td><td>Pese a carga.</td></tr>
+<tr><td>WEIGHT</td><td>n</td><td>PESO</td><td>força que a gravidade causa na massa de um objeto</td><td></td><td>O peso máximo é 20 kg.</td></tr>
+<tr><td>WET</td><td>adj</td><td>MOLHADO</td><td>que tem líquido sobre si, dentro de si ou absorvido</td><td>encharcado</td><td>Não toque no painel com as mãos molhadas.</td></tr>
+<tr><td>WHEN</td><td>conj</td><td>QUANDO</td><td>no momento em que ou durante</td><td>assim que; conforme; logo que</td><td>Quando o disco fica cheio, o serviço não grava os logs. / Quando o build terminar, execute os testes.</td></tr>
+<tr><td>WHERE</td><td>conj</td><td>ONDE</td><td>no lugar em que, para o lugar em que</td><td>aonde</td><td>Escolha a pasta onde o instalador cria os arquivos.</td></tr>
+<tr><td>WHICH</td><td>pron</td><td>QUAL</td><td>o item ou os itens que</td><td></td><td>Verifique qual versão está instalada.</td></tr>
+<tr><td>WHILE</td><td>conj</td><td>ENQUANTO</td><td>ao mesmo tempo que</td><td></td><td>Não feche o terminal enquanto a cópia está em execução.</td></tr>
+<tr><td>WHO</td><td>pron</td><td>QUEM</td><td>a pessoa ou as pessoas que</td><td></td><td>Informe quem executou o deploy.</td></tr>
+<tr><td>WIDE</td><td>adj</td><td>LARGO</td><td>que tem uma largura especificada ou grande</td><td>amplo</td><td>Use uma fita larga.</td></tr>
+<tr><td>WIDTH</td><td>n</td><td>LARGURA</td><td>a menor de 2 dimensões; a segunda maior de 3 dimensões</td><td></td><td>Meça a largura da fenda.</td></tr>
+<tr><td>WILL</td><td>v</td><td>IR + INFINITIVO</td><td>construção com o verbo auxiliar que indica o futuro</td><td></td><td>A porta vai abrir.</td></tr>
+<tr><td>WIND</td><td>v</td><td>ENROLAR</td><td>mover em volta de um objeto muitas vezes</td><td>bobinar</td><td>Enrole o cabo no carretel.</td></tr>
+<tr><td>WITH</td><td>prep</td><td>COM</td><td>indica associação ou relação, ter algo, ou o meio usado</td><td>cujo; junto a; mediante; por intermédio de; por meio de; via</td><td>Inicie o contêiner com a opção `-d`.</td></tr>
+<tr><td>WITHOUT</td><td>prep</td><td>SEM</td><td>sem a presença de</td><td></td><td>Execute o comando sem a opção `-f`.</td></tr>
+<tr><td>WORK</td><td>n</td><td>TRABALHO</td><td>o que você faz quando usa força física ou mental para fazer algo</td><td></td><td>O worker obtém o trabalho da fila.</td></tr>
+<tr><td>WRITE</td><td>v</td><td>ESCREVER</td><td>registrar dados ou informações como palavras, letras ou símbolos</td><td>elaborar; mencionar; omitir</td><td>Escreva a causa do incidente no relatório.</td></tr>
+<tr><td>YES</td><td>adv</td><td>SIM</td><td>palavra que dá a resposta afirmativa a uma pergunta</td><td></td><td>Se a resposta for sim, vá para o passo 4.</td></tr>
+<tr><td>YOU</td><td>pron</td><td>VOCÊ</td><td>o leitor ou o usuário</td><td>lhe; o senhor; tu</td><td>Você pode cancelar o processo a qualquer momento.</td></tr>
+<tr><td>YOUR</td><td>adj</td><td>SEU</td><td>relativo ao leitor ou ao usuário</td><td></td><td>Digite a sua senha.</td></tr>
+</tbody>
+</table>
+
+<h2>créditos e licença</h2>
+<p class="nota">tabela ste-ptbr, cc by-sa 4.0, marco gomes. lista de palavras em inglês: asd-ste100 simplified technical english, issue 9 (asd, marca registrada na ue); esta tabela não é tradução oficial e não tem aprovação da asd. termos, exemplos e linter do pts-br 1.0.0 (cc by 4.0, dvwinck, github.com/dvwinck/pts-br). significados adaptados do wikcionário (pt.wiktionary.org, colaboradores do wikcionário, cc by-sa 4.0); o verbete de cada linha está em fontes-significado.csv.</p>
+<p class="nota">mudanças: <a href="CHANGELOG.md">CHANGELOG.md</a>. outras versões: <a href="../">/ste-ptbr/</a>.</p>
+<script data-cfasync="false">
+  const busca = document.getElementById("busca");
+  const linhas = [...document.querySelectorAll("#tabela tbody tr")];
+  busca.addEventListener("input", () => {
+    const q = busca.value.trim().toLowerCase();
+    for (const tr of linhas) tr.hidden = q && !tr.textContent.toLowerCase().includes(q);
+  });
+</script>
+</body>
+</html>

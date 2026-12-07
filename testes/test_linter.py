@@ -32,6 +32,15 @@ class TestLinter(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout)
         self.assertIn("0 alerta(s) de regra, 0 palavra(s) fora da tabela", r.stdout)
 
+    def test_imprime_sha256_do_texto_antes_do_resultado(self):
+        import hashlib
+        arq = RAIZ / "testes" / "linter" / "conforme.md"
+        r = rodar(LINT, arq, "--termos", TERMOS)
+        linhas = r.stdout.strip().splitlines()
+        h = hashlib.sha256(arq.read_bytes()).hexdigest()
+        self.assertEqual(linhas[-2], f"texto: {arq} sha-256 {h}")
+        self.assertTrue(linhas[-1].endswith("-> conforme"), linhas[-1])
+
     def test_texto_com_erros_falha_nos_pontos_esperados(self):
         r = rodar(LINT, RAIZ / "testes" / "linter" / "com-erros.md", "--termos", TERMOS)
         self.assertEqual(r.returncode, 1)

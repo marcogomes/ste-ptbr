@@ -1,3 +1,3 @@
 # /latest/ aponta para a versão atual. agentes usam a url versionada, nunca /latest/.
-/ste-ptbr/latest /ste-ptbr/v1.0.0/ 302
-/ste-ptbr/latest/* /ste-ptbr/v1.0.0/:splat 302
+/ste-ptbr/latest /ste-ptbr/v1.0.1/ 302
+/ste-ptbr/latest/* /ste-ptbr/v1.0.1/:splat 302

@@ -11,10 +11,14 @@ o que confere (com o check_spec.py e a lista_branca.py do pts-br, sem alterar o 
      funcional ou um termo técnico (STE, regra 1.5). os termos técnicos do seu projeto vão em
      --termos: uma tabela markdown com a coluna "Termo" (e, se quiser, "Sinônimos não aprovados")
 
+antes do resultado, imprime o sha-256 de cada texto conferido. quem recebe o texto confere com
+`sha256sum TEXTO.md` que o texto entregue é o mesmo que passou pelo linter.
+
 sai com 0 quando o texto não tem nenhum alerta e nenhuma palavra fora da lista branca, e com 1
 em qualquer outro caso. a instrução para agentes manda corrigir o texto até sair com 0.
 """
 import argparse
+import hashlib
 import json
 import pathlib
 import re
@@ -66,12 +70,17 @@ def main(argv=None):
         print(f"{a['arquivo']}:{a['linha']}: [{a['regra']}] {a['mensagem']}")
     for f in fora:
         print(f"fora da tabela: '{f['palavra']}' ({f['vezes']}x) em {f['locais']}")
+    textos = [{"arquivo": a, "sha256": hashlib.sha256(pathlib.Path(a).read_bytes()).hexdigest()}
+              for a in args.arquivos]
+    print()
+    for t in textos:
+        print(f"texto: {t['arquivo']} sha-256 {t['sha256']}")
     total = len(alertas) + len(fora)
-    print(f"\nresultado: {len(alertas)} alerta(s) de regra, {len(fora)} palavra(s) fora da tabela"
+    print(f"resultado: {len(alertas)} alerta(s) de regra, {len(fora)} palavra(s) fora da tabela"
           + (" -> conforme" if total == 0 else " -> corrija e rode de novo"))
     if args.json:
         pathlib.Path(args.json).write_text(json.dumps(
-            {"conforme": total == 0, "alertas": alertas, "fora_da_tabela": fora}, ensure_ascii=False, indent=2),
+            {"conforme": total == 0, "textos": textos, "alertas": alertas, "fora_da_tabela": fora}, ensure_ascii=False, indent=2),
             encoding="utf-8")
     return 0 if total == 0 else 1
 
