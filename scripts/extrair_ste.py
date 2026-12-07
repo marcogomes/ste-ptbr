@@ -132,9 +132,10 @@ def linhas_da_pagina(pagina):
         def na_c1(w):
             return w["x0"] < x2 - (4 if "Bold" in w["fontname"] else 12)
         c1 = [w for w in ws if na_c1(w)]
-        c2 = [w for w in ws if not na_c1(w) and w["x0"] < x3 - 4]
-        c3 = [w for w in ws if x3 - 4 <= w["x0"] < x4 - 4]
-        c4 = [w for w in ws if w["x0"] >= x4 - 4]
+        # o mesmo deslocamento acontece nas colunas 3 e 4 (ex.: página 206)
+        c2 = [w for w in ws if not na_c1(w) and w["x0"] < x3 - 12]
+        c3 = [w for w in ws if x3 - 12 <= w["x0"] < x4 - 12]
+        c4 = [w for w in ws if w["x0"] >= x4 - 12]
         c1b = [w for w in c1 if "Bold" in w["fontname"]]
         c1n = [w for w in c1 if "Bold" not in w["fontname"]]
         saida.append({
@@ -168,7 +169,8 @@ def extrair(caminho_pdf):
                     if not m:
                         raise ValueError(f"página {n}: cabeça inesperada: {linha['c1']!r}")
                     entradas.append({
-                        "termo_en": m["palavra"], "classe": m["classe"],
+                        # "COUNTERCLOCK- WISE": hifenização de quebra de linha no pdf
+                        "termo_en": re.sub(r"(?<=[A-Za-z])- (?=[A-Za-z])", "", m["palavra"]), "classe": m["classe"],
                         "formas_en": ",".join(f.strip() for f in (m["formas"] or "").split(",") if f.strip()),
                         "pagina": n, "linhas": [],
                     })
