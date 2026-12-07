@@ -10,7 +10,8 @@ entradas:
   scripts/significados.txt                  significado_pt das 879 linhas e a acepção do wikcionário usada
 
 saídas:
-  dados/glossario.csv                       fonte de verdade (todas as linhas em PROPOSTA até a revisão)
+  dados/intermediario/glossario-fase3.csv   glossário completo, todas as linhas em PROPOSTA
+                                            (scripts/aplicar_revisao.py aplica as decisões e gera dados/glossario.csv)
   dados/fontes-significado.csv              crédito do wikcionário por linha (exigência da cc by-sa 4.0)
   dados/relatorio-fase3.md                  conflitos para a revisão
 
@@ -85,7 +86,7 @@ def main():
         g["nao_usar_pt"] = "; ".join(manter)
     relatorio(base, removidas)
 
-    with open(DADOS / "glossario.csv", "w", encoding="utf-8", newline="") as f:
+    with open(DADOS / "intermediario" / "glossario-fase3.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=campos)
         w.writeheader()
         w.writerows(base)

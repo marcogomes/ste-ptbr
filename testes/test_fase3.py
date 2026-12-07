@@ -16,10 +16,10 @@ def ler(caminho):
 class TestFase3(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.g = ler("dados/glossario.csv")
+        cls.g = ler("dados/intermediario/glossario-fase3.csv")
 
     def test_script_regenera_os_mesmos_arquivos(self):
-        caminhos = ("dados/glossario.csv", "dados/fontes-significado.csv", "dados/relatorio-fase3.md")
+        caminhos = ("dados/intermediario/glossario-fase3.csv", "dados/fontes-significado.csv", "dados/relatorio-fase3.md")
         antes = {p: (RAIZ / p).read_bytes() for p in caminhos}
         subprocess.run([sys.executable, "-I", "scripts/aplicar_fase3.py"], cwd=RAIZ, check=True,
                        capture_output=True)
