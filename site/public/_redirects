@@ -1,0 +1,4 @@
+# /latest/ aponta para a última versão publicada. os agentes usam a url versionada, nunca /latest/.
+# até a v1.0.0, /latest/ leva à página inicial.
+/ste-ptbr/latest /ste-ptbr/ 302
+/ste-ptbr/latest/* /ste-ptbr/ 302
