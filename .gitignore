@@ -1,0 +1,9 @@
+# documento da asd: nunca versionar
+*.pdf
+fonte/ste/*.txt
+
+node_modules/
+.wrangler/
+__pycache__/
+*.pyc
+.DS_Store
