@@ -26,7 +26,14 @@ o pdf do asd-ste100 não entra neste repositório. a licença da asd proíbe rep
 - asd-ste100: propriedade da asd. este projeto não é tradução oficial e não tem aprovação da asd
 - código deste repositório: a definir
 
-## como rodar
+## como gerar a tabela
+
+```
+python3 -I scripts/mapear_pts_br.py     # fase 2: pts-br → ste, glossário intermediário
+python3 -I scripts/aplicar_fase3.py     # fase 3: propostas, significados e dados/glossario.csv
+```
+
+## como rodar os testes
 
 ```
 python3 -m unittest discover -s testes

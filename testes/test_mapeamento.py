@@ -17,12 +17,12 @@ class TestMapeamento(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.ste = [l for l in ler("fonte/ste/ste-issue9.csv") if l["status"] == "aprovada"]
-        cls.glossario = ler("dados/glossario.csv")
+        cls.glossario = ler("dados/intermediario/glossario-fase2.csv")
         cls.mapa = ler("dados/mapeamento-pts-br.csv")
 
     def test_script_regenera_os_mesmos_arquivos(self):
         antes = {p: (RAIZ / p).read_bytes() for p in
-                 ("dados/glossario.csv", "dados/mapeamento-pts-br.csv", "dados/relatorio-mapeamento.md")}
+                 ("dados/intermediario/glossario-fase2.csv", "dados/mapeamento-pts-br.csv", "dados/relatorio-mapeamento.md")}
         subprocess.run([sys.executable, "-I", "scripts/mapear_pts_br.py"], cwd=RAIZ, check=True,
                        capture_output=True)
         for p, conteudo in antes.items():
