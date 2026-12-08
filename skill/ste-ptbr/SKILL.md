@@ -10,7 +10,7 @@ texto técnico em português controlado: uma palavra, uma classe, um significado
 ## arquivos desta skill
 
 - `assets/glossario.csv`: a tabela (879 palavras aprovadas). colunas: termo_en_ste, classe, significado_pt, termo_pt, nao_usar_pt, exemplo_pt
-- `linter/ste-ptbr-linter-1.0.1/`: o linter (python 3, sem dependências). são os arquivos do zip publicado em https://marcogomes.com/ste-ptbr/v1.0.1/ (sha-256 do zip `f06ed5cebc81a8abfd22bae04256889a1dd83d7bad60ff354bfe645dc6975055`), extraídos
+- `linter/ste-ptbr-linter-1.0.1/`: o linter (python 3, sem dependências). são os arquivos do zip publicado em https://marcogomes.com/ste-ptbr/v1.0.1/ (sha-256 do zip `f06ed5cebc81a8abfd22bae04256889a1dd83d7bad60ff354bfe645dc6975055`), extraídos, menos o `.vale.ini`, que só serve para o vale
 - `SHA256SUMS`: o sha-256 de cada arquivo da tabela e do linter
 - `assets/TERMOS-TECNICOS.modelo.md`: modelo da lista de termos técnicos
 - `scripts/preparar.sh`: confere os hashes e extrai o linter na pasta de trabalho

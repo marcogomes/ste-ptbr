@@ -46,7 +46,9 @@ def arquivos():
     linter = {}
     with zipfile.ZipFile(io.BytesIO(zip_bytes)) as z:
         for nome in z.namelist():
-            if not nome.endswith("/"):
+            # arquivos que começam com ponto (.vale.ini) ficam de fora: o claude.ai descarta esses
+            # arquivos ao instalar a skill. o .vale.ini só serve para o vale; o ste_lint.py não usa.
+            if not nome.endswith("/") and not pathlib.PurePosixPath(nome).name.startswith("."):
                 linter["linter/" + nome] = z.read(nome)
     sums = "".join(f"{hashlib.sha256(b).hexdigest()}  {n}\n"
                    for n, b in [("assets/glossario.csv", csv_bytes)] + sorted(linter.items()))

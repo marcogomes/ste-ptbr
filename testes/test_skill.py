@@ -25,6 +25,11 @@ class TestSkill(unittest.TestCase):
         self.assertTrue(texto.startswith("---\nname: ste-ptbr\ndescription: "))
         self.assertNotIn("{", texto.split("## créditos")[0].replace("{versao}", ""))
 
+    def test_sem_arquivos_ocultos(self):
+        # o claude.ai descarta arquivos que começam com ponto ao instalar a skill
+        ocultos = [str(p) for p in SKILL.rglob(".*")]
+        self.assertEqual(ocultos, [])
+
     def test_fluxo_completo(self):
         with tempfile.TemporaryDirectory() as d:
             d = pathlib.Path(d)
